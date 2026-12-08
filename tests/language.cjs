@@ -59,7 +59,7 @@ async function test(){
   assert.equal(await text('#view-title'),'Library')
   await page.click('#language')
   assert.equal(await text('#view-title'),'全部素材')
-  assert.equal(await text('#collect'),'＋ 对话收藏')
+  assert.equal(await text('#collect'),'＋ 对话入库')
   assert.match(await page.title(),/拾像/)
   console.log('Default Chinese, English, search, details, import, sources, restart and switch back passed.')
 }

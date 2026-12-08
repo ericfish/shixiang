@@ -40,7 +40,7 @@
     busy=value
     el('fresh').disabled=el('request').disabled=value
     el('send').textContent=t(value?'停止':'发送 ↑')
-    el('collect').textContent=t(value?'正在解析…':'＋ 对话收藏')
+    el('collect').textContent=t(value?'正在解析…':'＋ 对话入库')
   }
   function error(e){say(t(e.message.split('Error: ').at(-1)))}
   el('collect').hidden=false
@@ -110,8 +110,8 @@
       el('chat').close()
       const status=failures.length
         ? (ui.english?'Some links failed. Reopen chat to retry.':'部分链接读取失败，可重新打开对话重试。')
-        : !ids.length?t('没有新增收藏。'):''
-      window.dispatchEvent(new CustomEvent('shixiang:import',{detail:{ids,added,status}}))
+        : !added.length?t('没有新增素材。'):''
+      window.dispatchEvent(new CustomEvent('shixiang:import',{detail:{added,status}}))
     }catch(e){error(e);el('request').value=msg}
     finally{
       progress=null

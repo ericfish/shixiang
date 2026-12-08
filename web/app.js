@@ -371,10 +371,8 @@
   render();
   }
   window.addEventListener('languagechange:shixiang',refreshLanguage);
-  window.addEventListener('shixiang:import',({detail:{ids,added,status}})=>{
-    if(ids.length){
-      for(const id of ids)state.favorites.add(id);
-      store.set('shixiang:favorites',[...state.favorites]);
+  window.addEventListener('shixiang:import',({detail:{added,status}})=>{
+    if(added.length){
       added.forEach((item,i)=>{
         collectionOrder.set(collectionKey(item),library.items.length-added.length+i);
         addedTimes.set(item.id,Date.parse(item.added_at)||0);

@@ -23,7 +23,7 @@
       <button class="nav-button" data-view="favorites">我的收藏 <span id="favorite-count">0</span></button>
       <button class="nav-button" data-view="sources">来源帖子</button>
     </nav>
-    <button hidden id="collect" class="primary-button">＋ 对话收藏</button><div class="local-badge"><i></i> 本地素材库</div>
+    <button hidden id="collect" class="primary-button">＋ 对话入库</button><div class="local-badge"><i></i> 本地素材库</div>
     <button id="language" type="button" aria-label="Switch to English">EN</button>
     <a id="github" href="https://github.com/ericfish/shixiang" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 查看拾像开源仓库">GitHub ↗</a>
   </header>
@@ -102,16 +102,16 @@
   </dialog>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
   <dialog id="chat">
-    <div class="chat-head"><strong>对话收藏</strong><small>Codex CLI</small><button id="fresh">新对话</button><button id="dismiss" aria-label="关闭对话">×</button></div>
+    <div class="chat-head"><strong>对话入库</strong><small>Codex CLI</small><button id="fresh">新对话</button><button id="dismiss" aria-label="关闭对话">×</button></div>
     <div id="thread">
-      <div class="welcome"><b>想留下哪些画面？</b><p>粘贴一个或多个链接，用空格或换行分隔。符合条件的图片会自动收藏。</p><button id="sample">只选竖版风景，跳过封面和文字图 ↘</button></div>
+      <div class="welcome"><b>想留下哪些画面？</b><p>粘贴一个或多个链接，用空格或换行分隔。符合条件的图片会自动入库，点爱心才会加入收藏。</p><button id="sample">只选竖版风景，跳过封面和文字图 ↘</button></div>
       <div id="messages" aria-live="polite"></div>
     </div>
     <div id="composer">
-      <textarea rows="3" id="request" maxlength="8000" placeholder="粘贴链接，并说明想收藏哪些图片…" aria-label="给 Codex 发消息"></textarea>
+      <textarea rows="3" id="request" maxlength="8000" placeholder="粘贴链接，并说明想导入哪些图片…" aria-label="给 Codex 发消息"></textarea>
       <div><button id="source">打开来源页 / 登录 ↗</button><span id="stage" role="status"></span><button class="primary-button" id="send">发送 ↑</button></div>
     </div>
-    <small class="privacy">发送后，Codex 会收到对话、页面正文与图片预览。收藏完成后窗口自动关闭。</small>
+    <small class="privacy">发送后，Codex 会收到对话、页面正文与图片预览。入库完成后窗口自动关闭。</small>
   </dialog>
 </body>
 </html>
