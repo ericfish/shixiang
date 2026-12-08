@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "id": "109-fengyi-wallpaper-02",
+  "title": "古树湖上盘白龙",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "古风叙事",
+    "巨物与奇境"
+  ],
+  "tags": [
+    "银白巨龙",
+    "古树拱枝",
+    "山湖",
+    "尺度反差"
+  ],
+  "series": "风仪桌面壁纸",
+  "positive_prompt": [
+    {
+      "section": "主体与画面",
+      "text": "巨大的银白龙身在古树拱形枝干间折回，水边一位暖色长衣小人提供尺度参照。"
+    },
+    {
+      "section": "构图",
+      "text": "横幅广角风景，近处树干和枝叶从左上围合，长角白龙盘踞中远景，底部细窄水岸安放远小的人影。"
+    },
+    {
+      "section": "色彩、光影与质感",
+      "text": "墨绿树林与银白龙鳞形成明度反差，透过林隙的冷光照亮湿苔和鳞片，水雾把远近分开，细腻笔触表现古树、龙须和反射。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6acec600000000000a0256a0",
+    "source_url": "https://www.xiaohongshu.com/explore/6acec600000000000a0256a0?xsec_token=ABV8cDqXw5HwZRdW8JbAwBjzGY21tm6hfKvnNham4k4W4=&xsec_source=pc_user",
+    "image_ids": [
+      "6acec600000000000a0256a0-02"
+    ],
+    "analysis_note": "已查看第 2 张原图。巨大的银白龙身在古树拱形枝干间折回，水边一位暖色长衣小人提供尺度参照。原帖将横幅内容转置为竖向上传，按横向阅读画面。据可见的构图、光照、色彩和材质编写。"
+  }
+}

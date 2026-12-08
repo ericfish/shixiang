@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "id": "052-3101f542-scene-16",
+  "title": "失重街谷",
+  "platform": null,
+  "language": "en",
+  "category": "图像生成",
+  "categories": [
+    "科幻与机械",
+    "风景与建筑"
+  ],
+  "tags": [
+    "游戏场景",
+    "超现实建筑",
+    "环境概念设计",
+    "巨大尺度",
+    "失重",
+    "扭曲透视",
+    "废弃车辆"
+  ],
+  "positive_prompt": [
+    {
+      "section": "构图、主体与环境",
+      "text": "A steeply distorted street canyon with masonry buildings curling inward and vehicles displaced into impossible positions. Broken pavement and angular concrete masses interrupt the center. Overcast white light enters from a narrow opening overhead, while lower facades and debris stay in green-grey shadow. Keep the perspective disorienting but architectural surfaces sharply readable."
+    },
+    {
+      "section": "媒介、色彩与光影",
+      "text": "Cinematic environment concept art with realistic game-rendered surfaces, restrained atmospheric depth and monumental architectural scale. Detailed concrete, metal, glass and debris, physically plausible directional lighting and deep occlusion. Use the described scene colors, small human scale cues where visible, and a wide panoramic frame. No added lettering or logos."
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6ad9d40a000000003101f542",
+    "source_url": "https://www.xiaohongshu.com/board/65a8aff20000000034024c67/6ad9d40a000000003101f542?xsec_token=ABqzZObHBAHbq7YrmyKVyFJZ13C1Ib5JensaWmroXKiu8=&xsec_source=",
+    "image_ids": [
+      "6ad9d40a000000003101f542-16"
+    ],
+    "analysis_note": "基于已查看的源图分析主体、构图、配色、光照与材质；不是作者原词，未推断模型、seed 或隐藏参数。"
+  },
+  "editorial_notes": [
+    "图片反推提示词仅作为复用参考，不代表原图的实际生成过程。"
+  ],
+  "assembly": {
+    "full_prompt": "依次用换行连接 positive_prompt 中的 text；按需添加反向提示词与 parameters_raw。"
+  },
+  "series": "控制共振｜场景视觉参考"
+}

@@ -1,0 +1,12 @@
+ENGLISH PROMPT - MIDJOURNEY
+
+Wuxia film still, wide low shot near the surface of a still lake on
+a misty morning, the master swordsman in grey-white robes
+glides across the water, one toe touching the surface and
+sending out a ring of ripples, his robes trailing behind, willows
+and a stone pagoda fading into the fog in the distance, soft
+silver light, palette of pale grey, jade green and white, 35mm
+film, weightless calm --no armor, saturated colors, cartoon, 3D
+render, text, watermark --chaos 3 --ar 16:9 --raw
+
+-- profile leuavic --stylize 150 --hd --v 8.2

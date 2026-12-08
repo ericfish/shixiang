@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "id": "006-celestial-general-summons-tiger",
+  "title": "持虎符召唤巨虎女战神",
+  "platform": null,
+  "language": "en",
+  "category": "图像生成",
+  "tags": ["女战神", "虎符", "巨型石虎", "中西融合", "奇幻主视觉", "竖向构图", "极低机位", "Unreal Engine 5"],
+  "positive_prompt": [
+    {
+      "section": "风格与画幅方向",
+      "text": "Epic cinematic vertical fantasy key art."
+    },
+    {
+      "section": "主体、位置与动作",
+      "text": "Adult Chinese female celestial general stands in the lower third on a glowing circular marble platform, raising a gold tiger shaped command token in her right hand, left hand beside a sheathed sword."
+    },
+    {
+      "section": "发型、盔甲与装饰",
+      "text": "Black hair in a high knot, dark teal armor over crimson silk, gold ornaments blending Chinese ceremonial and classical sculpted metalwork."
+    },
+    {
+      "section": "前景框景",
+      "text": "Foreground: a massive abandoned axe head frames the bottom right."
+    },
+    {
+      "section": "背景巨虎、建筑与神像",
+      "text": "Background: a colossal marble tiger rises from its pedestal inside a Greco Roman baroque sanctuary, one forepaw planted above a grand staircase, immense head high in frame; tall armored god statues visible behind columns."
+    },
+    {
+      "section": "虎符与巨虎的连接",
+      "text": "A single gold light path connects the token to the tiger's brow."
+    },
+    {
+      "section": "视角、尺度、光影与风格关键词",
+      "text": "Extreme low angle perspective, monumental scale, floating stone dust, cold blue shadows, warm volumetric gold rays, Unreal Engine 5, AAA cinematic key art."
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "original_prompt": "Epic cinematic vertical fantasy key art. Adult Chinese female\ncelestial general stands in the lower third on a glowing circular\nmarble platform, raising a gold tiger shaped command token in her\nright hand, left hand beside a sheathed sword. Black hair in a high\nknot, dark teal armor over crimson silk, gold ornaments blending\nChinese ceremonial and classical sculpted metalwork. Foreground: a\nmassive abandoned axe head frames the bottom right. Background: a\ncolossal marble tiger rises from its pedestal inside a Greco Roman\nbaroque sanctuary, one forepaw planted above a grand staircase,\nimmense head high in frame; tall armored god statues visible behind\ncolumns. A single gold light path connects the token to the tiger's\nbrow. Extreme low angle perspective, monumental scale, floating\nstone dust, cold blue shadows, warm volumetric gold rays, Unreal\nEngine 5, AAA cinematic key art.",
+  "editorial_notes": [
+    "标题采用用户原题。",
+    "用户未指定生成平台，platform 记为 null，归入通用提示词目录。",
+    "original_prompt 保留英文原文与换行；结构化段落仅将原文换行合并为空格，未改写措辞。",
+    "用户未提供反向提示词或独立生成参数，分别记为 null、空对象与空字符串。",
+    "Unreal Engine 5 与 AAA cinematic key art 按原文作为视觉风格关键词保留。"
+  ],
+  "assembly": {
+    "full_prompt": "直接使用 original_prompt 可复制含原始换行的完整提示词；或按顺序以一个空格连接 positive_prompt 中的 text，得到合并换行后的版本。"
+  }
+}

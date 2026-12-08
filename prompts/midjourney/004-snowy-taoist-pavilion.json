@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "id": "004-snowy-taoist-pavilion",
+  "title": "雪中道观｜亭中女子望山",
+  "platform": "Midjourney",
+  "language": "en",
+  "category": "图像生成",
+  "tags": ["中国古风", "道观", "雪景", "木亭", "道家女子", "电影感摄影", "35mm镜头"],
+  "positive_prompt": [
+    {
+      "section": "风格、场景与背景",
+      "text": "Cinematic live action Chinese historical scene. Open timber pavilion beside a snowy Taoist monastery, vertical composition. Snow covered eaves and dark wooden columns frame layered blue gray peaks and mist filled valley."
+    },
+    {
+      "section": "人物位置与姿态",
+      "text": "One beautiful young Taoist woman sits cross legged on a plain cushion, left of frame, turned three-quarters away from camera, gazing out toward the misty mountains."
+    },
+    {
+      "section": "视角、景别与构图",
+      "text": "Slightly elevated oblique full shot shows her complete figure, the wooden railing, and an empty cushion opposite; she fills half the frame height."
+    },
+    {
+      "section": "神态与手部动作",
+      "text": "Eyes soft and distant, both hands resting lightly on the wooden rail."
+    },
+    {
+      "section": "发型与服饰",
+      "text": "Long black hair half gathered under a simple Taoist hair crown. White cross collar robe beneath translucent ink black gauze."
+    },
+    {
+      "section": "道具",
+      "text": "A single white porcelain teacup sits untouched on the floor beside her cushion."
+    },
+    {
+      "section": "风向与动态",
+      "text": "Wind from right lifts hair and gauze leftward, swirling loose snowflakes."
+    },
+    {
+      "section": "光照与色彩",
+      "text": "Soft upper right daylight, snow reflected fill. White, black, blue gray, wood brown palette."
+    },
+    {
+      "section": "镜头与景深",
+      "text": "35mm lens, moderately deep focus."
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {
+    "chaos": 5,
+    "aspect_ratio": "3:4",
+    "profile": ["ohavz19"],
+    "stylize": 550,
+    "hd": true
+  },
+  "parameters_raw": "--chaos 5 --ar 3:4 --profile ohavz19 --stylize 550 --hd",
+  "original_prompt": "Cinematic live action Chinese historical scene. Open timber pavilion\nbeside a snowy Taoist monastery, vertical composition. Snow\ncovered eaves and dark wooden columns frame layered blue gray\npeaks and mist filled valley. One beautiful young Taoist woman sits\ncross legged on a plain cushion, left of frame, turned three-quarters\naway from camera, gazing out toward the misty mountains. Slightly\nelevated oblique full shot shows her complete figure, the wooden\nrailing, and an empty cushion opposite; she fills half the frame height.\nEyes soft and distant, both hands resting lightly on the wooden rail.\nLong black hair half gathered under a simple Taoist hair crown. White\ncross collar robe beneath translucent ink black gauze. A single white\nporcelain teacup sits untouched on the floor beside her cushion.\nWind from right lifts hair and gauze leftward, swirling loose\nsnowflakes. Soft upper right daylight, snow reflected fill. White,\nblack, blue gray, wood brown palette. 35mm lens, moderately deep\nfocus. --chaos 5 --ar 3:4 --profile ohavz19 --stylize 550 --hd",
+  "editorial_notes": [
+    "用户未提供标题，中文标题为归档时添加的场景标签。",
+    "根据提示词末尾的参数格式归入 Midjourney 类别。",
+    "original_prompt 保留英文原文与换行；结构化段落仅将原文换行合并为空格，未改写措辞。",
+    "用户未提供反向提示词，negative_prompt 记为 null。",
+    "Midjourney 参数按原文记录，未验证其对具体模型版本的适用性。"
+  ],
+  "assembly": {
+    "full_prompt": "直接使用 original_prompt 可复制含原始换行的完整提示词；或按顺序以一个空格连接 positive_prompt 中的 text，再添加一个空格与 parameters_raw，得到合并换行后的版本。"
+  }
+}

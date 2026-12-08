@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "id": "108-fengyi-wallpaper-01",
+  "title": "风仪三景拼图",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "古风叙事",
+    "巨物与奇境"
+  ],
+  "tags": [
+    "壁纸拼图",
+    "白龙",
+    "青衣骑士",
+    "深红边框"
+  ],
+  "series": "风仪桌面壁纸",
+  "positive_prompt": [
+    {
+      "section": "主体与画面",
+      "text": "深红上下边框内叠放三条横幅，依次为林池白龙、青衣骑马者与暗林水边白衣人。"
+    },
+    {
+      "section": "构图",
+      "text": "把三张等宽电影横幅自上而下拼在竖版上，以浅亮龙身、斜动马首、幽深水岸形成不同节奏，顶部和底部用暗红窄边统一。"
+    },
+    {
+      "section": "色彩、光影与质感",
+      "text": "以苔绿、雾灰和银白为主，叠加纸画颗粒、湿润树叶和飞动发丝，东方奇幻场景概念画。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6acec600000000000a0256a0",
+    "source_url": "https://www.xiaohongshu.com/explore/6acec600000000000a0256a0?xsec_token=ABV8cDqXw5HwZRdW8JbAwBjzGY21tm6hfKvnNham4k4W4=&xsec_source=pc_user",
+    "image_ids": [
+      "6acec600000000000a0256a0-01"
+    ],
+    "analysis_note": "已查看第 1 张原图。深红上下边框内叠放三条横幅，依次为林池白龙、青衣骑马者与暗林水边白衣人。据可见的构图、光照、色彩和材质编写。"
+  }
+}

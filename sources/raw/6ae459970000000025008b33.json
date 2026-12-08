@@ -1,0 +1,176 @@
+{
+  "atUserList": [],
+  "ipLocation": "四川",
+  "relatedFile": {
+    "bizExtra": "{\"download_num\":0,\"page_num\":1,\"view_num\":1}",
+    "icon": "https://fe-platform.xhscdn.com/platform/104101l031r1ptp647g06ftel2030k000000000ehiit10",
+    "docId": "7702379696397875154",
+    "name": "提示词.docx"
+  },
+  "lastUpdateTime": 1793350039000,
+  "noteStatement": "作者声明：含ai生成内容",
+  "type": "normal",
+  "interactInfo": {
+    "likedCount": "6",
+    "collectedCount": "5",
+    "commentCount": "",
+    "followed": false,
+    "niceCount": "",
+    "liked": false,
+    "collected": true,
+    "shareCount": "",
+    "relation": "none"
+  },
+  "shareInfo": {
+    "unShare": false
+  },
+  "noteId": "6ae459970000000025008b33",
+  "tagList": [
+    {
+      "id": "6a2fbc940000000001033bd9",
+      "name": "howto用好AI",
+      "type": "topic"
+    },
+    {
+      "type": "topic",
+      "id": "635679cb000000000100505c",
+      "name": "AI工具"
+    },
+    {
+      "id": "68260b9d000000001800b96e",
+      "name": "aha这也是艺术",
+      "type": "topic"
+    },
+    {
+      "id": "6325a6f1000000000101f038",
+      "name": "ai关键词",
+      "type": "topic"
+    },
+    {
+      "name": "AI生图",
+      "type": "topic",
+      "id": "638657bb0000000001008e36"
+    },
+    {
+      "type": "topic",
+      "id": "5d5a6d870000000001039427",
+      "name": "AI插画"
+    },
+    {
+      "id": "5c1c3c9a000000000a030af3",
+      "name": "ai",
+      "type": "topic"
+    },
+    {
+      "id": "622ee4d90000000001008ab2",
+      "name": "AI生成",
+      "type": "topic"
+    },
+    {
+      "id": "637b3994000000000100975b",
+      "name": "AI绘画有点东西",
+      "type": "topic"
+    },
+    {
+      "type": "topic",
+      "id": "6280df950000000001005ee7",
+      "name": "midjourney"
+    }
+  ],
+  "time": 1793495281000,
+  "title": "Midjourney练习 | 提示词解析",
+  "desc": "✨AI 生图提示词保姆级拆解｜案头理纸的东方女子 很多宝子写提示词只会堆砌单词，出图却一言难尽！AI 提示词有固定结构，拆开每一部分、按需替换就能出高质量图👇\n\t\n【主体】一位清丽的年轻东亚女子坐在深色打磨木案前，正仔细整理案上的墨锭、砚台与空白宣纸，头微微侧倾、分拣着文房用具，神情安静专注、身姿端雅克制；状态自然沉静，不做刻意摆拍\n【妆造服饰】黑发挽成优雅低髻，簪一朵白玉兰发饰、缀细白璧耳坠；穿素净象牙白无袖中式挂脖裙，肌肤自然真实\n【场景环境】前景木案与墨锭、砚台、宣纸；中景女子伏案理具；身后隐约窗格与竹影；环境约五六成、人物四五成\n【光影】柔和的窗格日光透入，肤色自然、对比柔和、饱和克制；竹绿间透出微暖高光\n【构图 & 镜头】对称构图、东方电影美学，50mm 电影镜头、中浅景深、细腻胶片颗粒\n【风格质感】写实电影感，木纹、墨锭、宣纸纹理细节真实，静雅书斋\n【负面提示词】本段未写负面词，建议补上 no 现代物件，塑料皮肤，浓妆，CG 感，畸形手，水印\n\t\n💡提示词干货小 Tips\n1️⃣ 关键词顺序有优先级！书斋理具 + 文房四宝定调放最前\n2️⃣ 关键动作写 \"头微侧倾、分拣墨锭砚纸\"，整理文房的静态最出书卷气\n3️⃣ 调色写竹绿 / 苔绿 / 暖象牙 / 米白 / 深胡桃五色统一，冷暖衬托自然\n4️⃣ 镜头写 50mm + 中浅景深，案头文房细节最出电影感；负面词记得后补\n\t\n附件中包含完整提示词哦~\n#howto用好AI[话题]##AI工具[话题]#   #aha这也是艺术[话题]# #ai关键词[话题]# #AI生图[话题]# #AI插画[话题]# #ai[话题]# #AI生成[话题]# #AI绘画有点东西[话题]# #midjourney[话题]#",
+  "user": {
+    "userId": "694fb5790000000037000973",
+    "nickname": "AI创作不烧心",
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo326lr0abrk6d05qafmlsto2bjg6va62g",
+    "xsecToken": "ABm8vUwjasQ6B8HzJXZ4PSvYAv9wNVhUUk6SNCx5kgouk="
+  },
+  "imageList": [
+    {
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202611101510/4a47d13652b2cf73d76557a5a646d69b/spectrum/1040g0k0326um4qmh6e1g5qafmlsto2bj40s6qj0!nd_dft_wlteh_webp_3",
+      "livePhoto": false,
+      "height": 2544,
+      "url": "",
+      "traceId": "",
+      "infoList": [
+        {
+          "url": "http://sns-webpic-qc.xhscdn.com/202611101510/c55889134c5fd772c29cb9885800d1db/spectrum/1040g0k0326um4qmh6e1g5qafmlsto2bj40s6qj0!nd_prv_wlteh_webp_3",
+          "imageScene": "WB_PRV"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202611101510/4a47d13652b2cf73d76557a5a646d69b/spectrum/1040g0k0326um4qmh6e1g5qafmlsto2bj40s6qj0!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202611101510/c55889134c5fd772c29cb9885800d1db/spectrum/1040g0k0326um4qmh6e1g5qafmlsto2bj40s6qj0!nd_prv_wlteh_webp_3",
+      "stream": {},
+      "fileId": "spectrum/1040g0k0326um4qmh6e1g5qafmlsto2bj40s6qj0",
+      "width": 1904
+    },
+    {
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202611101510/cc59138949f73b2d96c9ff5b8128a613/spectrum/1040g0k0326um4qmh6e105qafmlsto2bjkrdcpag!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202611101510/339b9e5e8de98d1175b84f7930d7ada7/spectrum/1040g0k0326um4qmh6e105qafmlsto2bjkrdcpag!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202611101510/cc59138949f73b2d96c9ff5b8128a613/spectrum/1040g0k0326um4qmh6e105qafmlsto2bjkrdcpag!nd_prv_wlteh_webp_3",
+      "stream": {},
+      "width": 1904,
+      "traceId": "",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202611101510/339b9e5e8de98d1175b84f7930d7ada7/spectrum/1040g0k0326um4qmh6e105qafmlsto2bjkrdcpag!nd_dft_wlteh_webp_3",
+      "livePhoto": false,
+      "fileId": "spectrum/1040g0k0326um4qmh6e105qafmlsto2bjkrdcpag",
+      "height": 2544,
+      "url": ""
+    },
+    {
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202611101510/d299f4be12499d4244536f58db177bcf/spectrum/1040g0k0326um4qmh6e0g5qafmlsto2bjvk7qgj0!nd_dft_wlteh_webp_3",
+      "stream": {},
+      "fileId": "spectrum/1040g0k0326um4qmh6e0g5qafmlsto2bjvk7qgj0",
+      "height": 2544,
+      "width": 1904,
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202611101510/702c913ec78e765cd178d7c6e8435a3d/spectrum/1040g0k0326um4qmh6e0g5qafmlsto2bjvk7qgj0!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202611101510/d299f4be12499d4244536f58db177bcf/spectrum/1040g0k0326um4qmh6e0g5qafmlsto2bjvk7qgj0!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "livePhoto": false,
+      "url": "",
+      "traceId": "",
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202611101510/702c913ec78e765cd178d7c6e8435a3d/spectrum/1040g0k0326um4qmh6e0g5qafmlsto2bjvk7qgj0!nd_prv_wlteh_webp_3"
+    },
+    {
+      "traceId": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202611101510/50bce3370c066f4b9f474efecd047d97/spectrum/1040g0k0326um4qmh6e005qafmlsto2bjhdu11ho!nd_prv_wlteh_webp_3"
+        },
+        {
+          "url": "http://sns-webpic-qc.xhscdn.com/202611101510/fc2a91a14b0857e8531bfafeac37c6e8/spectrum/1040g0k0326um4qmh6e005qafmlsto2bjhdu11ho!nd_dft_wlteh_webp_3",
+          "imageScene": "WB_DFT"
+        }
+      ],
+      "stream": {},
+      "height": 2544,
+      "width": 1904,
+      "url": "",
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202611101510/50bce3370c066f4b9f474efecd047d97/spectrum/1040g0k0326um4qmh6e005qafmlsto2bjhdu11ho!nd_prv_wlteh_webp_3",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202611101510/fc2a91a14b0857e8531bfafeac37c6e8/spectrum/1040g0k0326um4qmh6e005qafmlsto2bjhdu11ho!nd_dft_wlteh_webp_3",
+      "livePhoto": false,
+      "fileId": "spectrum/1040g0k0326um4qmh6e005qafmlsto2bjhdu11ho"
+    }
+  ],
+  "xsecToken": "ABEg_wdeuacLYp3PMjoaXfKCd0UeSEC5s1vSJq8SQaoRU="
+}

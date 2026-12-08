@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "135-spirit-village-04",
+  "title": "绿衣少年与空廊异象",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "巨物与奇境",
+    "古风叙事"
+  ],
+  "tags": [
+    "绿衣少年",
+    "彩色地毯",
+    "红柱长廊",
+    "人脸特写"
+  ],
+  "series": "神去村场景拼图",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "三格分别是绿衣人物蜷坐在彩毯上、红柱长廊深处的蓝绿光雾、眉眼锐利的少年正面特写。"
+    },
+    {
+      "section": "构图",
+      "text": "上格以斜坐人物和几何地毯造成不安，中格用长廊单点透视拉出纵深，下格突然切至对称脸部近景。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "墨绿服装和朱红结构配蓝白雾气，面部以冷灰肤色与硬边发影刻画，精细但略诡异的二维与三维混合动画观感。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6b045b14000000002500bc2b",
+    "source_url": "https://www.xiaohongshu.com/explore/6b045b14000000002500bc2b?xsec_token=ABf76_LRg3WtoiFnNVo4pszYvnJqk8ePfQBToC9W45TOo=&xsec_source=pc_user",
+    "image_ids": [
+      "6b045b14000000002500bc2b-04"
+    ],
+    "analysis_note": "已实际查看原帖第 4 张图片，核对主体和具体物件、景别构图、配色、光照及材料。三格分别是绿衣人物蜷坐在彩毯上、红柱长廊深处的蓝绿光雾、眉眼锐利的少年正面特写。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

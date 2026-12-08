@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "id": "081-celestial-corridor-author",
+  "title": "云上回廊回望的仙女",
+  "platform": "Midjourney",
+  "language": "en",
+  "category": "图像生成",
+  "categories": [
+    "巨物与奇境",
+    "古风叙事",
+    "摄影与光影"
+  ],
+  "tags": [
+    "仙侠",
+    "第一人称",
+    "天宫",
+    "暖灯"
+  ],
+  "series": "云上回廊",
+  "positive_prompt": [
+    {
+      "section": "视角与主体",
+      "text": "First-person POV shot, foreground human hand reaching out toward the character, immersive interactive perspective, beautiful young chinese woman in flowing creamy-white fairy hanfu, turning head back and reaching hand towards viewer"
+    },
+    {
+      "section": "场景",
+      "text": "standing on ancient chinese covered corridor, rows of glowing paper lanterns hanging along the corridor, vermilion red pillars, upturned wooden eaves, fluttering sheer white silk curtains, sea of clouds surging beneath the corridor, grand heavenly palace buildings floating above clouds, deep dark starry night sky"
+    },
+    {
+      "section": "光线",
+      "text": "warm golden candle lantern glow, strong warm-cold color contrast, soft volumetric haze, atmospheric mist"
+    },
+    {
+      "section": "构图与镜头",
+      "text": "wide-angle dynamic handheld camera, slight lens distortion, strong perspective depth"
+    },
+    {
+      "section": "渲染风格",
+      "text": "hyper-realistic 3D render, UE5, Octane render, delicate translucent fabric texture, soft bloom light from lanterns, chinese dreamcore, oriental xianxia aesthetic, dark moody night atmosphere, 8K, cinematic quality"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "post_attachment",
+    "post_id": "6adef46c000000001a017fcd",
+    "source_url": "https://www.xiaohongshu.com/explore/6adef46c000000001a017fcd?xsec_token=ABdnSvJAPGB3E06JRRfMl_yvDIwvuasj0PlUBul4rtds4=&xsec_source=pc_user",
+    "image_ids": [
+      "6adef46c000000001a017fcd-01",
+      "6adef46c000000001a017fcd-02",
+      "6adef46c000000001a017fcd-03",
+      "6adef46c000000001a017fcd-04"
+    ],
+    "analysis_note": "逐字提取作者在帖子中公开附带的提示词文档。帖子未指定每张图的独立原词，标记为通用参考。",
+    "attachment_id": "7700860974719005787",
+    "attachment_url": "https://www.xiaohongshu.com/file/7700860974719005787?noteId=6adef46c000000001a017fcd&fileName=%E6%8F%90%E7%A4%BA%E8%AF%8D.docx&xsec_token=ABdnSvJAPGB3E06JRRfMl_yvDIwvuasj0PlUBul4rtds4=&xsec_source=note_detail_file&preRoute=Explore&source=NoteCard",
+    "attachment_path": "sources/attachments/6adef46c000000001a017fcd.docx"
+  },
+  "original_prompt": "First-person POV shot, foreground human hand reaching out toward the character, immersive interactive perspective, beautiful young chinese woman in flowing creamy-white fairy hanfu, turning head back and reaching hand towards viewer, standing on ancient chinese covered corridor, rows of glowing paper lanterns hanging along the corridor, vermilion red pillars, upturned wooden eaves, fluttering sheer white silk curtains, sea of clouds surging beneath the corridor, grand heavenly palace buildings floating above clouds, deep dark starry night sky, warm golden candle lantern glow, strong warm-cold color contrast, soft volumetric haze, atmospheric mist, wide-angle dynamic handheld camera, slight lens distortion, strong perspective depth, hyper-realistic 3D render, UE5, Octane render, delicate translucent fabric texture, soft bloom light from lanterns, chinese dreamcore, oriental xianxia aesthetic, dark moody night atmosphere, 8K, cinematic quality"
+}

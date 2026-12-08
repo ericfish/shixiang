@@ -1,0 +1,1277 @@
+{
+  "schema_version": "1.0",
+  "title": "拾像 · 灵感素材库提示词索引",
+  "prompts": [
+    {
+      "id": "001-3d-hand-drawn-illustration",
+      "title": "转三维手绘插画风格提示词",
+      "category": "图像风格转换",
+      "path": "prompts/style-transfer/001-3d-hand-drawn-illustration.json"
+    },
+    {
+      "id": "002-cat-realm-forest-rider",
+      "title": "猫之秘境｜森林少女骑巨猫",
+      "series": "猫之秘境",
+      "platform": "Midjourney",
+      "category": "图像生成",
+      "path": "prompts/midjourney/002-cat-realm-forest-rider.json"
+    },
+    {
+      "id": "003-cat-realm-lotus-courtyard",
+      "title": "猫之秘境｜树上俯拍分拣莲蓬",
+      "series": "猫之秘境",
+      "platform": "Midjourney",
+      "category": "图像生成",
+      "path": "prompts/midjourney/003-cat-realm-lotus-courtyard.json"
+    },
+    {
+      "id": "004-snowy-taoist-pavilion",
+      "title": "雪中道观｜亭中女子望山",
+      "platform": "Midjourney",
+      "category": "图像生成",
+      "path": "prompts/midjourney/004-snowy-taoist-pavilion.json"
+    },
+    {
+      "id": "005-song-dynasty-literati-gathering",
+      "title": "宋代文人雅集群像",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/general/005-song-dynasty-literati-gathering.json"
+    },
+    {
+      "id": "006-celestial-general-summons-tiger",
+      "title": "持虎符召唤巨虎女战神",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/general/006-celestial-general-summons-tiger.json"
+    },
+    {
+      "id": "007-song-dynasty-weaver-bronze-mirror",
+      "title": "宋代织女｜铜镜拈线",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/general/007-song-dynasty-weaver-bronze-mirror.json"
+    },
+    {
+      "id": "008-desert-ruler-magnetic-assembly",
+      "title": "沙漠统治者｜磁力聚械",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/general/008-desert-ruler-magnetic-assembly.json"
+    },
+    {
+      "id": "009-orbital-navigator-gravity-control",
+      "title": "轨道领航员｜重力聚合",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/general/009-orbital-navigator-gravity-control.json"
+    },
+    {
+      "id": "010-arctic-researcher-aurora-shield",
+      "title": "极地研究战士｜极光护盾",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/general/010-arctic-researcher-aurora-shield.json"
+    },
+    {
+      "id": "011-east-asian-judge-mirror-barrier",
+      "title": "东亚审判官｜镜片屏障",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/general/011-east-asian-judge-mirror-barrier.json"
+    },
+    {
+      "id": "012-colossal-lotus-lakeside-woman",
+      "title": "巨荷之下｜湖畔汉服女子",
+      "series": "中式巨物美学",
+      "platform": "Midjourney",
+      "category": "图像生成",
+      "path": "prompts/midjourney/012-colossal-lotus-lakeside-woman.json"
+    },
+    {
+      "id": "013-sheer-curtain-suspense",
+      "title": "纱帘窥影",
+      "series": "古风｜光影叙事",
+      "platform": "Midjourney",
+      "category": "图像生成",
+      "path": "prompts/midjourney/013-sheer-curtain-suspense.json"
+    },
+    {
+      "id": "014-grape-trellis-two-women",
+      "title": "葡萄架下双姝",
+      "series": "古风｜光影叙事",
+      "platform": "Midjourney",
+      "category": "图像生成",
+      "path": "prompts/midjourney/014-grape-trellis-two-women.json"
+    },
+    {
+      "id": "015-garden-study-ink-mishap",
+      "title": "书斋逸趣｜落墨相嗔",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/general/015-garden-study-ink-mishap.json"
+    },
+    {
+      "id": "016-bamboo-craftsman-daughter-basket-repair",
+      "title": "竹编父女｜修篮会心",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/general/016-bamboo-craftsman-daughter-basket-repair.json"
+    },
+    {
+      "id": "017-cyber-opera-identity",
+      "title": "赛博戏师｜镜前换身份",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/extracted/017-cyber-opera-identity.json"
+    },
+    {
+      "id": "018-apprentice-yawning-fox",
+      "title": "御兽学徒｜灵狐打哈欠",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/extracted/018-apprentice-yawning-fox.json"
+    },
+    {
+      "id": "019-tang-palace-lotus-gathering",
+      "title": "盛唐御苑｜画舫采莲",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/extracted/019-tang-palace-lotus-gathering.json"
+    },
+    {
+      "id": "020-wuxia-01",
+      "title": "留白武侠｜竹海",
+      "platform": "Midjourney",
+      "category": "图像生成",
+      "path": "prompts/extracted/020-wuxia-01.json"
+    },
+    {
+      "id": "021-wuxia-02",
+      "title": "留白武侠｜屋顶夜追",
+      "platform": "Midjourney",
+      "category": "图像生成",
+      "path": "prompts/extracted/021-wuxia-02.json"
+    },
+    {
+      "id": "022-wuxia-03",
+      "title": "留白武侠｜飞檐走壁",
+      "platform": "Midjourney",
+      "category": "图像生成",
+      "path": "prompts/extracted/022-wuxia-03.json"
+    },
+    {
+      "id": "023-wuxia-04",
+      "title": "留白武侠｜酒楼一战之后",
+      "platform": "Midjourney",
+      "category": "图像生成",
+      "path": "prompts/extracted/023-wuxia-04.json"
+    },
+    {
+      "id": "024-wuxia-05",
+      "title": "留白武侠｜湖面点水",
+      "platform": "Midjourney",
+      "category": "图像生成",
+      "path": "prompts/extracted/024-wuxia-05.json"
+    },
+    {
+      "id": "025-wuxia-06",
+      "title": "留白武侠｜闺房夜书",
+      "platform": "Midjourney",
+      "category": "图像生成",
+      "path": "prompts/extracted/025-wuxia-06.json"
+    },
+    {
+      "id": "026-wuxia-07",
+      "title": "留白武侠｜武当云海",
+      "platform": "Midjourney",
+      "category": "图像生成",
+      "path": "prompts/extracted/026-wuxia-07.json"
+    },
+    {
+      "id": "027-wuxia-08",
+      "title": "留白武侠｜瀑布后的山洞",
+      "platform": "Midjourney",
+      "category": "图像生成",
+      "path": "prompts/extracted/027-wuxia-08.json"
+    },
+    {
+      "id": "028-wuxia-09",
+      "title": "留白武侠｜剑与茶",
+      "platform": "Midjourney",
+      "category": "图像生成",
+      "path": "prompts/extracted/028-wuxia-09.json"
+    },
+    {
+      "id": "029-wuxia-10",
+      "title": "留白武侠｜碧崖石桥",
+      "platform": "Midjourney",
+      "category": "图像生成",
+      "path": "prompts/extracted/029-wuxia-10.json"
+    },
+    {
+      "id": "030-3201517e-scene-02",
+      "title": "胖将军｜列阵之前",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/030-3201517e-scene-02.json"
+    },
+    {
+      "id": "031-3201517e-scene-03",
+      "title": "雾中骑队",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/031-3201517e-scene-03.json"
+    },
+    {
+      "id": "032-3201517e-scene-04",
+      "title": "胖将军｜城外晨巡",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/032-3201517e-scene-04.json"
+    },
+    {
+      "id": "033-3201517e-scene-05",
+      "title": "城门前的驮马队",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/033-3201517e-scene-05.json"
+    },
+    {
+      "id": "034-3201517e-scene-06",
+      "title": "山雾远行",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/034-3201517e-scene-06.json"
+    },
+    {
+      "id": "035-3201517e-scene-07",
+      "title": "薄雾中的古城小屋",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/035-3201517e-scene-07.json"
+    },
+    {
+      "id": "036-3201517e-scene-08",
+      "title": "将军入城｜长矛剪影",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/036-3201517e-scene-08.json"
+    },
+    {
+      "id": "037-3201517e-scene-09",
+      "title": "将军与队伍",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/037-3201517e-scene-09.json"
+    },
+    {
+      "id": "038-3101f542-scene-02",
+      "title": "悬空体块｜冷光中庭",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/038-3101f542-scene-02.json"
+    },
+    {
+      "id": "039-3101f542-scene-03",
+      "title": "金色坍城｜悬浮楼体",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/039-3101f542-scene-03.json"
+    },
+    {
+      "id": "040-3101f542-scene-04",
+      "title": "暗野微光",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/040-3101f542-scene-04.json"
+    },
+    {
+      "id": "041-3101f542-scene-05",
+      "title": "赤红轴线｜巨构长廊",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/041-3101f542-scene-05.json"
+    },
+    {
+      "id": "042-3101f542-scene-06",
+      "title": "灰雾街心",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/042-3101f542-scene-06.json"
+    },
+    {
+      "id": "043-3101f542-scene-07",
+      "title": "琥珀露台｜几何城隙",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/043-3101f542-scene-07.json"
+    },
+    {
+      "id": "044-3101f542-scene-08",
+      "title": "光门之前",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/044-3101f542-scene-08.json"
+    },
+    {
+      "id": "045-3101f542-scene-09",
+      "title": "暗原孤亭",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/045-3101f542-scene-09.json"
+    },
+    {
+      "id": "046-3101f542-scene-10",
+      "title": "楼间日隙",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/046-3101f542-scene-10.json"
+    },
+    {
+      "id": "047-3101f542-scene-11",
+      "title": "金色竖窗大厅",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/047-3101f542-scene-11.json"
+    },
+    {
+      "id": "048-3101f542-scene-12",
+      "title": "蓝色裂隙｜巨门",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/048-3101f542-scene-12.json"
+    },
+    {
+      "id": "049-3101f542-scene-13",
+      "title": "蓝城异象｜悬球",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/049-3101f542-scene-13.json"
+    },
+    {
+      "id": "050-3101f542-scene-14",
+      "title": "倾覆城市｜蓝雾",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/050-3101f542-scene-14.json"
+    },
+    {
+      "id": "051-3101f542-scene-15",
+      "title": "悬石街口",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/051-3101f542-scene-15.json"
+    },
+    {
+      "id": "052-3101f542-scene-16",
+      "title": "失重街谷",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/052-3101f542-scene-16.json"
+    },
+    {
+      "id": "053-3101f542-scene-17",
+      "title": "地下红影",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/053-3101f542-scene-17.json"
+    },
+    {
+      "id": "054-3101f542-scene-18",
+      "title": "高墙下的跃影",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/054-3101f542-scene-18.json"
+    },
+    {
+      "id": "055-3101f542-scene-19",
+      "title": "暗室秋庭",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/055-3101f542-scene-19.json"
+    },
+    {
+      "id": "056-3101f542-scene-20",
+      "title": "水下废厅｜天光出口",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/056-3101f542-scene-20.json"
+    },
+    {
+      "id": "057-3101f542-scene-21",
+      "title": "倒置庭院",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/057-3101f542-scene-21.json"
+    },
+    {
+      "id": "058-3101f542-scene-22",
+      "title": "赤色站台",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/058-3101f542-scene-22.json"
+    },
+    {
+      "id": "059-3101f542-scene-23",
+      "title": "蓝光断层｜城市通道",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/059-3101f542-scene-23.json"
+    },
+    {
+      "id": "060-3101f542-scene-24",
+      "title": "玻璃幕墙内的日光",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/060-3101f542-scene-24.json"
+    },
+    {
+      "id": "061-030019ac-scene-01",
+      "title": "百鬼夜游｜红月仪仗",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/061-030019ac-scene-01.json"
+    },
+    {
+      "id": "062-030019ac-scene-02",
+      "title": "百鬼夜游｜伞下长队",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/062-030019ac-scene-02.json"
+    },
+    {
+      "id": "063-030019ac-scene-03",
+      "title": "百鬼夜游｜青烟高冠",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/063-030019ac-scene-03.json"
+    },
+    {
+      "id": "064-02013715-scene-02",
+      "title": "夜园｜月下曲松",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/064-02013715-scene-02.json"
+    },
+    {
+      "id": "065-02013715-scene-03",
+      "title": "夜园｜枝影压檐",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/065-02013715-scene-03.json"
+    },
+    {
+      "id": "066-02013715-scene-04",
+      "title": "夜园｜树下回廊",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/066-02013715-scene-04.json"
+    },
+    {
+      "id": "067-2902d7ba-scene-01",
+      "title": "湖兽秘境｜双层相遇",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/067-2902d7ba-scene-01.json"
+    },
+    {
+      "id": "068-2902d7ba-scene-02",
+      "title": "湖兽秘境｜绿丘潜游",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/068-2902d7ba-scene-02.json"
+    },
+    {
+      "id": "069-2902d7ba-scene-03",
+      "title": "湖兽秘境｜岸边凝望",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/069-2902d7ba-scene-03.json"
+    },
+    {
+      "id": "070-2902d7ba-scene-04",
+      "title": "湖兽秘境｜深林垂藤",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/070-2902d7ba-scene-04.json"
+    },
+    {
+      "id": "071-2902d7ba-scene-05",
+      "title": "湖兽秘境｜小舟与绿岛",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/071-2902d7ba-scene-05.json"
+    },
+    {
+      "id": "072-2902d7ba-scene-06",
+      "title": "湖兽秘境｜垂绿深潭",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/072-2902d7ba-scene-06.json"
+    },
+    {
+      "id": "073-2902d7ba-scene-07",
+      "title": "湖兽秘境｜叶间漫游",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/073-2902d7ba-scene-07.json"
+    },
+    {
+      "id": "074-2902d7ba-scene-08",
+      "title": "湖兽秘境｜绿幕之下",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/074-2902d7ba-scene-08.json"
+    },
+    {
+      "id": "075-1c00fe97-scene-01",
+      "title": "像素小镇｜晴日水巷",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/075-1c00fe97-scene-01.json"
+    },
+    {
+      "id": "076-1c00fe97-scene-02",
+      "title": "像素小镇｜花窗海湾",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/076-1c00fe97-scene-02.json"
+    },
+    {
+      "id": "077-1c00fe97-scene-03",
+      "title": "像素小镇｜橘色日落",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/077-1c00fe97-scene-03.json"
+    },
+    {
+      "id": "078-1c00fe97-scene-04",
+      "title": "像素小镇｜午后临水街",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/078-1c00fe97-scene-04.json"
+    },
+    {
+      "id": "079-paper-study-author",
+      "title": "案头理纸的东方女子",
+      "platform": "Midjourney",
+      "category": "图像生成",
+      "path": "prompts/extracted/079-paper-study-author.json"
+    },
+    {
+      "id": "080-brook-water-author",
+      "title": "溪边汲水的宋时少女",
+      "platform": "Midjourney",
+      "category": "图像生成",
+      "path": "prompts/extracted/080-brook-water-author.json"
+    },
+    {
+      "id": "081-celestial-corridor-author",
+      "title": "云上回廊回望的仙女",
+      "platform": "Midjourney",
+      "category": "图像生成",
+      "path": "prompts/extracted/081-celestial-corridor-author.json"
+    },
+    {
+      "id": "082-yard-chick-author",
+      "title": "掌上渡雏的农家少女",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/extracted/082-yard-chick-author.json"
+    },
+    {
+      "id": "083-peach-orchard-author",
+      "title": "桃下铺案的宋韵姊妹",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/extracted/083-peach-orchard-author.json"
+    },
+    {
+      "id": "084-song-summer-nap",
+      "title": "水榭午睡初醒",
+      "platform": "Midjourney",
+      "category": "图像生成",
+      "path": "prompts/extracted/084-song-summer-nap.json"
+    },
+    {
+      "id": "085-song-summer-lychee",
+      "title": "竹帘边剥荔枝",
+      "platform": "Midjourney",
+      "category": "图像生成",
+      "path": "prompts/extracted/085-song-summer-lychee.json"
+    },
+    {
+      "id": "086-watercolor-character-sheet-author",
+      "title": "通用水彩彩铅人物设定板",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/extracted/086-watercolor-character-sheet-author.json"
+    },
+    {
+      "id": "087-fantasy-station-author",
+      "title": "等待出发的旅人｜崖边机械车站",
+      "platform": "Midjourney",
+      "category": "图像生成",
+      "path": "prompts/extracted/087-fantasy-station-author.json"
+    },
+    {
+      "id": "088-song-summer-03",
+      "title": "隔荷看团扇",
+      "platform": "Midjourney",
+      "category": "图像生成",
+      "path": "prompts/inferred/088-song-summer-03.json"
+    },
+    {
+      "id": "089-song-summer-04",
+      "title": "荷塘岸边戏水",
+      "platform": "Midjourney",
+      "category": "图像生成",
+      "path": "prompts/inferred/089-song-summer-04.json"
+    },
+    {
+      "id": "090-song-summer-05",
+      "title": "暮色下放荷灯",
+      "platform": "Midjourney",
+      "category": "图像生成",
+      "path": "prompts/inferred/090-song-summer-05.json"
+    },
+    {
+      "id": "091-journey-west-01",
+      "title": "取经队伍齐步列阵",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/091-journey-west-01.json"
+    },
+    {
+      "id": "092-journey-west-02",
+      "title": "取经五人组换位合影",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/092-journey-west-02.json"
+    },
+    {
+      "id": "093-journey-west-03",
+      "title": "双翎猴将的长棍设定",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/093-journey-west-03.json"
+    },
+    {
+      "id": "094-journey-west-04",
+      "title": "蓝甲猪将正面造型",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/094-journey-west-04.json"
+    },
+    {
+      "id": "095-journey-west-05",
+      "title": "橙袍法师持杖",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/095-journey-west-05.json"
+    },
+    {
+      "id": "096-journey-west-06",
+      "title": "钴蓝壮汉与大珠串",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/096-journey-west-06.json"
+    },
+    {
+      "id": "097-journey-west-07",
+      "title": "白龙马与灰白鞍具",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/097-journey-west-07.json"
+    },
+    {
+      "id": "098-punk-three-kingdoms-01",
+      "title": "荧光月下的长须武将",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/098-punk-three-kingdoms-01.json"
+    },
+    {
+      "id": "099-punk-three-kingdoms-02",
+      "title": "青刃出鞘的盔甲近景",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/099-punk-three-kingdoms-02.json"
+    },
+    {
+      "id": "100-punk-three-kingdoms-03",
+      "title": "红底羽氅军师",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/100-punk-three-kingdoms-03.json"
+    },
+    {
+      "id": "101-punk-three-kingdoms-04",
+      "title": "长翎骷髅重甲",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/101-punk-three-kingdoms-04.json"
+    },
+    {
+      "id": "102-punk-three-kingdoms-05",
+      "title": "齿面鬼甲与链节",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/102-punk-three-kingdoms-05.json"
+    },
+    {
+      "id": "103-punk-three-kingdoms-06",
+      "title": "赤兽战士踏火而行",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/103-punk-three-kingdoms-06.json"
+    },
+    {
+      "id": "104-condor-heroes-01",
+      "title": "杨过小龙女与神雕",
+      "platform": "Midjourney",
+      "category": "图像生成",
+      "path": "prompts/inferred/104-condor-heroes-01.json"
+    },
+    {
+      "id": "105-condor-heroes-02",
+      "title": "双侠错步立于雕前",
+      "platform": "Midjourney",
+      "category": "图像生成",
+      "path": "prompts/inferred/105-condor-heroes-02.json"
+    },
+    {
+      "id": "106-condor-heroes-03",
+      "title": "墨衣双侠与高翅神雕",
+      "platform": "Midjourney",
+      "category": "图像生成",
+      "path": "prompts/inferred/106-condor-heroes-03.json"
+    },
+    {
+      "id": "107-condor-heroes-04",
+      "title": "雾蓝底独行剑客",
+      "platform": "Midjourney",
+      "category": "图像生成",
+      "path": "prompts/inferred/107-condor-heroes-04.json"
+    },
+    {
+      "id": "108-fengyi-wallpaper-01",
+      "title": "风仪三景拼图",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/108-fengyi-wallpaper-01.json"
+    },
+    {
+      "id": "109-fengyi-wallpaper-02",
+      "title": "古树湖上盘白龙",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/109-fengyi-wallpaper-02.json"
+    },
+    {
+      "id": "110-fengyi-wallpaper-03",
+      "title": "红花水岸与白鸟",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/110-fengyi-wallpaper-03.json"
+    },
+    {
+      "id": "111-fengyi-wallpaper-04",
+      "title": "笠下青衣持刃",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/111-fengyi-wallpaper-04.json"
+    },
+    {
+      "id": "112-fengyi-wallpaper-05",
+      "title": "巨木树下望湖阁",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/112-fengyi-wallpaper-05.json"
+    },
+    {
+      "id": "113-fengyi-wallpaper-06",
+      "title": "雾崖上独立朱衣人",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/113-fengyi-wallpaper-06.json"
+    },
+    {
+      "id": "114-fengyi-wallpaper-07",
+      "title": "疾风中的青衣骑士",
+      "platform": null,
+      "category": "图像生成",
+      "path": "prompts/inferred/114-fengyi-wallpaper-07.json"
+    },
+    {
+      "id": "115-eastern-spirit-roles-author-frog",
+      "title": "战国楚地青蛙妖贵妇",
+      "category": "图像生成",
+      "platform": "Midjourney",
+      "path": "prompts/extracted/115-eastern-spirit-roles-author-frog.json"
+    },
+    {
+      "id": "116-solarpunk-style-author-style",
+      "title": "太阳朋克通用风格转换模板",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/extracted/116-solarpunk-style-author-style.json"
+    },
+    {
+      "id": "117-eastern-epic-01",
+      "title": "旅人废墟与焚林三景封面",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/117-eastern-epic-01.json"
+    },
+    {
+      "id": "118-eastern-epic-02",
+      "title": "火墙前的古军剪影",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/118-eastern-epic-02.json"
+    },
+    {
+      "id": "119-eastern-epic-03",
+      "title": "幽洞巨虎与来访者",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/119-eastern-epic-03.json"
+    },
+    {
+      "id": "120-eastern-epic-04",
+      "title": "晴空下的草木高塔",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/120-eastern-epic-04.json"
+    },
+    {
+      "id": "121-eastern-epic-05",
+      "title": "洞中老虎的近景凝视",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/121-eastern-epic-05.json"
+    },
+    {
+      "id": "122-eastern-epic-06",
+      "title": "雪峰峡谷中的渺小旅队",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/122-eastern-epic-06.json"
+    },
+    {
+      "id": "123-eastern-epic-07",
+      "title": "暮蓝芦苇中的背篓旅人",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/123-eastern-epic-07.json"
+    },
+    {
+      "id": "124-eastern-epic-08",
+      "title": "青光下的古军大阵",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/124-eastern-epic-08.json"
+    },
+    {
+      "id": "125-eastern-epic-09",
+      "title": "红锦襁褓与蓝布襁褓",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/125-eastern-epic-09.json"
+    },
+    {
+      "id": "126-mechanical-fishing-01",
+      "title": "罗盘鱼竿旁的短发钓客",
+      "category": "图像生成",
+      "platform": "Midjourney",
+      "path": "prompts/inferred/126-mechanical-fishing-01.json"
+    },
+    {
+      "id": "127-mechanical-fishing-02",
+      "title": "芦苇间的背包机关",
+      "category": "图像生成",
+      "platform": "Midjourney",
+      "path": "prompts/inferred/127-mechanical-fishing-02.json"
+    },
+    {
+      "id": "128-mechanical-fishing-03",
+      "title": "白发仙人调试鱼竿",
+      "category": "图像生成",
+      "platform": "Midjourney",
+      "path": "prompts/inferred/128-mechanical-fishing-03.json"
+    },
+    {
+      "id": "129-mechanical-fishing-04",
+      "title": "帐篷前静坐的钓者",
+      "category": "图像生成",
+      "platform": "Midjourney",
+      "path": "prompts/inferred/129-mechanical-fishing-04.json"
+    },
+    {
+      "id": "130-mechanical-fishing-05",
+      "title": "远山湖畔的躺椅钓客",
+      "category": "图像生成",
+      "platform": "Midjourney",
+      "path": "prompts/inferred/130-mechanical-fishing-05.json"
+    },
+    {
+      "id": "131-mechanical-fishing-06",
+      "title": "白发钓客与随行机械",
+      "category": "图像生成",
+      "platform": "Midjourney",
+      "path": "prompts/inferred/131-mechanical-fishing-06.json"
+    },
+    {
+      "id": "132-spirit-village-01",
+      "title": "龙面水池与清衣旅人",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/132-spirit-village-01.json"
+    },
+    {
+      "id": "133-spirit-village-02",
+      "title": "猫神殿内的异客",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/133-spirit-village-02.json"
+    },
+    {
+      "id": "134-spirit-village-03",
+      "title": "赤壁室内与树洞聚会",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/134-spirit-village-03.json"
+    },
+    {
+      "id": "135-spirit-village-04",
+      "title": "绿衣少年与空廊异象",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/135-spirit-village-04.json"
+    },
+    {
+      "id": "136-spirit-village-05",
+      "title": "夜宴巨像与荧蓝狐影",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/136-spirit-village-05.json"
+    },
+    {
+      "id": "137-spirit-village-06",
+      "title": "日光榻榻米与银面老人",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/137-spirit-village-06.json"
+    },
+    {
+      "id": "138-spirit-village-07",
+      "title": "龙首木楼与鹿角灵兽",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/138-spirit-village-07.json"
+    },
+    {
+      "id": "139-spirit-village-08",
+      "title": "龙庭竹影与白狐",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/139-spirit-village-08.json"
+    },
+    {
+      "id": "140-spirit-village-09",
+      "title": "村口亭坐与夜路归人",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/140-spirit-village-09.json"
+    },
+    {
+      "id": "141-pastoral-megastructure-01",
+      "title": "旷野上的红白巨塔",
+      "category": "图像生成",
+      "platform": "Midjourney",
+      "path": "prompts/inferred/141-pastoral-megastructure-01.json"
+    },
+    {
+      "id": "142-pastoral-megastructure-02",
+      "title": "圆窗巨构与山间草地",
+      "category": "图像生成",
+      "platform": "Midjourney",
+      "path": "prompts/inferred/142-pastoral-megastructure-02.json"
+    },
+    {
+      "id": "143-pastoral-megastructure-03",
+      "title": "红圆标记的支脚高楼",
+      "category": "图像生成",
+      "platform": "Midjourney",
+      "path": "prompts/inferred/143-pastoral-megastructure-03.json"
+    },
+    {
+      "id": "144-pastoral-megastructure-04",
+      "title": "草甸上横悬的观景体",
+      "category": "图像生成",
+      "platform": "Midjourney",
+      "path": "prompts/inferred/144-pastoral-megastructure-04.json"
+    },
+    {
+      "id": "145-virtuality-retrofuture-01",
+      "title": "舱室与企业前台三景",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/145-virtuality-retrofuture-01.json"
+    },
+    {
+      "id": "146-virtuality-retrofuture-02",
+      "title": "黄窗舱门长廊",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/146-virtuality-retrofuture-02.json"
+    },
+    {
+      "id": "147-virtuality-retrofuture-03",
+      "title": "蓝光客房里的橙色床舱",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/147-virtuality-retrofuture-03.json"
+    },
+    {
+      "id": "148-virtuality-retrofuture-04",
+      "title": "蓝夜里的空椅与粉屏",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/148-virtuality-retrofuture-04.json"
+    },
+    {
+      "id": "149-virtuality-retrofuture-05",
+      "title": "线缆汇聚的空办公室",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/149-virtuality-retrofuture-05.json"
+    },
+    {
+      "id": "150-virtuality-retrofuture-06",
+      "title": "厚壳绿屏电脑特写",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/150-virtuality-retrofuture-06.json"
+    },
+    {
+      "id": "151-virtuality-retrofuture-07",
+      "title": "红地毯上的极简企业前台",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/151-virtuality-retrofuture-07.json"
+    },
+    {
+      "id": "152-virtuality-retrofuture-08",
+      "title": "暗红大厅里的悬线前台",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/152-virtuality-retrofuture-08.json"
+    },
+    {
+      "id": "153-virtuality-retrofuture-09",
+      "title": "橘色舱门的结构拆解",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/153-virtuality-retrofuture-09.json"
+    },
+    {
+      "id": "154-virtuality-retrofuture-10",
+      "title": "圆形线缆核心的设定图",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/154-virtuality-retrofuture-10.json"
+    },
+    {
+      "id": "155-virtuality-retrofuture-11",
+      "title": "办公室剖开的轴测设定",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/155-virtuality-retrofuture-11.json"
+    },
+    {
+      "id": "156-virtuality-retrofuture-12",
+      "title": "三角企业接待台设计稿",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/156-virtuality-retrofuture-12.json"
+    },
+    {
+      "id": "157-cloud-cities-01",
+      "title": "白塔红檐的云间城邦",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/157-cloud-cities-01.json"
+    },
+    {
+      "id": "158-cloud-cities-02",
+      "title": "瀑布环绕的高层空中城",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/158-cloud-cities-02.json"
+    },
+    {
+      "id": "159-cyber-wuxia-city-01",
+      "title": "空中宗门与霓虹街巷",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/159-cyber-wuxia-city-01.json"
+    },
+    {
+      "id": "160-cyber-wuxia-city-02",
+      "title": "巨轮钢架上的城阙枢纽",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/160-cyber-wuxia-city-02.json"
+    },
+    {
+      "id": "161-cyber-wuxia-city-03",
+      "title": "夜城高楼间的霓虹谷",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/161-cyber-wuxia-city-03.json"
+    },
+    {
+      "id": "162-cyber-wuxia-city-04",
+      "title": "雨后旧街的青金灯火",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/162-cyber-wuxia-city-04.json"
+    },
+    {
+      "id": "163-vertical-ruins-01",
+      "title": "垂直废城的生活剖面",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/163-vertical-ruins-01.json"
+    },
+    {
+      "id": "164-delivery-fashion-01",
+      "title": "红色快餐骑手海报",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/164-delivery-fashion-01.json"
+    },
+    {
+      "id": "165-delivery-fashion-02",
+      "title": "芥末黄宽衣配送骑手",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/165-delivery-fashion-02.json"
+    },
+    {
+      "id": "166-delivery-fashion-03",
+      "title": "奶白长风衣的配送少女",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/166-delivery-fashion-03.json"
+    },
+    {
+      "id": "167-delivery-fashion-04",
+      "title": "米灰风衣电车骑手",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/167-delivery-fashion-04.json"
+    },
+    {
+      "id": "168-delivery-fashion-05",
+      "title": "黑白工装与咖啡外卖箱",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/168-delivery-fashion-05.json"
+    },
+    {
+      "id": "169-delivery-fashion-06",
+      "title": "薄荷绿骑手的夜路封面",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/169-delivery-fashion-06.json"
+    },
+    {
+      "id": "170-historical-model-sheets-01",
+      "title": "朱袍宗族长者设定页",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/170-historical-model-sheets-01.json"
+    },
+    {
+      "id": "171-historical-model-sheets-02",
+      "title": "山野医者的动作与药具",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/171-historical-model-sheets-02.json"
+    },
+    {
+      "id": "172-historical-model-sheets-03",
+      "title": "石青长衫书生参议设定",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/172-historical-model-sheets-03.json"
+    },
+    {
+      "id": "173-historical-model-sheets-04",
+      "title": "褐衣府中管事设定页",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/173-historical-model-sheets-04.json"
+    },
+    {
+      "id": "174-historical-model-sheets-05",
+      "title": "青裙管家女子设定板",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/174-historical-model-sheets-05.json"
+    },
+    {
+      "id": "175-historical-model-sheets-06",
+      "title": "宗祠会客堂的空间设定",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/175-historical-model-sheets-06.json"
+    },
+    {
+      "id": "176-historical-model-sheets-07",
+      "title": "青灰长裙女子的角色设定",
+      "category": "图像生成",
+      "platform": null,
+      "path": "prompts/inferred/176-historical-model-sheets-07.json"
+    },
+    {
+      "id": "177-eastern-spirit-roles-01",
+      "title": "茶宴与精怪双人封面",
+      "category": "图像生成",
+      "platform": "Midjourney",
+      "path": "prompts/inferred/177-eastern-spirit-roles-01.json"
+    },
+    {
+      "id": "178-eastern-spirit-roles-03",
+      "title": "端药碗的白兔药师",
+      "category": "图像生成",
+      "platform": "Midjourney",
+      "path": "prompts/inferred/178-eastern-spirit-roles-03.json"
+    },
+    {
+      "id": "179-eastern-spirit-roles-04",
+      "title": "持香炉的赤狐司香官",
+      "category": "图像生成",
+      "platform": "Midjourney",
+      "path": "prompts/inferred/179-eastern-spirit-roles-04.json"
+    },
+    {
+      "id": "180-eastern-spirit-roles-05",
+      "title": "青袍锦鲤小侯爷",
+      "category": "图像生成",
+      "platform": "Midjourney",
+      "path": "prompts/inferred/180-eastern-spirit-roles-05.json"
+    },
+    {
+      "id": "181-eastern-spirit-roles-06",
+      "title": "长夜提灯的黄鼬使者",
+      "category": "图像生成",
+      "platform": "Midjourney",
+      "path": "prompts/inferred/181-eastern-spirit-roles-06.json"
+    }
+  ]
+}

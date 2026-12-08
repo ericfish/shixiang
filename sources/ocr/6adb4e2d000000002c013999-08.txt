@@ -1,0 +1,11 @@
+ENGLISH PROMPT - MIDJOURNEY
+
+Wuxia film still, extreme wide shot at dawn, the master
+swordsman in grey-white robes sits in meditation on a narrow
+stone ledge of a sheer cliff above a sea of clouds, the roofs of
+a Taoist temple far below among dark pines, the figure tiny
+against the vast mountain, first pale light on the cloud tops,
+palette of pale grey, white and soft jade, 35mm film, stillness
+of the Tao --no armor, saturated colors, cartoon, 3D render,
+text, watermark --chaos 3 --ar 16:9 --raw -- profile ieuavic
+--stylize 150 --hd --v 8.2

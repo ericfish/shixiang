@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "106-condor-heroes-03",
+  "title": "墨衣双侠与高翅神雕",
+  "platform": "Midjourney",
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "古风叙事",
+    "插画与风格"
+  ],
+  "tags": [
+    "墨色披风",
+    "高低错位",
+    "巨雕",
+    "英雄群像"
+  ],
+  "series": "神雕侠侣",
+  "positive_prompt": [
+    {
+      "section": "主体与画面",
+      "text": "玄衣男子的宽披风铺向左侧，白衣女子位置偏下，神雕高居右后，三者紧密相叠。"
+    },
+    {
+      "section": "构图",
+      "text": "三角式全身群像把黑衣人物推到左前，白衣人物落到右下，巨雕展开肩羽压住右上，米白背景只带少量山形虚影。"
+    },
+    {
+      "section": "色彩、光影与质感",
+      "text": "用黑灰、赭灰和冷白的大色块表现披风、丝绸与羽毛，边缘以碎笔强化风吹质感，保留平涂武侠设定风格。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6aed2c10000000002501f1d6",
+    "source_url": "https://www.xiaohongshu.com/explore/6aed2c10000000002501f1d6?xsec_token=AB2cIFTCcL_oP1zIjxtpf5Vc4lfElAxm-FvTG8xjZX4bA=&xsec_source=pc_user",
+    "image_ids": [
+      "6aed2c10000000002501f1d6-03"
+    ],
+    "analysis_note": "已查看第 3 张原图。玄衣男子的宽披风铺向左侧，白衣女子位置偏下，神雕高居右后，三者紧密相叠。据可见的构图、光照、色彩和材质编写。"
+  }
+}

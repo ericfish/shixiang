@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "id": "021-wuxia-02",
+  "title": "留白武侠｜屋顶夜追",
+  "platform": "Midjourney",
+  "language": "en",
+  "category": "图像生成",
+  "categories": [
+    "古风叙事",
+    "摄影与光影"
+  ],
+  "tags": [
+    "武侠",
+    "留白",
+    "胶片",
+    "青灰紫色调",
+    "屋顶夜追"
+  ],
+  "positive_prompt": [
+    {
+      "section": "图片中的英文提示词",
+      "text": "Wuxia film still, high wide shot across moonlit grey tiled rooftops of old Beijing at night, a young woman in a black night outfit with a dark face veil runs along a roof ridge, a woman in plain dark blue robes leaps after her from a neighboring roof several meters behind, cold blue moonlight, warm lantern glow rising from the alleys below, robes streaming in the wind, 35mm film grain, palette of slate blue, grey and a touch of amber"
+    }
+  ],
+  "negative_prompt": "armor, neon, cartoon, 3D render, merged bodies, extra limbs, text, watermark",
+  "parameters": {
+    "chaos": 3,
+    "aspect_ratio": "16:9",
+    "raw": true,
+    "profile": [
+      "ieuavlc"
+    ],
+    "stylize": 150,
+    "hd": true,
+    "version": "8.2",
+    "no": [
+      "armor",
+      "neon",
+      "cartoon",
+      "3D render",
+      "merged bodies",
+      "extra limbs",
+      "text",
+      "watermark"
+    ]
+  },
+  "parameters_raw": "--no armor, neon, cartoon, 3D render, merged bodies, extra limbs, text, watermark --chaos 3 --ar 16:9 --raw --profile ieuavlc --stylize 150 --hd --v 8.2",
+  "provenance": {
+    "type": "image_ocr",
+    "post_id": "6adb4e2d000000002c013999",
+    "source_url": "https://www.xiaohongshu.com/board/6ac51900000000000c03511b/6adb4e2d000000002c013999?xsec_token=AB2T_SFg-azmicIwdFdQWf71A9tcEHyhZYZWJx769pJ_k=&xsec_source=",
+    "image_ids": [
+      "6adb4e2d000000002c013999-03"
+    ],
+    "analysis_note": "从源图右栏英文提示词转录，合并换行并结合放大图校正 OCR 误识别；profile 经源图核对为 ieuavlc。原始 OCR 文本保存在 sources/ocr/。"
+  },
+  "editorial_notes": [
+    "作者原文与帖子快照保存在 sources/ 中，原始图片保存在 assets/images/ 中。"
+  ],
+  "assembly": {
+    "full_prompt": "依次用换行连接 positive_prompt 中的 text；按需添加反向提示词与 parameters_raw。"
+  },
+  "series": "留白武侠",
+  "original_prompt": "Wuxia film still, high wide shot across moonlit grey tiled rooftops of old Beijing at night, a young woman in a black night outfit with a dark face veil runs along a roof ridge, a woman in plain dark blue robes leaps after her from a neighboring roof several meters behind, cold blue moonlight, warm lantern glow rising from the alleys below, robes streaming in the wind, 35mm film grain, palette of slate blue, grey and a touch of amber --no armor, neon, cartoon, 3D render, merged bodies, extra limbs, text, watermark --chaos 3 --ar 16:9 --raw --profile ieuavlc --stylize 150 --hd --v 8.2"
+}

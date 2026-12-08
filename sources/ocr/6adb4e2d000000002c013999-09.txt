@@ -1,0 +1,10 @@
+ENGLISH PROMPT - MIDJOURNEY
+
+Wuxia film still, medium wide shot inside a mountain cave
+behind a curtain of falling water, the young woman in pale
+green silk sits against the wet rock catching her breath, her
+robes damp, her sword lying beside her, green light filtering
+through the waterfall onto her face, moss and ferns on the
+stone, 35mm film, wounded but unbowed --no blood, armor,
+cartoon, 3D render, distorted hands, text, watermark --chaos 3
+--ar 16:9 --raw --profile leuavic --stylize 150 --hd --v8.2

@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "id": "6adf2173000000001401beda",
+  "platform": "xiaohongshu",
+  "source_url": "https://www.xiaohongshu.com/board/6ac51900000000000c03511b/6adf2173000000001401beda?xsec_token=ABUwPaz1lv5BzrxC-qDyTthbloP87zPNaJTsn6VyHTayg=&xsec_source=",
+  "fetched_at": "2026-10-31T07:30:30.491Z",
+  "status": "downloaded",
+  "images": [
+    {
+      "id": "6adf2173000000001401beda-01",
+      "order": 1,
+      "source_file_id": "spectrum/1040g34o326pj1lnt4c405or1uli7rdnnane8cf8",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202610311530/5d1fa977d3cc3945461872491443a386/spectrum/1040g34o326pj1lnt4c405or1uli7rdnnane8cf8!nd_dft_wlteh_webp_3",
+      "source_width": 766,
+      "source_height": 1024,
+      "status": "downloaded",
+      "path": "assets/images/6adf2173000000001401beda/01.webp",
+      "content_type": "image/webp",
+      "bytes": 43498,
+      "sha256": "6f81435983bc9fd65ac5059c1f093649d5ad5a881f6be0e90f07c0cf136ab10f",
+      "thumbnail": "assets/thumbnails/6adf2173000000001401beda/01.jpg",
+      "width": 766,
+      "height": 1024
+    },
+    {
+      "id": "6adf2173000000001401beda-02",
+      "order": 2,
+      "source_file_id": "spectrum/1040g34o326pj1lnt4c4g5or1uli7rdnni0qk2to",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202610311530/2b6bf6527e902d6f7f0457433d61ecae/spectrum/1040g34o326pj1lnt4c4g5or1uli7rdnni0qk2to!nd_dft_wlteh_webp_3",
+      "source_width": 766,
+      "source_height": 1024,
+      "status": "downloaded",
+      "path": "assets/images/6adf2173000000001401beda/02.webp",
+      "content_type": "image/webp",
+      "bytes": 54586,
+      "sha256": "9c789e9258f13c329d88408f0dde1efdc55ae57e3769176254eb5086ef69cbfb",
+      "thumbnail": "assets/thumbnails/6adf2173000000001401beda/02.jpg",
+      "width": 766,
+      "height": 1024
+    },
+    {
+      "id": "6adf2173000000001401beda-03",
+      "order": 3,
+      "source_file_id": "spectrum/1040g34o326pj1lnt4c505or1uli7rdnn5io9uvg",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202610311530/54e9add7080b171113e0dc8eb4591efe/spectrum/1040g34o326pj1lnt4c505or1uli7rdnn5io9uvg!nd_dft_wlteh_webp_3",
+      "source_width": 766,
+      "source_height": 1024,
+      "status": "downloaded",
+      "path": "assets/images/6adf2173000000001401beda/03.webp",
+      "content_type": "image/webp",
+      "bytes": 46770,
+      "sha256": "183d67c8536824d7e3c02523ba474c94ba05ed30e998b4fdff27d071dae052bc",
+      "thumbnail": "assets/thumbnails/6adf2173000000001401beda/03.jpg",
+      "width": 766,
+      "height": 1024
+    },
+    {
+      "id": "6adf2173000000001401beda-04",
+      "order": 4,
+      "source_file_id": "spectrum/1040g34o326pj1lnt4c5g5or1uli7rdnng2pc0m8",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202610311530/9691ee7198bc6895ea5987e0649b5cf0/spectrum/1040g34o326pj1lnt4c5g5or1uli7rdnng2pc0m8!nd_dft_wlteh_webp_3",
+      "source_width": 766,
+      "source_height": 1024,
+      "status": "downloaded",
+      "path": "assets/images/6adf2173000000001401beda/04.webp",
+      "content_type": "image/webp",
+      "bytes": 40048,
+      "sha256": "acc20a6ec3554101f2f3cb58940fd09d2f5907ec6d958b6b32786dff6772d85b",
+      "thumbnail": "assets/thumbnails/6adf2173000000001401beda/04.jpg",
+      "width": 766,
+      "height": 1024
+    }
+  ],
+  "prompt_ids": [
+    "004-snowy-taoist-pavilion"
+  ],
+  "title": "Midjourney练习 | 提示词解析",
+  "description": "✨AI 生图提示词保姆级拆解｜雪中道观凭栏望山\n很多宝子写提示词只会堆砌单词，出图却一言难尽！AI 提示词有固定结构，拆开每一部分、按需替换就能出高质量图👇\n\t\n【主体】中式雪中道观旁的敞木亭，竖构图；白雪覆檐与深木柱框住层层青蓝灰远峰与雾谷；一位年轻女道姑盘腿坐在素垫上，位于画面左侧，半侧身背对镜头，望向迷蒙远山；略俯视的全景侧拍，完整呈现她、木栏与对面空垫，她约占半幅画面高；目光柔软悠远，双手轻搭在木栏上\n【妆造服饰】长黑发半束于简单道冠下；白色交领道袍外罩半透墨黑薄纱\n【场景环境】素垫旁地面搁一只未动的白瓷茶杯；右侧来风把发与纱往左吹，卷起零散雪片；白雪覆檐、深木柱、层叠蓝灰远峰与雾谷\n【光影】右上柔和日光，雪反射补光；白、黑、蓝灰、木棕四色调\n【构图 & 镜头】略俯视的全景侧拍；35mm 镜头，中度深景深\n【风格质感】中式电影实拍静帧质感\n【负面提示词】no modern objects, no plastic, no text, no watermark, low resolution, blurry, deformed, oversaturated\n\t\n💡提示词干货小 Tips\n1️⃣ 关键词顺序有优先级！雪中道观 + 竖构图定调放最前\n2️⃣ 望山写半侧身背对镜头 + 目光悠远 + 双手搭栏，定静感\n3️⃣ 风写右侧来风把发纱往左吹 + 卷起雪片，动势都来自风\n4️⃣ 出片参数 --chaos 5 --ar 3:4 --stylize 550 --hd 记得带上\n\t\n附件中包含完整提示词哦~\n#howto用好AI[话题]# #发文档领流量[话题]# #aha这也是艺术[话题]# #ai关键词[话题]# #AI生图[话题]# #AI插画[话题]# #ai[话题]# #AI生成[话题]# #AI绘画有点东西[话题]# #midjourney[话题]#",
+  "author": {
+    "id": "6361f564000000001f01b6f7",
+    "name": "一键AI美图提示词"
+  },
+  "source_tags": [
+    "howto用好AI",
+    "发文档领流量",
+    "aha这也是艺术",
+    "ai关键词",
+    "AI生图",
+    "AI插画",
+    "ai",
+    "AI生成",
+    "AI绘画有点东西",
+    "midjourney"
+  ],
+  "published_at": "2026-10-28T12:28:04.000Z",
+  "type": "normal",
+  "resolved_url": "https://www.xiaohongshu.com/explore/6adf2173000000001401beda?xsec_token=ABUwPaz1lv5BzrxC-qDyTthbloP87zPNaJTsn6VyHTayg%3D&xsec_source=pc_feed",
+  "curation_status": "reviewed"
+}

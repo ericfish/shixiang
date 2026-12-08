@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f4f0">
+  <title>拾像 · 灵感素材库</title>
+  <link rel="stylesheet" href="web/style.css">
+  <script defer src="data/library.js"></script>
+  <script defer src="web/collect.js"></script>
+  <script defer src="web/app.js"></script>
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#" aria-label="拾像首页"><span class="brand-mark">拾</span><span>拾像<span class="brand-sub">灵感素材库</span></span></a>
+    <nav id="main-nav" aria-label="主要导航">
+      <button class="nav-button active" data-view="materials">全部素材</button>
+      <button class="nav-button" data-view="prompts">提示词</button>
+      <button class="nav-button" data-view="favorites">我的收藏 <span id="favorite-count">0</span></button>
+      <button class="nav-button" data-view="sources">来源帖子</button>
+    </nav>
+    <button hidden id="collect" class="primary-button">＋ 对话收藏</button><div class="local-badge"><i></i> 本地素材库</div>
+  </header>
+  <div class="layout">
+    <aside class="sidebar" aria-label="素材筛选">
+      <div class="sidebar-heading">我的素材 <span>COLLECTION</span></div>
+      <button class="category-button active" data-category=""><span>◈ &nbsp;全部分类</span><span id="all-count"></span></button>
+      <div id="category-list"></div>
+      <div class="sidebar-heading separated">提示词来源</div>
+      <label class="radio-row"><input type="radio" name="origin" value="" checked> 全部来源</label>
+      <label class="radio-row"><input type="radio" name="origin" value="original"> 原文提示词</label>
+      <label class="radio-row"><input type="radio" name="origin" value="image_inferred"> 图片反推 <span class="small-dot"></span></label>
+      <div class="sidebar-heading separated">素材类型</div>
+      <label class="radio-row"><input type="radio" name="role" value="" checked> 全部类型</label>
+      <label class="radio-row"><input type="radio" name="role" value="example" > 示例图片</label>
+      <label class="radio-row"><input type="radio" name="role" value="cover"> 封面 / 教程图</label>
+      <div class="sidebar-footer"><span class="sidebar-symbol">✳</span><p>把灵感留下来。<br>让下一次创作，轻一点。</p><button id="export-button" class="text-button">导出分类与标签 ↗</button></div>
+    </aside>
+    <main>
+      <section class="intro">
+        <div><div class="eyebrow">A LITTLE ARCHIVE OF INSPIRATION</div><h1>让好灵感，有迹可循<span>。</span></h1><p>收藏画面，也收藏它的来处。找到喜欢的，一键带走提示词。</p></div>
+        <div id="stats" class="stats" aria-label="素材库统计"></div>
+      </section>
+      <section class="workspace" aria-label="素材列表">
+        <div class="search-row">
+          <div class="search-box"><span class="search-icon" aria-hidden="true">⌕</span><input id="search" type="search" autocomplete="off" placeholder="搜索画面、风格、标签或提示词…" aria-label="搜索素材"><kbd>⌘ K</kbd></div>
+          <label class="sort-control"><span class="sr-only">排列顺序</span><select id="sort"><option value="collection">最新添加</option><option value="title">名称排序</option><option value="portrait">竖图优先</option><option value="landscape">横图优先</option></select></label>
+        </div>
+        <div class="tags-row"><span class="muted">灵感标签</span><div id="tag-list"></div><button id="show-tags" class="text-button">更多 ＋</button></div>
+        <div class="results-bar"><div><h2 id="view-title">全部素材</h2><span id="result-count" class="muted"></span></div><div id="active-filters"></div><button id="reset-filters" class="text-button" hidden>清除筛选</button></div>
+        <div id="gallery" class="gallery"></div>
+        <div id="empty" class="empty" hidden><div>⌕</div><h3>还没有找到这样的灵感</h3><p>试试其他关键词，或清除当前筛选。</p><button id="empty-reset" class="primary-button">清除筛选</button></div>
+      </section>
+      <footer class="page-footer"><span>拾像 · 为下一次创作留一点灵感</span><span id="footer-info"></span></footer>
+    </main>
+  </div>
+  <dialog id="detail-dialog" class="detail-dialog" aria-labelledby="detail-title"><div id="detail-content"></div></dialog>
+  <dialog id="edit-dialog" class="edit-dialog" aria-labelledby="edit-title"><form id="edit-form"><h2 id="edit-title">整理素材</h2><p class="muted">使用逗号分隔，可添加多个分类和标签。</p><label>分类<input id="edit-categories" required placeholder="古风叙事, 摄影与光影"></label><label>标签<textarea id="edit-tags" rows="4" placeholder="宋代, 柔光, 双人构图"></textarea></label><p id="edit-status" class="muted"></p><div class="edit-actions"><button type="button" class="secondary-button" id="cancel-edit">取消</button><button class="primary-button" type="submit">保存整理</button></div></form></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <dialog id="chat">
+    <div class="chat-head"><strong>对话收藏</strong><small>Codex CLI</small><button id="fresh">新对话</button><button id="dismiss" aria-label="关闭对话">×</button></div>
+    <div id="thread">
+      <div class="welcome"><b>想留下哪些画面？</b><p>粘贴一个帖子、网页或图片链接，告诉我你的筛选条件。每次最多查看前 20 张候选图。</p><button id="sample">只选竖版风景，跳过封面和文字图 ↘</button></div>
+      <div id="messages" aria-live="polite"></div>
+      <div id="choices"></div>
+    </div>
+    <div id="selection" hidden><button id="all">全选</button><button id="none">清空</button><button id="save" class="primary-button"></button></div>
+    <div id="composer">
+      <textarea rows="3" id="request" maxlength="8000" placeholder="粘贴链接，或继续说「只保留第 2 张」…" aria-label="给 Codex 发消息"></textarea>
+      <div><button id="source">打开来源页 / 登录 ↗</button><span id="stage" role="status"></span><button class="primary-button" id="send">发送 ↑</button></div>
+    </div>
+    <small class="privacy">发送后，Codex 会收到对话、页面正文与图片预览。确认收藏后才会保存原图。</small>
+  </dialog>
+</body>
+</html>

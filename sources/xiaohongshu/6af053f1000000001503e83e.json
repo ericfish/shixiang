@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "id": "6af053f1000000001503e83e",
+  "platform": "xiaohongshu",
+  "source_url": "https://www.xiaohongshu.com/explore/6af053f1000000001503e83e?xsec_token=ABvo4EIvr21bZ7DY8tUzpbNAyhgYFTXVFbmdVW9juqFH8=&xsec_source=pc_user",
+  "fetched_at": "2026-11-10T07:15:53.106Z",
+  "status": "downloaded",
+  "images": [
+    {
+      "id": "6af053f1000000001503e83e-01",
+      "order": 1,
+      "source_file_id": "notes_pre_post/1040g3k8327acc108n66g5oo4hfb4hg85uh49cl8",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202611101515/1a2991d4911245a7581ee7c2c76cf25a/notes_pre_post/1040g3k8327acc108n66g5oo4hfb4hg85uh49cl8!nd_dft_wgth_webp_3",
+      "source_width": 2297,
+      "source_height": 1280,
+      "status": "downloaded",
+      "path": "assets/images/6af053f1000000001503e83e/01.webp",
+      "content_type": "image/webp",
+      "bytes": 146862,
+      "sha256": "4b9b87f542fc67a412cd7186a90d619c1bb1ba805b25b32d55614fdfbf2cb2c2",
+      "thumbnail": "assets/thumbnails/6af053f1000000001503e83e/01.jpg",
+      "width": 1938,
+      "height": 1080
+    }
+  ],
+  "prompt_ids": [
+    "087-fantasy-station-author"
+  ],
+  "title": " MJ审美积累Day6｜等待出发的旅人",
+  "description": "🎞️画面描述\n象牙色柔和天空下，一座充满幻想感的特殊车站静静伫立。左侧是风化抹灰与木料搭建的站房，岩壁爬满常春藤，深檐垂着暖调吊灯，泛黄地图钉在墙面，木椅安静安放，身着深青外套、赭色挎包的年轻旅人站在操控位。画面中心黄铜手轮搭配外露传动杆件，刹车杆、锁销、承重滚轮等机械结构清晰可见，细节丰富。右侧悬挑曲轨上架着楔形木质观景舱，微微偏移尚未对接，舱内配有长椅与倾斜地图桌，宽大窗口朝向水域；底部青苔石墙、低矮灌木，远景是水彩质感的水库岛屿与连绵层山，整幅画面弥漫着安静、满怀期待的氛围感，像即将开启一场旷野漫游冒险。\n\t\n📝提示词\n英文原词：\n2D side scrolling adventure game environment, medium wide horizontal composition, orthographic front elevation, no perspective distortion. Warm Japanese animation aesthetics, retro mechanical fantasy, transparent hand painted watercolor style, translucent washes, paper grain, ivory sky. Left: weathered plaster and timber station against ivy covered rock wall, warm pendant lamp under deep eaves, yellowed map pinned to wall, wooden bench. A young traveler in dark teal coat and ochre satchel stands full body (~1/7 image height) at controls. Center: brass handwheel connected via exposed transmission rods to turning mechanism below, brake lever, threshold locking pin; structural cutaway reveals stationary supports, central vertical pivot, load bearing rollers. Right: wedge shaped timber observation room on cantilevered curved rail, slightly turned and undocked, entrance barrier closed, wooden bench and sloping map desk inside, broad reservoir facing aperture, ochre alignment mark on rail. Base: moss covered stone retaining wall, small shrubs. Background: soft watercolor reservoir islands and layered mountains. Quiet anticipation. 16:9. --chaos 5 --ar 16:9 --profile 89xrdly h1brtgu d7wsxqx --hd\n\t\n#ai[话题]# #AI创作[话题]# #AIGC[话题]# #超现实场景[话题]# #旅途中的人[话题]# #概念场景[话题]# #AI插画[话题]# #人工智能艺术[话题]# #travel[话题]# #场景插画[话题]#",
+  "author": {
+    "id": "63048bd6000000001200c105",
+    "name": "AI斯叽STUDIO"
+  },
+  "source_tags": [
+    "ai",
+    "AI创作",
+    "AIGC",
+    "超现实场景",
+    "旅途中的人",
+    "概念场景",
+    "AI插画",
+    "人工智能艺术",
+    "travel",
+    "场景插画"
+  ],
+  "published_at": "2026-11-08T10:50:25.000Z",
+  "type": "normal",
+  "resolved_url": "https://www.xiaohongshu.com/explore/6af053f1000000001503e83e?xsec_token=ABvo4EIvr21bZ7DY8tUzpbNAyhgYFTXVFbmdVW9juqFH8=&xsec_source=pc_feed",
+  "curation_status": "reviewed"
+}

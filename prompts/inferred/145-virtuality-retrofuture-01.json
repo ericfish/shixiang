@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "145-virtuality-retrofuture-01",
+  "title": "舱室与企业前台三景",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "科幻与机械",
+    "风景与建筑",
+    "插画与风格"
+  ],
+  "tags": [
+    "场景拼图",
+    "床舱",
+    "企业前台",
+    "复古未来"
+  ],
+  "series": "Virtuality复古未来场景",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "竖幅封面用三张带米色纸边的场景串起橘色走廊、蓝光床舱和红地企业前台。"
+    },
+    {
+      "section": "构图",
+      "text": "三条宽幅概念画竖排在暖纸底上，由狭窄斜向走廊转至封闭床舱，再转到对称大厅，用透视节奏串联场景。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "深蓝、橘黄和鲜红分区照明，厚显示器、线缆与木墙材料丰富，带手绘笔触的复古科幻环境美术图。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6ae7e31b0000000026024363",
+    "source_url": "https://www.xiaohongshu.com/explore/6ae7e31b0000000026024363?xsec_token=ABe-gOGR6rz_t4f483WeP0CK1PYuuBsDftGHupTekAxyo=&xsec_source=pc_user",
+    "image_ids": [
+      "6ae7e31b0000000026024363-01"
+    ],
+    "analysis_note": "已实际查看原帖第 1 张图片，核对主体和具体物件、景别构图、配色、光照及材料。竖幅封面用三张带米色纸边的场景串起橘色走廊、蓝光床舱和红地企业前台。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

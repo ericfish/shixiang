@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "id": "018-apprentice-yawning-fox",
+  "title": "御兽学徒｜灵狐打哈欠",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "古风叙事",
+    "摄影与光影"
+  ],
+  "tags": [
+    "御兽学徒",
+    "白狐",
+    "召唤符",
+    "喜剧反差"
+  ],
+  "positive_prompt": [
+    {
+      "section": "主体",
+      "text": "20 岁中国宗门御兽学徒，在院子里双脚分开站；右手举朱红召唤符，左手叉腰，鼓着腮帮子一脸被冒犯"
+    },
+    {
+      "section": "趣味细节",
+      "text": "面前小白狐狸坐着打哈欠，尾巴搭在一张掉地上的符上"
+    },
+    {
+      "section": "妆造服饰",
+      "text": "柔鼠尾草绿 + 杏黄道袍，袖口红绳结，腰挂零食布袋；黑发松双丸子插木簪"
+    },
+    {
+      "section": "场景细节",
+      "text": "符纸在膝高打转，两只小纸鹤悬在狐狸头顶"
+    },
+    {
+      "section": "光影",
+      "text": "前景虚化，人物和狐狸清晰，远处练台松树柔焦；破晓斜暖光，细香烟，金尘飘"
+    },
+    {
+      "section": "构图镜头",
+      "text": "低角度电影全身镜头，人和狐狸全身完整不裁切"
+    },
+    {
+      "section": "风格质感",
+      "text": "毛发皮肤布料真实，诙谐东方奇幻电影剧照"
+    }
+  ],
+  "negative_prompt": "low res, blurry, deformed, bad anatomy, extra fingers, ugly, watermark, text, oversaturated, elegant pose, fox alert, cropped figure, cartoon",
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "post_text",
+    "post_id": "6adb2163000000002c010313",
+    "source_url": "https://www.xiaohongshu.com/board/6ac51900000000000c03511b/6adb2163000000002c010313?xsec_token=AB2T_SFg-azmicIwdFdQWf7wev5oExvObIjzrGZUQPJi0=&xsec_source=",
+    "image_ids": [
+      "6adb2163000000002c010313-01",
+      "6adb2163000000002c010313-02",
+      "6adb2163000000002c010313-03",
+      "6adb2163000000002c010313-04"
+    ],
+    "analysis_note": "从帖子正文提取，去除宣传段落与话题标签，保留作者提供的画面描述。"
+  },
+  "editorial_notes": [
+    "作者原文与帖子快照保存在 sources/ 中，原始图片保存在 assets/images/ 中。"
+  ],
+  "assembly": {
+    "full_prompt": "依次用换行连接 positive_prompt 中的 text；按需添加反向提示词与 parameters_raw。"
+  },
+  "original_prompt": "【主体】20 岁中国宗门御兽学徒，在院子里双脚分开站；右手举朱红召唤符，左手叉腰，鼓着腮帮子一脸被冒犯\n【趣味细节】面前小白狐狸坐着打哈欠，尾巴搭在一张掉地上的符上\n【妆造服饰】柔鼠尾草绿 + 杏黄道袍，袖口红绳结，腰挂零食布袋；黑发松双丸子插木簪\n【场景细节】符纸在膝高打转，两只小纸鹤悬在狐狸头顶\n【光影】前景虚化，人物和狐狸清晰，远处练台松树柔焦；破晓斜暖光，细香烟，金尘飘\n【构图镜头】低角度电影全身镜头，人和狐狸全身完整不裁切\n【风格质感】毛发皮肤布料真实，诙谐东方奇幻电影剧照\n【负面词】low res, blurry, deformed, bad anatomy, extra fingers, ugly, watermark, text, oversaturated, elegant pose, fox alert, cropped figure, cartoon"
+}

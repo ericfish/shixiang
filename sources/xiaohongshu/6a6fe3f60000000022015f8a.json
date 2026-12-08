@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "id": "6a6fe3f60000000022015f8a",
+  "platform": "xiaohongshu",
+  "source_url": "https://www.xiaohongshu.com/board/6ac51900000000000c03511b/6a6fe3f60000000022015f8a?xsec_token=ABdItjPBz4re-_WmS6DWlltcpumu0RZgQV7lf-lQG3J7s=&xsec_source=",
+  "fetched_at": "2026-10-31T07:30:25.767Z",
+  "status": "downloaded",
+  "images": [
+    {
+      "id": "6a6fe3f60000000022015f8a-01",
+      "order": 1,
+      "source_file_id": "notes_pre_post/1040g3k0323cup161mu005o4hi7agbtjet1vm6c0",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202610311530/5d5fa6d4614d0724f585310f018996a1/notes_pre_post/1040g3k0323cup161mu005o4hi7agbtjet1vm6c0!nd_dft_wgth_webp_3",
+      "source_width": 1024,
+      "source_height": 574,
+      "status": "downloaded",
+      "path": "assets/images/6a6fe3f60000000022015f8a/01.webp",
+      "content_type": "image/webp",
+      "bytes": 73670,
+      "sha256": "f3b02eb82aada4feabb1fc637ebf50d6e251256db3d580b1b6c9fb12bcfd430e",
+      "thumbnail": "assets/thumbnails/6a6fe3f60000000022015f8a/01.jpg",
+      "width": 1024,
+      "height": 574
+    },
+    {
+      "id": "6a6fe3f60000000022015f8a-02",
+      "order": 2,
+      "source_file_id": "notes_pre_post/1040g3k0323cup161mu0g5o4hi7agbtje1cue3bo",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202610311530/59444fd87c91eab1e396bf2e661b70de/notes_pre_post/1040g3k0323cup161mu0g5o4hi7agbtje1cue3bo!nd_dft_wgth_webp_3",
+      "source_width": 1024,
+      "source_height": 574,
+      "status": "downloaded",
+      "path": "assets/images/6a6fe3f60000000022015f8a/02.webp",
+      "content_type": "image/webp",
+      "bytes": 57788,
+      "sha256": "66fdf800401f4317786dfee7cf76b33eec82032183ac0e937afe6a1207d70159",
+      "thumbnail": "assets/thumbnails/6a6fe3f60000000022015f8a/02.jpg",
+      "width": 1024,
+      "height": 574
+    },
+    {
+      "id": "6a6fe3f60000000022015f8a-03",
+      "order": 3,
+      "source_file_id": "notes_pre_post/1040g3k0323cup161mu105o4hi7agbtjev77vuc0",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202610311530/9fb9e9dade13f34b466114dd93de93c1/notes_pre_post/1040g3k0323cup161mu105o4hi7agbtjev77vuc0!nd_dft_wgth_webp_3",
+      "source_width": 1456,
+      "source_height": 816,
+      "status": "downloaded",
+      "path": "assets/images/6a6fe3f60000000022015f8a/03.webp",
+      "content_type": "image/webp",
+      "bytes": 94660,
+      "sha256": "e4bccb71db38188771ea28c1f4cfa6f3680862a1b8bb3506e79a4b9c263d1c23",
+      "thumbnail": "assets/thumbnails/6a6fe3f60000000022015f8a/03.jpg",
+      "width": 1456,
+      "height": 816
+    },
+    {
+      "id": "6a6fe3f60000000022015f8a-04",
+      "order": 4,
+      "source_file_id": "notes_pre_post/1040g3k0323cup161mu1g5o4hi7agbtjeiegdj60",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202610311530/cfe45e3e553d1bdf84edd700a05c91ad/notes_pre_post/1040g3k0323cup161mu1g5o4hi7agbtjeiegdj60!nd_dft_wgth_webp_3",
+      "source_width": 1338,
+      "source_height": 750,
+      "status": "downloaded",
+      "path": "assets/images/6a6fe3f60000000022015f8a/04.webp",
+      "content_type": "image/webp",
+      "bytes": 102472,
+      "sha256": "8db7665147afb6a33f211030c32d44cc228366356ede1989db293352493b2411",
+      "thumbnail": "assets/thumbnails/6a6fe3f60000000022015f8a/04.jpg",
+      "width": 1338,
+      "height": 750
+    }
+  ],
+  "prompt_ids": [
+    "017-cyber-opera-identity"
+  ],
+  "title": "中式赛博风人物提示词教程",
+  "description": "#AIGC[话题]# #AI邪修howto[话题]# #AI作图[话题]# #AI画图[话题]# 生成一张中式赛博江湖题材的电影级写实CG人物场景。\n夜晚机械戏楼后台，中近景，平视略偏侧后机位，85毫米电影镜头，中浅景深，画面华丽、克制、神秘。前景左侧保留虚化的深红戏服流苏、机关发簪与半开的黑漆雕花木门，形成局部框景，不遮挡主体。\n中景是一名二十多岁的年轻女戏师坐在古铜梳妆镜前，真实身体位于画面侧边，镜中的完整面容清晰可见；她五官冷艳精致，眼神平静锐利，黑发盘成复杂戏曲发髻，身穿深青、暗红与克制鎏金色戏服，丝绸刺绣、珠玉头面和轻薄机械甲片精密融合。\n她的一侧手臂是艺术品级机械义体，由黑钛骨架、冷银关节、白玉传动环、鎏金花丝与珐琅凤羽甲片构成，线条修长优雅，结构真实精密，像宫廷首饰、戏曲头面与收藏级兵装结合，洁净华丽，不破|日，不带废土感。\n机械义手正从一张悬浮于镜面前方的机关脸谱\n内部抽出金属身份签，另一只手轻按桌面上的入鞘短刀。机械脸谱由白玉齿轮、冷银骨架鎏金花丝和珐琅面片组成，正在从中央开，最后一块赤红眼纹即将覆盖镜中女、眼.面具下缘悄然伸出一截极细刀锋、唯一视党中心是赤红眼纹完成嵌合、机械义指抽出身份签的同一瞬间。\n远景透过半开的戏台帘幕，可见中式机械戏台、白玉提线傀儡、巨型机关水袖、金属乐师与模糊的门派宾客，背景只作氛围延伸。\n暖金镜灯从下方照亮眼睛、脸谱、义手与身份签，冷青夜光勾勒发髻和戏服轮廓。整体以深青、暗红、黑钛、白玉、冷银和克制鎏金为主，真实PBR皮肤、珐琅、玉石、丝绸、漆木、金属花丝与镜面材质，物理正确反射，细腻空气透视，院线级写实CG，表现她并非化妆，而是在更换一个已经死去之人的身份。\n通用负面约束\n禁止现代化妆间、普通镜子、廉价面具、粗糙工业机械、锈蚀掉漆、废土拼装、欧美赛博朋克、紫蓝霓虹；禁止镜中五官错位、双脸融合、人物背对镜头、脸部被脸谱完全遮挡、机械手指错误、短刀变形；不要多余人物靠近主体，不要复杂符文、强烈辉光、大量粒子、背景抢镜；禁止二维插画、塑料CG、文字、字幕、Logo、水印、黑边。",
+  "author": {
+    "id": "609191d5000000000101f66e",
+    "name": "普通人的AI片场"
+  },
+  "source_tags": [
+    "AIGC",
+    "AI邪修howto",
+    "AI作图",
+    "AI画图"
+  ],
+  "published_at": "2026-08-03T00:42:30.000Z",
+  "type": "normal",
+  "resolved_url": "https://www.xiaohongshu.com/explore/6a6fe3f60000000022015f8a?xsec_token=ABdItjPBz4re-_WmS6DWlltcpumu0RZgQV7lf-lQG3J7s%3D&xsec_source=pc_feed",
+  "curation_status": "reviewed"
+}

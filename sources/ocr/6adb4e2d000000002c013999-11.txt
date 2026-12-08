@@ -1,0 +1,11 @@
+ENGLISH PROMPT - MIDJOURNEY
+
+Wuxia film still, extreme wide shot of an ancient arched stone
+bridge over a deep misty gorge on a Taoist mountain, the
+young woman in pale green silk stands at the edge of the
+bridge looking down into the clouds, wind lifting her sleeves
+and hair, temple roofs and pines behind her, soft dawn light,
+palette of jade green, pale grey and white, 35mm film, the
+moment before the leap --no armor, saturated colors,
+cartoon, 3D render, text, watermark --chaos 3 --ar 16:9 --raw
+--profile leuavie --stylize 150 --hd --v 8.2

@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "id": "056-3101f542-scene-20",
+  "title": "水下废厅｜天光出口",
+  "platform": null,
+  "language": "en",
+  "category": "图像生成",
+  "categories": [
+    "科幻与机械",
+    "风景与建筑"
+  ],
+  "tags": [
+    "游戏场景",
+    "超现实建筑",
+    "环境概念设计",
+    "巨大尺度",
+    "积水",
+    "出口天光",
+    "坍塌结构"
+  ],
+  "positive_prompt": [
+    {
+      "section": "构图、主体与环境",
+      "text": "A flooded concrete hall with collapsed beams and tangled heavy debris piled on the right. A single jagged opening at the far end pours warm white daylight into the dark interior. Rippling shallow water reflects the light across the floor. Frame the illuminated exit with thick sloping black concrete planes and retain a low, wide camera position."
+    },
+    {
+      "section": "媒介、色彩与光影",
+      "text": "Cinematic environment concept art with realistic game-rendered surfaces, restrained atmospheric depth and monumental architectural scale. Detailed concrete, metal, glass and debris, physically plausible directional lighting and deep occlusion. Use the described scene colors, small human scale cues where visible, and a wide panoramic frame. No added lettering or logos."
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6ad9d40a000000003101f542",
+    "source_url": "https://www.xiaohongshu.com/board/65a8aff20000000034024c67/6ad9d40a000000003101f542?xsec_token=ABqzZObHBAHbq7YrmyKVyFJZ13C1Ib5JensaWmroXKiu8=&xsec_source=",
+    "image_ids": [
+      "6ad9d40a000000003101f542-20"
+    ],
+    "analysis_note": "基于已查看的源图分析主体、构图、配色、光照与材质；不是作者原词，未推断模型、seed 或隐藏参数。"
+  },
+  "editorial_notes": [
+    "图片反推提示词仅作为复用参考，不代表原图的实际生成过程。"
+  ],
+  "assembly": {
+    "full_prompt": "依次用换行连接 positive_prompt 中的 text；按需添加反向提示词与 parameters_raw。"
+  },
+  "series": "控制共振｜场景视觉参考"
+}

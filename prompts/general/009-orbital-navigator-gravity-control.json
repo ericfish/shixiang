@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "009-orbital-navigator-gravity-control",
+  "title": "轨道领航员｜重力聚合",
+  "platform": null,
+  "language": "en",
+  "category": "图像生成",
+  "tags": ["AAA游戏角色肖像", "超写实CG", "日本女性领航员", "重力操控", "轨道天文台", "航天服", "膝上构图", "光线追踪"],
+  "positive_prompt": [
+    {
+      "section": "风格、视角与构图",
+      "text": "Top-tier AAA game cinematic character portrait, hyper-realistic clean CG, eye-level knee-up view, center-left composition."
+    },
+    {
+      "section": "人物外貌、神态与服装",
+      "text": "An adult Japanese female orbital navigator with a short black bob, angular features and a concentrated expression wears a white-and-charcoal pressure suit with orange fastening tabs."
+    },
+    {
+      "section": "站姿、手部动作与重力特效",
+      "text": "Her boots are secured to the deck, her raised right hand operates a gravity-control glove, gathering drifting debris into one compact sphere on the right. Her left hand stays near her suit harness."
+    },
+    {
+      "section": "背景环境与地球景观",
+      "text": "Background: a breached orbital observatory with Earth visible through a reinforced panoramic window."
+    },
+    {
+      "section": "人物与轮廓光照",
+      "text": "Warm station lamps illuminate her face, cool planetary light separates the silhouette."
+    },
+    {
+      "section": "材质、渲染与环境约束",
+      "text": "Natural skin, scuffed polymers and brushed metal, physically consistent debris lighting, ray tracing, restrained atmospheric particles, no flames."
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "original_prompt": "Top-tier AAA game cinematic character portrait, hyper-realistic clean CG, eye-level knee-up view,\ncenter-left composition. An adult Japanese female orbital navigator with a short black bob,\nangular features and a concentrated expression wears a white-and-charcoal pressure suit with\norange fastening tabs. Her boots are secured to the deck, her raised right hand operates a\ngravity-control glove, gathering drifting debris into one compact sphere on the right. Her left\nhand stays near her suit harness. Background: a breached orbital observatory with Earth visible\nthrough a reinforced panoramic window. Warm station lamps illuminate her face, cool planetary\nlight separates the silhouette. Natural skin, scuffed polymers and brushed metal, physically\nconsistent debris lighting, ray tracing, restrained atmospheric particles, no flames.",
+  "editorial_notes": [
+    "用户未提供标题，中文标题为归档时添加的场景标签。",
+    "用户未指定生成平台，platform 记为 null，归入通用提示词目录。",
+    "original_prompt 保留英文原文与换行；结构化段落仅将原文换行合并为空格，未改写措辞。",
+    "用户未提供独立反向提示词或生成参数，分别记为 null、空对象与空字符串；正文中的 no flames 保留在原段落中。"
+  ],
+  "assembly": {
+    "full_prompt": "直接使用 original_prompt 可复制含原始换行的完整提示词；或按顺序以一个空格连接 positive_prompt 中的 text，得到合并换行后的版本。"
+  }
+}

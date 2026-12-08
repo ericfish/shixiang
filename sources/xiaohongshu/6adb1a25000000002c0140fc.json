@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "id": "6adb1a25000000002c0140fc",
+  "platform": "xiaohongshu",
+  "source_url": "https://www.xiaohongshu.com/board/6ac51900000000000c03511b/6adb1a25000000002c0140fc?xsec_token=AB2T_SFg-azmicIwdFdQWf7zRMMKjdliNintDPvFd9hZs=&xsec_source=",
+  "fetched_at": "2026-10-31T07:30:51.072Z",
+  "status": "downloaded",
+  "images": [
+    {
+      "id": "6adb1a25000000002c0140fc-01",
+      "order": 1,
+      "source_file_id": "spectrum/1040g34o326ll57f44a405or1uli7rdnn75tls38",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202610311530/4ff2245aa0aa1a2f32d9b4c25f325ef6/spectrum/1040g34o326ll57f44a405or1uli7rdnn75tls38!nd_dft_wlteh_webp_3",
+      "source_width": 1904,
+      "source_height": 2544,
+      "status": "downloaded",
+      "path": "assets/images/6adb1a25000000002c0140fc/01.webp",
+      "content_type": "image/webp",
+      "bytes": 218432,
+      "sha256": "cce56666f7fd06f194b536d019b86178cfa990c70ac82ee37cd15e491ef03b18",
+      "thumbnail": "assets/thumbnails/6adb1a25000000002c0140fc/01.jpg",
+      "width": 1080,
+      "height": 1443
+    },
+    {
+      "id": "6adb1a25000000002c0140fc-02",
+      "order": 2,
+      "source_file_id": "spectrum/1040g34o326ll57f44a4g5or1uli7rdnnth4teqo",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202610311530/7676f0729d4532f3d99c5c1b40d59d68/spectrum/1040g34o326ll57f44a4g5or1uli7rdnnth4teqo!nd_dft_wlteh_webp_3",
+      "source_width": 1904,
+      "source_height": 2544,
+      "status": "downloaded",
+      "path": "assets/images/6adb1a25000000002c0140fc/02.webp",
+      "content_type": "image/webp",
+      "bytes": 254048,
+      "sha256": "d485c5e6ec4358e8778486be4acc7cdaa6d157974c1594073806e9f339a7f552",
+      "thumbnail": "assets/thumbnails/6adb1a25000000002c0140fc/02.jpg",
+      "width": 1080,
+      "height": 1443
+    },
+    {
+      "id": "6adb1a25000000002c0140fc-03",
+      "order": 3,
+      "source_file_id": "spectrum/1040g34o326ll57f44a505or1uli7rdnn18vinho",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202610311530/e47ace079539c62b6665b449d5470ae6/spectrum/1040g34o326ll57f44a505or1uli7rdnn18vinho!nd_dft_wlteh_webp_3",
+      "source_width": 1904,
+      "source_height": 2544,
+      "status": "downloaded",
+      "path": "assets/images/6adb1a25000000002c0140fc/03.webp",
+      "content_type": "image/webp",
+      "bytes": 251460,
+      "sha256": "d1a060fb854c9feb2ca77437d953e1c82174ea916e9a066f456ac0835867a912",
+      "thumbnail": "assets/thumbnails/6adb1a25000000002c0140fc/03.jpg",
+      "width": 1080,
+      "height": 1443
+    },
+    {
+      "id": "6adb1a25000000002c0140fc-04",
+      "order": 4,
+      "source_file_id": "spectrum/1040g34o326ll57f44a5g5or1uli7rdnnvd8n60g",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202610311530/50470991925425994097adadc9caf5dc/spectrum/1040g34o326ll57f44a5g5or1uli7rdnnvd8n60g!nd_dft_wlteh_webp_3",
+      "source_width": 1904,
+      "source_height": 2544,
+      "status": "downloaded",
+      "path": "assets/images/6adb1a25000000002c0140fc/04.webp",
+      "content_type": "image/webp",
+      "bytes": 242166,
+      "sha256": "10403882fb8359797c17de8be059f6018d40ffdbe1144fbe8ce010a968afb564",
+      "thumbnail": "assets/thumbnails/6adb1a25000000002c0140fc/04.jpg",
+      "width": 1080,
+      "height": 1443
+    }
+  ],
+  "prompt_ids": [
+    "006-celestial-general-summons-tiger"
+  ],
+  "title": "Midjourney练习 | 提示词解析",
+  "description": "✨AI 生图提示词保姆级拆解｜持虎符召唤巨虎女战神\n很多宝子写提示词只会堆单词，关键词都写上了出图却一言难尽！其实 AI 绘图提示词是有固定结构的，拆开按需替换就能稳定出高质量图👇\n\t\n【主体】成年中国天界女将军站在发光圆形大理石台下三分之一处；右手高举金色虎形兵符，左手按在佩剑旁\n【妆造服饰】黑发高束，深青甲胄罩暗红丝绸，金饰融合中式礼器与古典雕塑金属工艺\n【前景】右下角一枚废弃巨斧残头框住\n【背景】巨大大理石虎像从台基升起，一爪踩在大台阶上方，巨头高位；柱后可见高耸甲胄神像；希腊巴洛克神殿内\n【光影】一条金色光路从兵符直射虎像眉心；冷蓝阴影，暖体积金光束，浮石尘\n【构图镜头】极低角度透视，纪念碑式尺度，竖版\n【风格质感】虚幻引擎 5，AAA 电影原画\n【负面词】low res, blurry, deformed, bad anatomy, extra fingers, ugly, watermark, text, oversaturated, modern weapon, cartoon\n\t\n💡干货小 Tips\n1️⃣ 关键词越靠前权重越高，人物 + 核心动作放最前面\n2️⃣ 呼应关系是构图灵魂：\"gold light path connects token to tiger's brow\" 兵符和巨虎之间一条光路连起来，画面才有 \"号令\" 的因果叙事\n3️⃣ 前景放残兵：\"abandoned axe head\" 用废弃巨斧框一角，尺度对比立刻出来\n4️⃣ 风格融合写具体：\"Chinese ceremonial + Greco Roman baroque\" 不要只写 \"epic fantasy\"\n\t\n附件中包含完整提示词哦~\n#howto用好AI[话题]# #发文档领流量[话题]# #aha这也是艺术[话题]# #ai关键词[话题]# #AI生图[话题]# #AI插画[话题]# #ai[话题]# #AI生成[话题]# #AI绘画有点东西[话题]# #midjourney[话题]#",
+  "author": {
+    "id": "6361f564000000001f01b6f7",
+    "name": "一键AI美图提示词"
+  },
+  "source_tags": [
+    "howto用好AI",
+    "发文档领流量",
+    "aha这也是艺术",
+    "ai关键词",
+    "AI生图",
+    "AI插画",
+    "ai",
+    "AI生成",
+    "AI绘画有点东西",
+    "midjourney"
+  ],
+  "published_at": "2026-10-24T04:46:00.000Z",
+  "type": "normal",
+  "resolved_url": "https://www.xiaohongshu.com/explore/6adb1a25000000002c0140fc?xsec_token=AB2T_SFg-azmicIwdFdQWf7zRMMKjdliNintDPvFd9hZs%3D&xsec_source=pc_feed",
+  "curation_status": "reviewed"
+}

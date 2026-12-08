@@ -1,0 +1,14 @@
+ENGLISH PROMPT - MIDJOURNEY
+
+Wuxia film still, high wide shot over an endless bamboo forest,
+two swordfighters balance on the swaying tips of the bamboo,
+a young woman in pale green silk and a man in grey-white
+robes, swords crossed, the tall stalks bending under their
+weight, silk sleeves flowing, mist drifting through layers of
+green, soft overcast daylight, palette of jade green, pale grey
+and white, the figures small against the sea of bamboo,
+restrained and poetic like a Song dynasty painting with empty
+space, 35mm film --no armor, saturated colors, cartoon, 3D
+render, text, watermark --chaos 3 --ar 16:9 --raw
+
+-- profile leuavie --stylize 150 --hd --v 8.2

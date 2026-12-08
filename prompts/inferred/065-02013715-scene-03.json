@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "id": "065-02013715-scene-03",
+  "title": "夜园｜枝影压檐",
+  "platform": null,
+  "language": "en",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "风景与建筑"
+  ],
+  "tags": [
+    "中式庭院",
+    "月夜",
+    "古树框景",
+    "冷暖光",
+    "斜向树干",
+    "红窗",
+    "水岸"
+  ],
+  "positive_prompt": [
+    {
+      "section": "构图、主体与环境",
+      "text": "A dense silhouette of an old pine trunk arcs diagonally across the center of a panoramic Chinese garden. Behind it, connected tiled pavilions sit along a pale water edge, with red-lit wooden walls and a round moon above. Long drooping branches veil the sky, while layered walls and rooflines recede softly into grey mist."
+    },
+    {
+      "section": "媒介、色彩与光影",
+      "text": "Wide side-view environment illustration with refined architectural detail and graphic silhouettes. Deep indigo and muted lavender moonlight contrast with small warm red-orange windows. Layer ink-dark pine branches, pale mist, tiled roofs and water reflections. A still, uncanny Chinese garden atmosphere with painterly texture and generous negative space."
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6acc31b00000000002013715",
+    "source_url": "https://www.xiaohongshu.com/board/65a8aff20000000034024c67/6acc31b00000000002013715?xsec_token=AB5nrChGwlRKK_0TqmPjy5mXirMNGqCw2Gmh_sho_qawU=&xsec_source=pc_user",
+    "image_ids": [
+      "6acc31b00000000002013715-03"
+    ],
+    "analysis_note": "基于已查看的源图分析主体、构图、配色、光照与材质；不是作者原词，未推断模型、seed 或隐藏参数。"
+  },
+  "editorial_notes": [
+    "图片反推提示词仅作为复用参考，不代表原图的实际生成过程。"
+  ],
+  "assembly": {
+    "full_prompt": "依次用换行连接 positive_prompt 中的 text；按需添加反向提示词与 parameters_raw。"
+  },
+  "series": "东方怪谈｜夜园"
+}

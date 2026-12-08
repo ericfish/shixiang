@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "105-condor-heroes-02",
+  "title": "双侠错步立于雕前",
+  "platform": "Midjourney",
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "古风叙事",
+    "插画与风格"
+  ],
+  "tags": [
+    "双人错步",
+    "长剑",
+    "白裙",
+    "米灰留白"
+  ],
+  "series": "神雕侠侣",
+  "positive_prompt": [
+    {
+      "section": "主体与画面",
+      "text": "黑袍剑客错步向左，白裙女子向右拉开距离，中间的神雕俯视前方，衣摆在空处展开。"
+    },
+    {
+      "section": "构图",
+      "text": "把两位侠客分放两侧，在中间留窄隙给巨雕，衣摆与长发向外带出斜线，保留脚下极淡地面阴影。"
+    },
+    {
+      "section": "色彩、光影与质感",
+      "text": "沙灰背景、青黑袍、奶白裙形成大片明暗对照，减少面部细节，用锐利褶线、宽披风和毛羽边缘组织层次。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6aed2c10000000002501f1d6",
+    "source_url": "https://www.xiaohongshu.com/explore/6aed2c10000000002501f1d6?xsec_token=AB2cIFTCcL_oP1zIjxtpf5Vc4lfElAxm-FvTG8xjZX4bA=&xsec_source=pc_user",
+    "image_ids": [
+      "6aed2c10000000002501f1d6-02"
+    ],
+    "analysis_note": "已查看第 2 张原图。黑袍剑客错步向左，白裙女子向右拉开距离，中间的神雕俯视前方，衣摆在空处展开。据可见的构图、光照、色彩和材质编写。"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "id": "035-3201517e-scene-07",
+  "title": "薄雾中的古城小屋",
+  "platform": null,
+  "language": "en",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "古风叙事"
+  ],
+  "tags": [
+    "国风动画",
+    "几何造型",
+    "青绿淡紫",
+    "古城守卫",
+    "宽银幕",
+    "建筑场景",
+    "曲线屋顶",
+    "晨雾"
+  ],
+  "positive_prompt": [
+    {
+      "section": "构图、主体与环境",
+      "text": "A small Chinese building with a broad dark green tiled roof and a softly glowing round doorway sits in the lower middle of a broad misty landscape. Rounded mint boulders, pale lavender shrubs and a stone lantern frame the building. Thin monumental karst towers recede into blue-green fog. A winding pale path leads from the foreground toward the doorway."
+    },
+    {
+      "section": "媒介、色彩与光影",
+      "text": "Stylized 2D animated feature concept art, simplified sculptural silhouettes, broad clean shapes, subtle painterly gradients. A cool palette of mint green, pale lavender and blue mountain mist, with small warm accents. Soft diffuse light, deep atmospheric perspective, quiet playful mood. Wide panoramic composition; no readable lettering."
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6adc98f5000000003201517e",
+    "source_url": "https://www.xiaohongshu.com/board/6ac51900000000000c03511b/6adc98f5000000003201517e?xsec_token=ABOJrUzGh5qEcA-rgWUAuVRnVmS9wtMtxQGjE3qbcTy7E=&xsec_source=",
+    "image_ids": [
+      "6adc98f5000000003201517e-07"
+    ],
+    "analysis_note": "基于已查看的源图分析主体、构图、配色、光照与材质；不是作者原词，未推断模型、seed 或隐藏参数。"
+  },
+  "editorial_notes": [
+    "图片反推提示词仅作为复用参考，不代表原图的实际生成过程。"
+  ],
+  "assembly": {
+    "full_prompt": "依次用换行连接 positive_prompt 中的 text；按需添加反向提示词与 parameters_raw。"
+  },
+  "series": "雾中古城与胖将军"
+}

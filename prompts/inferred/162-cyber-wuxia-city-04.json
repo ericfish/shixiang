@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "162-cyber-wuxia-city-04",
+  "title": "雨后旧街的青金灯火",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "风景与建筑",
+    "科幻与机械",
+    "古风叙事"
+  ],
+  "tags": [
+    "雨后街巷",
+    "旧木楼",
+    "招牌",
+    "湿地反光"
+  ],
+  "series": "澄垓中州赛博武侠",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "古式木楼与霓虹商铺围住细长湿巷，青色日光从高处穿下，橘黄灯牌映在地上。"
+    },
+    {
+      "section": "构图",
+      "text": "横幅平视窄巷，路沿和屋檐收向中心，左侧行人小影与下方积水作为前景，头顶叠着走廊和电缆。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "青绿色环境光对照金橘店灯，石板积水、旧木栏和生锈五金可辨，低饱和写实绘画呈现日常化的东方赛博空间。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6af51bce000000002b031f38",
+    "source_url": "https://www.xiaohongshu.com/explore/6af51bce000000002b031f38?xsec_token=AByTlgIflirYKuJLRu8h7R8NZKTn4mpAcyFS5ZzA3MdG4=&xsec_source=pc_user",
+    "image_ids": [
+      "6af51bce000000002b031f38-04"
+    ],
+    "analysis_note": "已实际查看原帖第 4 张图片，核对主体和具体物件、景别构图、配色、光照及材料。古式木楼与霓虹商铺围住细长湿巷，青色日光从高处穿下，橘黄灯牌映在地上。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

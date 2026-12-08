@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "id": "141-pastoral-megastructure-01",
+  "title": "旷野上的红白巨塔",
+  "platform": "Midjourney",
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "风景与建筑",
+    "科幻与机械",
+    "巨物与奇境",
+    "插画与风格"
+  ],
+  "tags": [
+    "红白建筑",
+    "窄基座",
+    "绿野",
+    "人物比例尺"
+  ],
+  "series": "田园巨物建筑",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "白色盒状建筑在细窄基座上向两边伸展，正面竖着大块红色面板，绿野里有极小行人。"
+    },
+    {
+      "section": "构图",
+      "text": "超宽横构图，以低平地平线与巨大蓝天突出中央建筑，人物贴近地面，宽顶窄底的体量显得悬重。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "白色混凝土、朱红面板和天蓝背景构成清爽色组，粉色云影软化边缘，绿草与低矮灌木增添夏日田园感，动画式建筑概念插画。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6b030038000000002b03896b",
+    "source_url": "https://www.xiaohongshu.com/explore/6b030038000000002b03896b?xsec_token=ABeRmMFOmiEjZXpaA4nfEkavqGqtE1byumVHuC3_FnebA=&xsec_source=pc_user",
+    "image_ids": [
+      "6b030038000000002b03896b-01"
+    ],
+    "analysis_note": "已实际查看原帖第 1 张图片，核对主体和具体物件、景别构图、配色、光照及材料。白色盒状建筑在细窄基座上向两边伸展，正面竖着大块红色面板，绿野里有极小行人。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

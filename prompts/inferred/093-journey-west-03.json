@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "093-journey-west-03",
+  "title": "双翎猴将的长棍设定",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "巨物与奇境"
+  ],
+  "tags": [
+    "孙悟空",
+    "长棍",
+    "雉翎",
+    "角色转面"
+  ],
+  "series": "西游记角色设定",
+  "positive_prompt": [
+    {
+      "section": "主体与画面",
+      "text": "红褐战袍猴将戴高耸雉翎，主立像后有交叉长棍，右上角附一个缩小的另一视角。"
+    },
+    {
+      "section": "构图",
+      "text": "白底纵向角色设定版，一大一小两种角度呈现瘦长体形，长棍以交叉斜线撑出宽度，地面投影向左拉开。"
+    },
+    {
+      "section": "色彩、光影与质感",
+      "text": "暗红布条配棕金做旧护甲和深色毛发，留出披挂裂边与杆身木纹，呈现可辨识的立体雕塑质感。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6aec765d00000000070024a2",
+    "source_url": "https://www.xiaohongshu.com/explore/6aec765d00000000070024a2?xsec_token=ABkR1xZ2FB-spTxJF6mCnxPKsA12QO2zpzdb0AjnXn1jg=&xsec_source=pc_user",
+    "image_ids": [
+      "6aec765d00000000070024a2-03"
+    ],
+    "analysis_note": "已查看第 3 张原图。红褐战袍猴将戴高耸雉翎，主立像后有交叉长棍，右上角附一个缩小的另一视角。据可见的构图、光照、色彩和材质编写。"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "102-punk-three-kingdoms-05",
+  "title": "齿面鬼甲与链节",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "平面与设计"
+  ],
+  "tags": [
+    "鬼面甲",
+    "尖齿",
+    "铁链",
+    "黑红配色"
+  ],
+  "series": "朋克三国",
+  "positive_prompt": [
+    {
+      "section": "主体与画面",
+      "text": "黑红甲士身旁张开巨大的利齿兽面，蓝色弧形涂鸦、垂下的铁链和尖角夹住人物。"
+    },
+    {
+      "section": "构图",
+      "text": "竖幅拥挤构图，用巨大的黑红鬼面和弯角压住中下部，铁链在侧边画出竖线，蓝底用大笔划留出透气处。"
+    },
+    {
+      "section": "色彩、光影与质感",
+      "text": "亮红、黑墨、天蓝和少量米金高反差平涂，保留粗颗粒印刷痕、尖硬牙缘与刺状装饰，像重金属风格插画海报。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6ae344c400000000350309e1",
+    "source_url": "https://www.xiaohongshu.com/explore/6ae344c400000000350309e1?xsec_token=AB5p7wtgGgt0EpJZoh-pMFRF3LUcCfxSS-K6K2GJC5rw0=&xsec_source=pc_user",
+    "image_ids": [
+      "6ae344c400000000350309e1-05"
+    ],
+    "analysis_note": "已查看第 5 张原图。黑红甲士身旁张开巨大的利齿兽面，蓝色弧形涂鸦、垂下的铁链和尖角夹住人物。据可见的构图、光照、色彩和材质编写。"
+  }
+}

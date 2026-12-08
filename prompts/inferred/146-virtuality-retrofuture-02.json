@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "146-virtuality-retrofuture-02",
+  "title": "黄窗舱门长廊",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "科幻与机械",
+    "风景与建筑",
+    "插画与风格"
+  ],
+  "tags": [
+    "舱门长廊",
+    "橘黄窗",
+    "外露线缆",
+    "单点透视"
+  ],
+  "series": "Virtuality复古未来场景",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "右侧一列橘黄窗舱门沿红黑走廊后退，头顶和地面密布线缆，尽头透出冷蓝光。"
+    },
+    {
+      "section": "构图",
+      "text": "极宽斜向透视，近处橘黄舱门占右侧，左下线缆和金属栏引向走廊尽端，压低的顶棚增强拥挤。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "蓝色环境光与橙黄透窗强烈互衬，旧金属、厚塑壳、涂漆舱壁和乱线材质清楚，绘画式科幻室内概念稿。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6ae7e31b0000000026024363",
+    "source_url": "https://www.xiaohongshu.com/explore/6ae7e31b0000000026024363?xsec_token=ABe-gOGR6rz_t4f483WeP0CK1PYuuBsDftGHupTekAxyo=&xsec_source=pc_user",
+    "image_ids": [
+      "6ae7e31b0000000026024363-02"
+    ],
+    "analysis_note": "已实际查看原帖第 2 张图片，核对主体和具体物件、景别构图、配色、光照及材料。右侧一列橘黄窗舱门沿红黑走廊后退，头顶和地面密布线缆，尽头透出冷蓝光。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

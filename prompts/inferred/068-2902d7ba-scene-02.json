@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "id": "068-2902d7ba-scene-02",
+  "title": "湖兽秘境｜绿丘潜游",
+  "platform": null,
+  "language": "en",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "巨物与奇境"
+  ],
+  "tags": [
+    "水下秘境",
+    "森林湖泊",
+    "温柔巨兽",
+    "上下分层",
+    "治愈插画",
+    "横向巨兽",
+    "苔藓圆丘",
+    "小骑者"
+  ],
+  "positive_prompt": [
+    {
+      "section": "构图、主体与环境",
+      "text": "A cross-section view of a tranquil green lake. A tiny dock and seated figure sit at upper left beside a rounded island-like creature covered in dense moss. Beneath the waterline, a long gentle lake beast swims horizontally across the lower half, with a small child perched on its plant-covered back. Dense sunlit woodland fills the upper background; submerged foliage frames the bottom."
+    },
+    {
+      "section": "媒介、色彩与光影",
+      "text": "Lush painterly storybook illustration with detailed moss, ferns, water plants and layered forest foliage. Deep emerald and dark teal water, soft sunlit yellow-green vegetation and gentle atmospheric haze. Quiet compassionate fantasy, enormous but friendly creatures, tiny human figures, no aggression. Vertical composition with a readable waterline and subtle underwater light rays."
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6aa67333000000002902d7ba",
+    "source_url": "https://www.xiaohongshu.com/board/65a8aff20000000034024c67/6aa67333000000002902d7ba?xsec_token=ABWDWPmjRAn9h2ckBvz6DvvHtjwB0Yp2ocqLkeXPAKLUs=&xsec_source=pc_user",
+    "image_ids": [
+      "6aa67333000000002902d7ba-02"
+    ],
+    "analysis_note": "基于已查看的源图分析主体、构图、配色、光照与材质；不是作者原词，未推断模型、seed 或隐藏参数。"
+  },
+  "editorial_notes": [
+    "图片反推提示词仅作为复用参考，不代表原图的实际生成过程。"
+  ],
+  "assembly": {
+    "full_prompt": "依次用换行连接 positive_prompt 中的 text；按需添加反向提示词与 parameters_raw。"
+  },
+  "series": "湖上人间｜水下秘境"
+}

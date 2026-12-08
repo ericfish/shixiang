@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "id": "172-historical-model-sheets-03",
+  "title": "石青长衫书生参议设定",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "平面与设计",
+    "古风叙事"
+  ],
+  "tags": [
+    "书生",
+    "石青长衫",
+    "折扇",
+    "卷宗",
+    "表情表"
+  ],
+  "series": "古装动画美术设定",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "束发戴巾的书生穿石青宽袍，设定页围绕持扇、拱手、书写、卷宗和表情展开。"
+    },
+    {
+      "section": "构图",
+      "text": "竖幅分区排版，上方三视图最大，中部五幅动作小人横排，下部把面部研究和折扇、书卷、笔筒等物品分到左右。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "石青、蓝灰、月白与少量赭褐配米色纸底，细线描衣褶与面部变化，淡彩略有纸颗粒，精细古风人物设计板。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6af42f4c000000002b036e33",
+    "source_url": "https://www.xiaohongshu.com/explore/6af42f4c000000002b036e33?xsec_token=ABeIZyNtHbMTMn2WgQdCMR5llybhGO9J4aPYhKj22-aJM=&xsec_source=pc_user",
+    "image_ids": [
+      "6af42f4c000000002b036e33-03"
+    ],
+    "analysis_note": "已实际查看原帖第 3 张图片，核对主体和具体物件、景别构图、配色、光照及材料。束发戴巾的书生穿石青宽袍，设定页围绕持扇、拱手、书写、卷宗和表情展开。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

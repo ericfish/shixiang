@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "177-eastern-spirit-roles-01",
+  "title": "茶宴与精怪双人封面",
+  "platform": "Midjourney",
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "巨物与奇境",
+    "古风叙事",
+    "摄影与光影"
+  ],
+  "tags": [
+    "双幅封面",
+    "精怪茶宴",
+    "蛙首贵妇",
+    "白兔药师"
+  ],
+  "series": "东方精怪职业角色",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "上半部为盛装女子与鹿角白毛精怪对饮，下半部蛙首贵妇执扇、白兔药师端碗并肩。"
+    },
+    {
+      "section": "构图",
+      "text": "竖幅分上下两格，上格用茶桌隔开女子与鹿角白毛精怪的半身对视，下格正面并置较矮的蛙贵妇与白兔药师，宽袖与茶具填满前景。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "暖金灯笼和烛火照亮深木室内，朱红织锦、深青袍、奶白毛发、玉金首饰和茶雾质感精细，写实奇幻电影角色封面。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6af530f0000000002b03ffa0",
+    "source_url": "https://www.xiaohongshu.com/explore/6af530f0000000002b03ffa0?xsec_token=AByTlgIflirYKuJLRu8h7R8LqqTypc8BixC95pAg3Da68=&xsec_source=pc_user",
+    "image_ids": [
+      "6af530f0000000002b03ffa0-01"
+    ],
+    "analysis_note": "已实际查看原帖第 1 张图片，核对主体和具体物件、景别构图、配色、光照及材料。上半部为盛装女子与鹿角白毛精怪对饮，下半部蛙首贵妇执扇、白兔药师端碗并肩。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

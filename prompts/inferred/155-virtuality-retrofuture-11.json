@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "155-virtuality-retrofuture-11",
+  "title": "办公室剖开的轴测设定",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "科幻与机械",
+    "风景与建筑",
+    "插画与风格"
+  ],
+  "tags": [
+    "办公室剖面",
+    "轴测",
+    "CRT电脑",
+    "电缆路径"
+  ],
+  "series": "Virtuality复古未来场景",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "红褐木板办公室被切去前墙，桌子、CRT电脑、空椅和多股线缆在房中展开，后壁垂下管束。"
+    },
+    {
+      "section": "构图",
+      "text": "用高机位轴测图把两面墙和地板完整展开，书桌靠后，前景椅子与线缆显露空间通行关系，右侧保留墙厚。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "暖褐木板配灰绿地毯和黑色电缆，绿屏微光照出桌面设备，小范围笔刷旧化与细线结构说明融合。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6ae7e31b0000000026024363",
+    "source_url": "https://www.xiaohongshu.com/explore/6ae7e31b0000000026024363?xsec_token=ABe-gOGR6rz_t4f483WeP0CK1PYuuBsDftGHupTekAxyo=&xsec_source=pc_user",
+    "image_ids": [
+      "6ae7e31b0000000026024363-11"
+    ],
+    "analysis_note": "已实际查看原帖第 11 张图片，核对主体和具体物件、景别构图、配色、光照及材料。红褐木板办公室被切去前墙，桌子、CRT电脑、空椅和多股线缆在房中展开，后壁垂下管束。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

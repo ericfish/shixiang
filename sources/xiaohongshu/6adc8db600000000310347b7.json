@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "id": "6adc8db600000000310347b7",
+  "platform": "xiaohongshu",
+  "source_url": "https://www.xiaohongshu.com/board/6ac51900000000000c03511b/6adc8db600000000310347b7?xsec_token=ABOJrUzGh5qEcA-rgWUAuVRot6OxPWvKbpive2r5gOtHw=&xsec_source=",
+  "fetched_at": "2026-10-31T07:30:49.348Z",
+  "status": "downloaded",
+  "images": [
+    {
+      "id": "6adc8db600000000310347b7-01",
+      "order": 1,
+      "source_file_id": "spectrum/1040g0k0326n2dpgdk6005ni5477g8tn251u0uq0",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202610311530/c6a4272e227c3ef1c4ae4a6871d63a4c/spectrum/1040g0k0326n2dpgdk6005ni5477g8tn251u0uq0!nd_dft_wlteh_webp_3",
+      "source_width": 1242,
+      "source_height": 1660,
+      "status": "downloaded",
+      "path": "assets/images/6adc8db600000000310347b7/01.webp",
+      "content_type": "image/webp",
+      "bytes": 178206,
+      "sha256": "6f61ea7b690653afe555fc6e590c145cb09f71c831a6ba3d5db327e17849c1c8",
+      "thumbnail": "assets/thumbnails/6adc8db600000000310347b7/01.jpg",
+      "width": 1080,
+      "height": 1443
+    },
+    {
+      "id": "6adc8db600000000310347b7-02",
+      "order": 2,
+      "source_file_id": "spectrum/1040g0k0326n2dpgdk60g5ni5477g8tn2u6enqgg",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202610311530/a3afdb9ab5ad999db3f194b2d5b97667/spectrum/1040g0k0326n2dpgdk60g5ni5477g8tn2u6enqgg!nd_dft_wgth_webp_3",
+      "source_width": 2688,
+      "source_height": 1792,
+      "status": "downloaded",
+      "path": "assets/images/6adc8db600000000310347b7/02.webp",
+      "content_type": "image/webp",
+      "bytes": 173852,
+      "sha256": "5b1c637893d020701acfb14e64c99b530cf5426ace603d62e27b9edfd8b879e5",
+      "thumbnail": "assets/thumbnails/6adc8db600000000310347b7/02.jpg",
+      "width": 1620,
+      "height": 1080
+    },
+    {
+      "id": "6adc8db600000000310347b7-03",
+      "order": 3,
+      "source_file_id": "spectrum/1040g0k0326n2dpgdk6105ni5477g8tn2nlqu268",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202610311530/fb6b1568c63f3d9b6aa19d864ceb6a4b/spectrum/1040g0k0326n2dpgdk6105ni5477g8tn2nlqu268!nd_dft_wgth_webp_3",
+      "source_width": 2688,
+      "source_height": 1792,
+      "status": "downloaded",
+      "path": "assets/images/6adc8db600000000310347b7/03.webp",
+      "content_type": "image/webp",
+      "bytes": 172554,
+      "sha256": "8ef5a47c5343a0bd397c25e07dce74c1634b05c561d455363dbcc6ddf3923900",
+      "thumbnail": "assets/thumbnails/6adc8db600000000310347b7/03.jpg",
+      "width": 1620,
+      "height": 1080
+    }
+  ],
+  "prompt_ids": [
+    "015-garden-study-ink-mishap",
+    "016-bamboo-craftsman-daughter-basket-repair"
+  ],
+  "title": "ai提示词 | 中式美学 AIGC 光影",
+  "description": "📐构图：一点出线，双人成戏\n中宽两 - shot，墨点落在规定线外是画面的喜剧核心，笔尖悬于墨点上方、目光佯嗔，动作链完整\n前景砚台、中景双人脸与手、窗外竹影三层分明，纵深由物到窗递进\n纸面只留偶然笔痕、无需可读文字，焦点让位于表情\n双人一坐一倾，松弛由姿态给出\n一绿一蓝的衣色对照，冷暖并置\n-\n☀️光影：春侧光，纸墨真实\n柔春日侧光塑形，皮肤、纸与墨的反光真实\n低饱和象牙与绿蓝配色，书房气息由色板呈现\n窗外竹影透入，光影有层次\n双人同光位，笑由表情与悬笔共同承担\n-\n🎥镜头：50mm 中宽两 - shot\n50mm 透视自然，双人手势与面部完整同框\n抓拍语法：动作在前、反应在后，佯嗔由瞬间给出\n纪实温度由未摆拍的自然肢体承担\n-\n📌落地口诀\n机位：50mm 中宽两 - shot，砚前竹后三层纵深\n构图：墨点做喜剧核心，悬笔佯嗔做动线\n光线：春日侧光，双人同光位\n-\n✅完整提示词附后，需要可自取。\n-\n#howto找AI学审美[话题]# #ai关键词[话题]# #ai[话题]# #我和AI有话说[话题]# #midjourney[话题]# #midjourney学习[话题]# #ai提示词[话题]# #提示词[话题]# #aha这也是艺术[话题]# #howto用好AI[话题]#",
+  "author": {
+    "id": "5e4521cf00000000010076e2",
+    "name": "AI灵感工坊-小羊🐑"
+  },
+  "source_tags": [
+    "howto找AI学审美",
+    "ai关键词",
+    "ai",
+    "我和AI有话说",
+    "midjourney",
+    "midjourney学习",
+    "ai提示词",
+    "提示词",
+    "aha这也是艺术",
+    "howto用好AI"
+  ],
+  "published_at": "2026-10-24T13:01:06.000Z",
+  "type": "normal",
+  "resolved_url": "https://www.xiaohongshu.com/explore/6adc8db600000000310347b7?xsec_token=ABOJrUzGh5qEcA-rgWUAuVRot6OxPWvKbpive2r5gOtHw%3D&xsec_source=pc_feed",
+  "curation_status": "reviewed"
+}

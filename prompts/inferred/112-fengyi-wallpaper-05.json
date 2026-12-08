@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "id": "112-fengyi-wallpaper-05",
+  "title": "巨木树下望湖阁",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "古风叙事",
+    "巨物与奇境"
+  ],
+  "tags": [
+    "巨木",
+    "湖中楼阁",
+    "高瀑",
+    "栏杆前景"
+  ],
+  "series": "风仪桌面壁纸",
+  "positive_prompt": [
+    {
+      "section": "主体与画面",
+      "text": "左侧巨树罩住湖面，一大一小两个人影站在栏边望向林间楼阁、山岩和高瀑。"
+    },
+    {
+      "section": "构图",
+      "text": "横幅风景层层框景，左侧古树与上方浅花构成拱门，底边窄栏和小人居前，中央水面倒映远处塔楼与瀑布。"
+    },
+    {
+      "section": "色彩、光影与质感",
+      "text": "深橄榄绿过渡到远处蓝灰，散射日光在白花、水雾和瀑线勾出亮处，古木疤纹、瓦檐和湖面保留手绘层次。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6acec600000000000a0256a0",
+    "source_url": "https://www.xiaohongshu.com/explore/6acec600000000000a0256a0?xsec_token=ABV8cDqXw5HwZRdW8JbAwBjzGY21tm6hfKvnNham4k4W4=&xsec_source=pc_user",
+    "image_ids": [
+      "6acec600000000000a0256a0-05"
+    ],
+    "analysis_note": "已查看第 5 张原图。左侧巨树罩住湖面，一大一小两个人影站在栏边望向林间楼阁、山岩和高瀑。原帖将横幅内容转置为竖向上传，按横向阅读画面。据可见的构图、光照、色彩和材质编写。"
+  }
+}

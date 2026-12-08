@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "id": "176-historical-model-sheets-07",
+  "title": "青灰长裙女子的角色设定",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "平面与设计",
+    "古风叙事"
+  ],
+  "tags": [
+    "青灰长裙",
+    "读书女子",
+    "书信",
+    "玉簪",
+    "三视图"
+  ],
+  "series": "古装动画美术设定",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "挽高髻的女子披浅青灰长衣，三视图外另列读书、写信、执卷等动作，附书卷发簪和香囊。"
+    },
+    {
+      "section": "构图",
+      "text": "米纸竖版顶部并排正侧背全身立绘，中部五种手部动作横排，下部面部特写靠左，发簪、书信、香囊、玉佩与腰饰靠右，侧缘排颜色小格。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "月白、青灰和湖水绿搭少量藕荷色，纤细墨线配透明淡彩，衣袖和发髻层次自然，保持古装动画人物的一致性。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6af42f4c000000002b036e33",
+    "source_url": "https://www.xiaohongshu.com/explore/6af42f4c000000002b036e33?xsec_token=ABeIZyNtHbMTMn2WgQdCMR5llybhGO9J4aPYhKj22-aJM=&xsec_source=pc_user",
+    "image_ids": [
+      "6af42f4c000000002b036e33-07"
+    ],
+    "analysis_note": "已实际查看原帖第 7 张图片，核对主体和具体物件、景别构图、配色、光照及材料。挽高髻的女子披浅青灰长衣，三视图外另列读书、写信、执卷等动作，附书卷发簪和香囊。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

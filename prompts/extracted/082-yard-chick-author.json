@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "id": "082-yard-chick-author",
+  "title": "掌上渡雏的农家少女",
+  "platform": null,
+  "language": "en",
+  "category": "图像生成",
+  "categories": [
+    "古风叙事",
+    "摄影与光影"
+  ],
+  "tags": [
+    "鸡雏",
+    "庭院",
+    "晨光",
+    "汉服"
+  ],
+  "series": "掌上渡雏",
+  "positive_prompt": [
+    {
+      "section": "主体与动作",
+      "text": "A beautiful young Chinese village woman kneeling in a sunny farm courtyard, palms spread flat on the ground, a fluffy yellow chick hopping across her palms, she leans back slightly, watching it with a playful grin."
+    },
+    {
+      "section": "服饰",
+      "text": "Plain pale blue gray cotton hanfu, cream skirt gathered at her knees, loosely tied black hair."
+    },
+    {
+      "section": "环境",
+      "text": "Foreground chicks wander close to camera, softly out of focus. Woven chicken basket and scattered straw beside her; old wooden fence, vegetable garden, and sunlit farmhouse behind."
+    },
+    {
+      "section": "构图",
+      "text": "Low triangular body composition."
+    },
+    {
+      "section": "光线",
+      "text": "Warm morning side sunlight streams through fence boards and leaves, illuminating floating dust and soft chick feathers; reflected courtyard light brightens her face."
+    },
+    {
+      "section": "风格与镜头",
+      "text": "Candid historical film still, lively village life, youthful innocence, playful animal interaction. Realistic cinematic photography, 50mm medium shot, native 16:9 horizontal frame, no black bars or letterbox."
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "post_attachment",
+    "post_id": "6ae88cb7000000003301abd5",
+    "source_url": "https://www.xiaohongshu.com/explore/6ae88cb7000000003301abd5?xsec_token=AB-B0cT9zAd1NcgnEYZMtyEY1oMU45zs4sRJp2YqMKAHQ=&xsec_source=pc_user",
+    "image_ids": [
+      "6ae88cb7000000003301abd5-01",
+      "6ae88cb7000000003301abd5-02",
+      "6ae88cb7000000003301abd5-03",
+      "6ae88cb7000000003301abd5-04"
+    ],
+    "analysis_note": "逐字提取作者在帖子中公开附带的提示词文档。帖子未指定每张图的独立原词，标记为通用参考。",
+    "attachment_id": "7703561843206975761",
+    "attachment_url": "https://www.xiaohongshu.com/file/7703561843206975761?noteId=6ae88cb7000000003301abd5&fileName=%E6%8F%90%E7%A4%BA%E8%AF%8D.docx&xsec_token=AB-B0cT9zAd1NcgnEYZMtyEY1oMU45zs4sRJp2YqMKAHQ=&xsec_source=note_detail_file&preRoute=Explore&source=NoteCard",
+    "attachment_path": "sources/attachments/6ae88cb7000000003301abd5.docx"
+  },
+  "original_prompt": "A beautiful young Chinese village woman kneeling in a sunny farm courtyard, palms spread flat on the ground, a fluffy yellow chick hopping across her palms, she leans back slightly, watching it with a playful grin. Plain pale blue gray cotton hanfu, cream skirt gathered at her knees, loosely tied black hair. Foreground chicks wander close to camera, softly out of focus. Woven chicken basket and scattered straw beside her; old wooden fence, vegetable garden, and sunlit farmhouse behind. Low triangular body composition. Warm morning side sunlight streams through fence boards and leaves, illuminating floating dust and soft chick feathers; reflected courtyard light brightens her face. Candid historical film still, lively village life, youthful innocence, playful animal interaction. Realistic cinematic photography, 50mm medium shot, native 16:9 horizontal frame, no black bars or letterbox."
+}

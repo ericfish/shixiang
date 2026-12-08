@@ -1,0 +1,191 @@
+{
+  "tagList": [
+    {
+      "id": "5cf01065000000000f02b8ec",
+      "name": "幽灵公主",
+      "type": "topic"
+    },
+    {
+      "id": "6325a6f1000000000101f038",
+      "name": "ai关键词",
+      "type": "topic"
+    },
+    {
+      "name": "神话演绎",
+      "type": "topic",
+      "id": "677a33fe000000000402626b"
+    },
+    {
+      "id": "64895f4e000000002200e7cc",
+      "name": "猫眼里的世界",
+      "type": "topic"
+    },
+    {
+      "name": "猫猫的世界",
+      "type": "topic",
+      "id": "5e6c28b400000000010042f2"
+    },
+    {
+      "id": "5d5a6d870000000001039427",
+      "name": "AI插画",
+      "type": "topic"
+    },
+    {
+      "id": "540d8f7db4c4d60fdd9c0fa7",
+      "name": "喵星人",
+      "type": "topic"
+    },
+    {
+      "id": "62d9479700000000010006e1",
+      "name": "超现实场景",
+      "type": "topic"
+    },
+    {
+      "id": "5f0462f3000000000100073b",
+      "name": "AI画图",
+      "type": "topic"
+    },
+    {
+      "id": "6a42342100000000060137fb",
+      "name": "AI邪修howto",
+      "type": "topic"
+    }
+  ],
+  "ipLocation": "日本",
+  "shareInfo": {
+    "unShare": false
+  },
+  "noteStatement": "作者声明：含ai生成内容",
+  "noteId": "6ae1ef1a000000002802b234",
+  "type": "normal",
+  "title": "Midjourney练习｜东方奇境构图8｜猫之秘境",
+  "user": {
+    "userId": "607fa02a0000000001000045",
+    "nickname": "Jennifer（佳妮）",
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo325gnqo7o4c0g5o3vk0l08025ruhakfo",
+    "xsecToken": "ABsEYkGsqlrckp_smdYOWTtjJWy5lrQKXV8r5MmPX44zI="
+  },
+  "interactInfo": {
+    "likedCount": "9",
+    "shareCount": "",
+    "collected": true,
+    "collectedCount": "7",
+    "commentCount": "",
+    "followed": false,
+    "relation": "none",
+    "niceCount": "",
+    "liked": false
+  },
+  "atUserList": [],
+  "time": 1793199002000,
+  "lastUpdateTime": 1793212358000,
+  "desc": "提示词：\n一幅电影感真人摄影，描绘了阳光明媚的森林里，一名中国宋代少女骑在一只巨型中华毛背上的场景。少女梳着双丸子头，头上点缀着一件小巧的金饰，身着飘逸的粉色连衣裙，神情愉悦。这只猫有着细节丰富的纯白毛发、黑曜石般的大眼睛、胡须，还带着浅浅的笑意，是画面前景的核心焦点。背景中遍布高大的树木，阳光透过枝叶洒下斑驳光影。整幅作品风格细腻生动，着重刻画了老鼠毛发的纹理与少女连衣裙柔软的面料质感。 --chaos 10 --ar 3:4 --raw --stylize 800 --hd\n提示词：\n从树上向下拍摄的高角度视角，采用100毫米焦段压缩透视效果。一只橙白相间的猫稳稳趴在左侧前景的粗树枝上，低头向下看，长长的尾巴垂在半空。画面焦点落在它的脸部、毛发与树皮纹理上。下方有四位身着象牙白、雾蓝、鼠尾草绿和浅粉色亚麻衣物的中国女性，围着一只浅浅的圆盆清洗分拣莲蓬，她们的手部动作与劳作内容在稍柔的焦段下依然清晰可辨，在女子们的身边围绕了十几只猫咪，猫咪有大有小，最大的一只比人还高一倍，是一只巨型的猫。背景铺满石板路，画面边缘点缀着稀疏的树叶作为框景。经过柔化过滤的暖阳光为猫的毛发与女人们的衣袖镶上亮边，树荫处带着清透细腻的质感，整体比例真实自然，呈现出松弛随性的生活化抓拍效果，如同写实的年代电影静帧画面。 --chaos 10 --ar 3:4 --raw --profile ht47mn1 88tb798 --stylize 1000 --hd\n#幽灵公主[话题]# #ai关键词[话题]# #神话演绎[话题]# #猫眼里的世界[话题]# #猫猫的世界[话题]# #AI插画[话题]# #喵星人[话题]# #超现实场景[话题]# #AI画图[话题]# #AI邪修howto[话题]#",
+  "imageList": [
+    {
+      "fileId": "spectrum/1040g34o326sahl9258405o3vk0l08025v9iio2g",
+      "height": 1232,
+      "width": 928,
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311531/1d62c52839d3cf9a291c022397e78907/spectrum/1040g34o326sahl9258405o3vk0l08025v9iio2g!nd_dft_wlteh_webp_3",
+      "stream": {},
+      "livePhoto": false,
+      "url": "",
+      "traceId": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311531/548edb5290ce9a99a6707154c407aa10/spectrum/1040g34o326sahl9258405o3vk0l08025v9iio2g!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311531/1d62c52839d3cf9a291c022397e78907/spectrum/1040g34o326sahl9258405o3vk0l08025v9iio2g!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311531/548edb5290ce9a99a6707154c407aa10/spectrum/1040g34o326sahl9258405o3vk0l08025v9iio2g!nd_prv_wlteh_webp_3"
+    },
+    {
+      "height": 2544,
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311531/e92acdb58db09d60b4a99fa023e2a50b/spectrum/1040g34o326sahl92583g5o3vk0l080253hvduqg!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311531/a9fa20e878fb723da9bc1aa3e0689266/spectrum/1040g34o326sahl92583g5o3vk0l080253hvduqg!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311531/a9fa20e878fb723da9bc1aa3e0689266/spectrum/1040g34o326sahl92583g5o3vk0l080253hvduqg!nd_dft_wlteh_webp_3",
+      "stream": {},
+      "width": 1904,
+      "url": "",
+      "traceId": "",
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311531/e92acdb58db09d60b4a99fa023e2a50b/spectrum/1040g34o326sahl92583g5o3vk0l080253hvduqg!nd_prv_wlteh_webp_3",
+      "livePhoto": false,
+      "fileId": "spectrum/1040g34o326sahl92583g5o3vk0l080253hvduqg"
+    },
+    {
+      "fileId": "spectrum/1040g34o326sahl9258605o3vk0l080259j4g74g",
+      "width": 1904,
+      "livePhoto": false,
+      "height": 2544,
+      "url": "",
+      "traceId": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311531/f15a21ef3a853bd4d2d746c80c702a5e/spectrum/1040g34o326sahl9258605o3vk0l080259j4g74g!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311531/8c9a5f9ac22ddb9e696aec5d12761217/spectrum/1040g34o326sahl9258605o3vk0l080259j4g74g!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311531/f15a21ef3a853bd4d2d746c80c702a5e/spectrum/1040g34o326sahl9258605o3vk0l080259j4g74g!nd_prv_wlteh_webp_3",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311531/8c9a5f9ac22ddb9e696aec5d12761217/spectrum/1040g34o326sahl9258605o3vk0l080259j4g74g!nd_dft_wlteh_webp_3",
+      "stream": {}
+    },
+    {
+      "width": 1904,
+      "url": "",
+      "traceId": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311531/0ec615e8187f57ba3a946229a95e3443/spectrum/1040g34o326sahl9258505o3vk0l080257jqno70!nd_prv_wlteh_webp_3"
+        },
+        {
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311531/fb8a0100efd999f1369fd0f6a0e1e2ac/spectrum/1040g34o326sahl9258505o3vk0l080257jqno70!nd_dft_wlteh_webp_3",
+          "imageScene": "WB_DFT"
+        }
+      ],
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311531/0ec615e8187f57ba3a946229a95e3443/spectrum/1040g34o326sahl9258505o3vk0l080257jqno70!nd_prv_wlteh_webp_3",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311531/fb8a0100efd999f1369fd0f6a0e1e2ac/spectrum/1040g34o326sahl9258505o3vk0l080257jqno70!nd_dft_wlteh_webp_3",
+      "stream": {},
+      "livePhoto": false,
+      "fileId": "spectrum/1040g34o326sahl9258505o3vk0l080257jqno70",
+      "height": 2544
+    },
+    {
+      "fileId": "spectrum/1040g34o326sahl92586g5o3vk0l080258qc4550",
+      "height": 2544,
+      "traceId": "",
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311531/8f5d8b6053ab214e784da232e97a8851/spectrum/1040g34o326sahl92586g5o3vk0l080258qc4550!nd_prv_wlteh_webp_3",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311531/f421348fcd31423dee3653d817a893bb/spectrum/1040g34o326sahl92586g5o3vk0l080258qc4550!nd_dft_wlteh_webp_3",
+      "stream": {},
+      "livePhoto": false,
+      "width": 1904,
+      "url": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311531/8f5d8b6053ab214e784da232e97a8851/spectrum/1040g34o326sahl92586g5o3vk0l080258qc4550!nd_prv_wlteh_webp_3"
+        },
+        {
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311531/f421348fcd31423dee3653d817a893bb/spectrum/1040g34o326sahl92586g5o3vk0l080258qc4550!nd_dft_wlteh_webp_3",
+          "imageScene": "WB_DFT"
+        }
+      ]
+    }
+  ],
+  "xsecToken": "ABWPcgnf1GJzGEwHILRD0y49KCI3ny9y4ydHTs3mbW_Xs="
+}

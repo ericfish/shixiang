@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "id": "063-030019ac-scene-03",
+  "title": "百鬼夜游｜青烟高冠",
+  "platform": null,
+  "language": "en",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "巨物与奇境"
+  ],
+  "tags": [
+    "中式怪谈",
+    "百鬼夜行",
+    "精细线描",
+    "低饱和",
+    "高冠",
+    "青烟",
+    "细长造型"
+  ],
+  "positive_prompt": [
+    {
+      "section": "构图、主体与环境",
+      "text": "An elongated masked spirit with curling horn-like ornaments and a high ceremonial crown towers above a small gathering of ghostly attendants. Long robes, thin limbs, paper charms and pale flame-shaped wisps weave together in the lower frame. A sparse blue-grey background emphasizes their curious faces and delicate outlines. Use a calm upright arrangement rather than dramatic action."
+    },
+    {
+      "section": "媒介、色彩与光影",
+      "text": "Detailed hand-painted Chinese folkloric fantasy illustration, fine flowing outlines and decorative silhouettes. Muted sage green, smoky blue-grey, pale ochre and tiny vermilion accents, soft paper-like texture, delicate translucent mist and restrained glow. A whimsical uncanny festival procession, intricate costumes and calm rhythmic staging; no gore."
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6ae324ff00000000030019ac",
+    "source_url": "https://www.xiaohongshu.com/board/65a8aff20000000034024c67/6ae324ff00000000030019ac?xsec_token=AB5p7wtgGgt0EpJZoh-pMFRDHrWkGDAAFNX6rlfeuVEjQ=&xsec_source=",
+    "image_ids": [
+      "6ae324ff00000000030019ac-03"
+    ],
+    "analysis_note": "基于已查看的源图分析主体、构图、配色、光照与材质；不是作者原词，未推断模型、seed 或隐藏参数。"
+  },
+  "editorial_notes": [
+    "图片反推提示词仅作为复用参考，不代表原图的实际生成过程。"
+  ],
+  "assembly": {
+    "full_prompt": "依次用换行连接 positive_prompt 中的 text；按需添加反向提示词与 parameters_raw。"
+  },
+  "series": "东方百鬼｜万圣夜游"
+}

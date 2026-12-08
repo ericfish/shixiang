@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "id": "6ae88cb7000000003301abd5",
+  "platform": "xiaohongshu",
+  "source_url": "https://www.xiaohongshu.com/explore/6ae88cb7000000003301abd5?xsec_token=AB-B0cT9zAd1NcgnEYZMtyEY1oMU45zs4sRJp2YqMKAHQ=&xsec_source=pc_user",
+  "fetched_at": "2026-11-10T07:12:54.708Z",
+  "status": "downloaded",
+  "images": [
+    {
+      "id": "6ae88cb7000000003301abd5-01",
+      "order": 1,
+      "source_file_id": "spectrum/1040g0k03272pcr0hma0g5or1uli7rdnn8v47n88",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202611101512/bda4d49684bb2291ac1d3967eec588ff/spectrum/1040g0k03272pcr0hma0g5or1uli7rdnn8v47n88!nd_dft_wlteh_webp_3",
+      "source_width": 1904,
+      "source_height": 2544,
+      "status": "downloaded",
+      "path": "assets/images/6ae88cb7000000003301abd5/01.webp",
+      "content_type": "image/webp",
+      "bytes": 150484,
+      "sha256": "69aea100df941a8715b199e53b26004ce5eb051623dca01958d79aaacb6929d1",
+      "thumbnail": "assets/thumbnails/6ae88cb7000000003301abd5/01.jpg",
+      "width": 1080,
+      "height": 1443
+    },
+    {
+      "id": "6ae88cb7000000003301abd5-02",
+      "order": 2,
+      "source_file_id": "spectrum/1040g0k03272pcr0hma105or1uli7rdnnfkd66mg",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202611101512/991df4302995feedcea7c2f3f54c7a68/spectrum/1040g0k03272pcr0hma105or1uli7rdnnfkd66mg!nd_dft_wlteh_webp_3",
+      "source_width": 1904,
+      "source_height": 2544,
+      "status": "downloaded",
+      "path": "assets/images/6ae88cb7000000003301abd5/02.webp",
+      "content_type": "image/webp",
+      "bytes": 155804,
+      "sha256": "7d18cf4cd97fa7bd8d9f72f0d8a6c6fe2136934147520374c869271a0ca3daec",
+      "thumbnail": "assets/thumbnails/6ae88cb7000000003301abd5/02.jpg",
+      "width": 1080,
+      "height": 1443
+    },
+    {
+      "id": "6ae88cb7000000003301abd5-03",
+      "order": 3,
+      "source_file_id": "spectrum/1040g0k03272pcr0hma1g5or1uli7rdnneub2c38",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202611101512/b0a635b3f7d3f939b315cb438e3b9992/spectrum/1040g0k03272pcr0hma1g5or1uli7rdnneub2c38!nd_dft_wlteh_webp_3",
+      "source_width": 1904,
+      "source_height": 2544,
+      "status": "downloaded",
+      "path": "assets/images/6ae88cb7000000003301abd5/03.webp",
+      "content_type": "image/webp",
+      "bytes": 106232,
+      "sha256": "943b1b523a1577ed6a7c77b68d7243ba14d1ec80f59fa49b92bd93de5661763d",
+      "thumbnail": "assets/thumbnails/6ae88cb7000000003301abd5/03.jpg",
+      "width": 1080,
+      "height": 1443
+    },
+    {
+      "id": "6ae88cb7000000003301abd5-04",
+      "order": 4,
+      "source_file_id": "spectrum/1040g0k03272pcr0hma205or1uli7rdnn80i1lgg",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202611101512/602ef5a91147d31319516fc75a813ef2/spectrum/1040g0k03272pcr0hma205or1uli7rdnn80i1lgg!nd_dft_wlteh_webp_3",
+      "source_width": 1904,
+      "source_height": 2544,
+      "status": "downloaded",
+      "path": "assets/images/6ae88cb7000000003301abd5/04.webp",
+      "content_type": "image/webp",
+      "bytes": 107752,
+      "sha256": "b0203455b86dc0a5d0e9534d0a4c88ed11fc4b53c1da4b66bdc9fca90bcc9f7a",
+      "thumbnail": "assets/thumbnails/6ae88cb7000000003301abd5/04.jpg",
+      "width": 1080,
+      "height": 1443
+    }
+  ],
+  "prompt_ids": [
+    "082-yard-chick-author"
+  ],
+  "title": "提示词解析 | 掌上渡雏的农家少女",
+  "description": "✨AI 生图提示词保姆级拆解｜ 很多宝子写提示词只会堆砌单词，出图却一言难尽！AI 提示词有固定结构，拆开每一部分、按需替换就能出高质量图👇\n\t\n【主体】一位清丽的年轻中国乡村女子跪在洒满阳光的农家院落里，双掌平摊在地上、让一只绒绒的小黄鸡从掌心跳过去，她微微后倾、咧嘴笑着看它；状态自然生动，不做刻意摆拍\n【妆造服饰】朴素淡蓝灰棉布汉服，米白裙摆收拢在膝下，黑发松松束起；衣料自然织物纹理与轻柔褶皱\n【场景环境】前景几只小鸡踱到镜头前、柔和虚化；中景女子摊掌渡雏的俏皮笑脸、竹编鸡笼与散落稻草；背景旧木栅栏、菜畦与洒满阳光的农舍；环境约五六成、人物四五成\n【光影】晨间侧光透过栅栏板与叶片洒落，照亮浮尘与鸡雏柔软的绒毛；庭院反射光映亮少女面庞，受光柔和透亮\n【构图 & 镜头】低伏三角构图，50mm 中景镜头，原生 16:9 横画幅、无黑边\n【风格质感】纪实历史电影感、鲜活田园生活、少女的纯真与顽趣，写实电影级摄影\n【负面提示词】本段未写负面词，建议补上 no 现代物件，塑料皮肤，CG 感，畸形手\n\t\n💡提示词干货小 Tips\n1️⃣ 关键词顺序有优先级！乡村少女 + 掌上渡雏定调放最前\n2️⃣ 关键动作写 \"双掌摊地 + 小鸡从掌间跳过 + 后倾咧嘴笑\"，人鸡互动最出俏皮感\n3️⃣ 光影写晨间侧光 + 浮尘 + 绒毛反光，暖光里细节才灵动\n4️⃣ 画幅写原生 16:9 横构图、无黑边，避免出图被裁切；负面词记得后补\n\t\n附件中包含完整提示词哦~\n#howto用好AI[话题]##AI工具[话题]#   #aha这也是艺术[话题]# #ai关键词[话题]# #AI生图[话题]# #AI插画[话题]# #ai[话题]# #AI生成[话题]# #AI绘画有点东西[话题]# #midjourney[话题]#",
+  "author": {
+    "id": "6361f564000000001f01b6f7",
+    "name": "一键AI美图提示词"
+  },
+  "source_tags": [
+    "howto用好AI",
+    "AI工具",
+    "aha这也是艺术",
+    "ai关键词",
+    "AI生图",
+    "AI插画",
+    "ai",
+    "AI生成",
+    "AI绘画有点东西",
+    "midjourney"
+  ],
+  "published_at": "2026-11-05T00:15:01.000Z",
+  "type": "normal",
+  "resolved_url": "https://www.xiaohongshu.com/explore/6ae88cb7000000003301abd5?xsec_token=AB-B0cT9zAd1NcgnEYZMtyEY1oMU45zs4sRJp2YqMKAHQ%3D&xsec_source=pc_feed",
+  "curation_status": "reviewed",
+  "attachment": {
+    "id": "7703561843206975761",
+    "name": "提示词.docx",
+    "url": "https://www.xiaohongshu.com/file/7703561843206975761?noteId=6ae88cb7000000003301abd5&fileName=%E6%8F%90%E7%A4%BA%E8%AF%8D.docx&xsec_token=AB-B0cT9zAd1NcgnEYZMtyEY1oMU45zs4sRJp2YqMKAHQ=&xsec_source=note_detail_file&preRoute=Explore&source=NoteCard",
+    "status": "downloaded",
+    "access_checks": [
+      {
+        "mode": "download",
+        "http_status": 200,
+        "content_type": "application/java",
+        "bytes": 16090
+      }
+    ],
+    "path": "sources/attachments/6ae88cb7000000003301abd5.docx",
+    "sha256": "65f38aa4d7701b63d8009db8e937e29dca123ea01ff1d0a1a052416af80b0f55"
+  }
+}

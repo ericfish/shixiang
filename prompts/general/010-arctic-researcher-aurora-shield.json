@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "010-arctic-researcher-aurora-shield",
+  "title": "极地研究战士｜极光护盾",
+  "platform": null,
+  "language": "en",
+  "category": "图像生成",
+  "tags": ["AAA游戏角色肖像", "超写实CG", "极地研究战士", "极光护盾", "科考装备", "膝上构图", "光线追踪"],
+  "positive_prompt": [
+    {
+      "section": "风格、视角与构图",
+      "text": "Top-tier AAA game cinematic character portrait, hyper-realistic clean CG, eye-level knee-up framing, center-left figure."
+    },
+    {
+      "section": "人物外貌与服装",
+      "text": "An adult Arctic researcher-warrior with medium-brown skin, dark braided hair and a broad weathered face wears a thick white expedition parka with orange technical straps."
+    },
+    {
+      "section": "手部动作、护盾与装备",
+      "text": "Her raised right hand controls a curved aurora-like energy shield on the right through a compact forearm projector; her left hand holds a folded tracking device at her side."
+    },
+    {
+      "section": "背景环境",
+      "text": "Background: frozen sea, damaged scientific antennas and distant polar mountains."
+    },
+    {
+      "section": "光照与色彩",
+      "text": "Warm station light shapes her face, cool green-blue aurora light defines the shield and snow."
+    },
+    {
+      "section": "材质、渲染与可见性约束",
+      "text": "Realistic skin, frost and woven insulation, ray-traced reflections, restrained luminous atmosphere, clear uncovered face and full raised hand."
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "original_prompt": "Top-tier AAA game cinematic character portrait, hyper-realistic clean CG, eye-level knee-up\nframing, center-left figure. An adult Arctic researcher-warrior with medium-brown skin, dark\nbraided hair and a broad weathered face wears a thick white expedition parka with orange\ntechnical straps. Her raised right hand controls a curved aurora-like energy shield on the right\nthrough a compact forearm projector; her left hand holds a folded tracking device at her side.\nBackground: frozen sea, damaged scientific antennas and distant polar mountains. Warm station\nlight shapes her face, cool green-blue aurora light defines the shield and snow. Realistic skin, frost\nand woven insulation, ray-traced reflections, restrained luminous atmosphere, clear uncovered\nface and full raised hand.",
+  "editorial_notes": [
+    "用户未提供标题，中文标题为归档时添加的场景标签。",
+    "用户未指定生成平台，platform 记为 null，归入通用提示词目录。",
+    "original_prompt 保留英文原文与换行；结构化段落仅将原文换行合并为空格，未改写措辞。",
+    "用户未提供独立反向提示词或生成参数，分别记为 null、空对象与空字符串；面部无遮挡与抬起手部完整可见的要求保留在正文中。"
+  ],
+  "assembly": {
+    "full_prompt": "直接使用 original_prompt 可复制含原始换行的完整提示词；或按顺序以一个空格连接 positive_prompt 中的 text，得到合并换行后的版本。"
+  }
+}

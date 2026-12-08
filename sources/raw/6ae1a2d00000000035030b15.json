@@ -1,0 +1,176 @@
+{
+  "lastUpdateTime": 1793172176000,
+  "ipLocation": "四川",
+  "shareInfo": {
+    "unShare": false
+  },
+  "noteId": "6ae1a2d00000000035030b15",
+  "user": {
+    "nickname": "一键AI美图提示词",
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo326a27075ke6g5or1uli7rdnnn6eaf5g",
+    "xsecToken": "AB42M2yyg8iRSPwTwbk_b8XCJOd6aGte2rNsFEwcHeCGE=",
+    "userId": "6361f564000000001f01b6f7"
+  },
+  "tagList": [
+    {
+      "id": "6a2fbc940000000001033bd9",
+      "name": "howto用好AI",
+      "type": "topic"
+    },
+    {
+      "type": "topic",
+      "id": "6ac9e89000000000210382a4",
+      "name": "发文档领流量"
+    },
+    {
+      "id": "68260b9d000000001800b96e",
+      "name": "aha这也是艺术",
+      "type": "topic"
+    },
+    {
+      "type": "topic",
+      "id": "6325a6f1000000000101f038",
+      "name": "ai关键词"
+    },
+    {
+      "type": "topic",
+      "id": "638657bb0000000001008e36",
+      "name": "AI生图"
+    },
+    {
+      "id": "5d5a6d870000000001039427",
+      "name": "AI插画",
+      "type": "topic"
+    },
+    {
+      "id": "5c1c3c9a000000000a030af3",
+      "name": "ai",
+      "type": "topic"
+    },
+    {
+      "name": "AI生成",
+      "type": "topic",
+      "id": "622ee4d90000000001008ab2"
+    },
+    {
+      "type": "topic",
+      "id": "637b3994000000000100975b",
+      "name": "AI绘画有点东西"
+    },
+    {
+      "id": "6280df950000000001005ee7",
+      "name": "midjourney",
+      "type": "topic"
+    }
+  ],
+  "title": "Midjourney练习 | 提示词解析",
+  "imageList": [
+    {
+      "width": 766,
+      "traceId": "",
+      "infoList": [
+        {
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311531/316c1bb0b88e9d9cab4788379da2bc58/spectrum/1040g0k0326s1ascg461g5or1uli7rdnnlfl7vdo!nd_prv_wlteh_webp_3",
+          "imageScene": "WB_PRV"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311531/56664d08d7074db08dc0b1737eeab037/spectrum/1040g0k0326s1ascg461g5or1uli7rdnnlfl7vdo!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311531/56664d08d7074db08dc0b1737eeab037/spectrum/1040g0k0326s1ascg461g5or1uli7rdnnlfl7vdo!nd_dft_wlteh_webp_3",
+      "height": 1024,
+      "url": "",
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311531/316c1bb0b88e9d9cab4788379da2bc58/spectrum/1040g0k0326s1ascg461g5or1uli7rdnnlfl7vdo!nd_prv_wlteh_webp_3",
+      "stream": {},
+      "livePhoto": false,
+      "fileId": "spectrum/1040g0k0326s1ascg461g5or1uli7rdnnlfl7vdo"
+    },
+    {
+      "width": 766,
+      "traceId": "",
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311531/6eccb3aae2d06f9cece45eab2b0f30d5/spectrum/1040g0k0326s1ascg46005or1uli7rdnn6mnkqt8!nd_prv_wlteh_webp_3",
+      "url": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311531/6eccb3aae2d06f9cece45eab2b0f30d5/spectrum/1040g0k0326s1ascg46005or1uli7rdnn6mnkqt8!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311531/b7cc6c399bf9b0c0b16d3f9c81d6713b/spectrum/1040g0k0326s1ascg46005or1uli7rdnn6mnkqt8!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311531/b7cc6c399bf9b0c0b16d3f9c81d6713b/spectrum/1040g0k0326s1ascg46005or1uli7rdnn6mnkqt8!nd_dft_wlteh_webp_3",
+      "stream": {},
+      "livePhoto": false,
+      "fileId": "spectrum/1040g0k0326s1ascg46005or1uli7rdnn6mnkqt8",
+      "height": 1024
+    },
+    {
+      "fileId": "spectrum/1040g0k0326s1ascg460g5or1uli7rdnnr3ebsqo",
+      "height": 1024,
+      "traceId": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311531/ed2b9d359b7c811ebdb05ffe077ea4dc/spectrum/1040g0k0326s1ascg460g5or1uli7rdnnr3ebsqo!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311531/b2c159a53fc1caeac6f0a99f3f7e3c62/spectrum/1040g0k0326s1ascg460g5or1uli7rdnnr3ebsqo!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311531/b2c159a53fc1caeac6f0a99f3f7e3c62/spectrum/1040g0k0326s1ascg460g5or1uli7rdnnr3ebsqo!nd_dft_wlteh_webp_3",
+      "stream": {},
+      "livePhoto": false,
+      "width": 766,
+      "url": "",
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311531/ed2b9d359b7c811ebdb05ffe077ea4dc/spectrum/1040g0k0326s1ascg460g5or1uli7rdnnr3ebsqo!nd_prv_wlteh_webp_3"
+    },
+    {
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311531/25b083891cd63c30e87ac13cfa4d7d6b/spectrum/1040g0k0326s1ascg46105or1uli7rdnnibutqko!nd_prv_wlteh_webp_3",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311531/843c6c472ad2c53b6c735f7d4a016d45/spectrum/1040g0k0326s1ascg46105or1uli7rdnnibutqko!nd_dft_wlteh_webp_3",
+      "livePhoto": false,
+      "height": 1024,
+      "width": 766,
+      "url": "",
+      "traceId": "",
+      "stream": {},
+      "fileId": "spectrum/1040g0k0326s1ascg46105or1uli7rdnnibutqko",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311531/25b083891cd63c30e87ac13cfa4d7d6b/spectrum/1040g0k0326s1ascg46105or1uli7rdnnibutqko!nd_prv_wlteh_webp_3"
+        },
+        {
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311531/843c6c472ad2c53b6c735f7d4a016d45/spectrum/1040g0k0326s1ascg46105or1uli7rdnnibutqko!nd_dft_wlteh_webp_3",
+          "imageScene": "WB_DFT"
+        }
+      ]
+    }
+  ],
+  "atUserList": [],
+  "time": 1793341680000,
+  "noteStatement": "作者声明：含ai生成内容",
+  "relatedFile": {
+    "name": "50提示词.docx",
+    "bizExtra": "{\"download_num\":0,\"page_num\":1,\"view_num\":1}",
+    "icon": "https://fe-platform.xhscdn.com/platform/104101l031r1ptp647g06ftel2030k000000000ehiit10",
+    "docId": "7701615806209111893"
+  },
+  "type": "normal",
+  "desc": "AI 生图提示词保姆级拆解｜盛唐御苑采莲图 很多宝子写提示词只会堆砌单词，出图却一言难尽！AI 提示词有固定结构，拆开每一部分、按需替换就能出高质量图👇\n\t\n【主体】一位约 18 岁的盛唐公主，乘一叶轻木画舫行于碧波之上，身旁几位宫廷仕女正采摘荷花、抛掷莲蓬，越过清透水面笑闹传递；少女们稚气清丽、欢愉优雅，非摆拍海报\n【妆造服饰】全员唐制高腰襦裙、短衫、广袖长袍，配青碧、藕荷、玫红、金、鹅黄、珠白六色丝绸披帛；鬓簪花钿、金玉发簪、花饰与珠串耳坠、玉坠；衣料自然织物纹理与轻柔褶皱\n【场景环境】前景轻木画舫与采莲嬉戏的少女；中景满目碧色荷叶、粉荷点缀、涟漪水波；背景彩绘亭台、垂柳枝条、随风轻扬的彩色丝旗；环境约五六成、人物四五成\n【光影】自然方向性日光斜照，柔和的空气氛围景深、克制的薄雾，面部受光自然、暗部保留；丝绸在重力与微风下自然垂坠\n【构图 & 镜头】35mm 电影感中景群像，画舫与少女群尽收画面，写实记录质感\n【风格质感】纪实历史电影质感、盛唐宫廷美学，绸缎织锦与漆木纹理细节拉满、色泽温润\n【负面提示词】no 奇幻特效，塑料皮肤，高光过曝，现代服饰，僵硬摆拍，男性 / 老年角色，面部畸变，水印\n\t\n💡提示词干货小 Tips\n1️⃣ 关键词顺序有优先级！盛唐御苑 + 画舫采莲定调放最前\n2️⃣ 关键动作写 \"采荷抛掷莲蓬、隔水传递\"，动态活泼才有生活感\n3️⃣ 服饰写高腰襦裙 + 六色披帛 + 花钿金饰，色彩分层避免单调\n4️⃣ 负面写 no 现代服饰 / 僵硬摆拍 / 男性老年角色 一组锁死，保证全员少女\n\t\n附件中包含完整提示词哦~\n#howto用好AI[话题]# #发文档领流量[话题]# #aha这也是艺术[话题]# #ai关键词[话题]# #AI生图[话题]# #AI插画[话题]# #ai[话题]# #AI生成[话题]# #AI绘画有点东西[话题]# #midjourney[话题]#",
+  "interactInfo": {
+    "likedCount": "6",
+    "collectedCount": "6",
+    "commentCount": "",
+    "relation": "none",
+    "niceCount": "",
+    "liked": false,
+    "collected": true,
+    "shareCount": "1",
+    "followed": false
+  },
+  "xsecToken": "ABWPcgnf1GJzGEwHILRD0y40bGwMvgORIov-q4nsq-Tlk="
+}

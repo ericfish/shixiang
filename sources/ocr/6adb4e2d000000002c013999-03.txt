@@ -1,0 +1,12 @@
+ENGLISH PROMPT - MIDJOURNEY
+
+Wuxia film still, high wide shot across moonlit grey tiled
+rooftops of old Beijing at night, a young woman Ina black
+night outfit with a dark face veil runs along a roof ridge, a
+woman In plain dark blue robes leaps after her from a
+neighboring roof several meters behind, cold blue moonlight,
+warm lantern glow rising from the alleys below, robes
+streaming inthe wind, 35mm film grain, palette of slate blue,
+grey and a touch of amber --no armor, neon, cartoon, 3D
+render, merged bodies, extra limbs, text, watermark --chaos 3
+--ar 16:9 --raw --profile leuavic --stylize 150 --hd --v8.2

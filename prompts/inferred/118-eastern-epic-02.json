@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "118-eastern-epic-02",
+  "title": "火墙前的古军剪影",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "巨物与奇境",
+    "风景与建筑"
+  ],
+  "tags": [
+    "烈火",
+    "军阵",
+    "森林",
+    "水面反光"
+  ],
+  "series": "东方史诗概念",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "冲天橘色火舌吞没密林，成列兵士站在画面下沿，火色反射在脚下水面。"
+    },
+    {
+      "section": "构图",
+      "text": "横向大全景，下部排一条密集的兵士剪影，巨型火舌和直立树干从背景升起，远近层次以黑色轮廓分开。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "暗褐树林对照熔金与橘红烈焰，用宽幅粗笔塑出烟气和热浪，细窄水面映出暖光，史诗动画场景概念稿。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6b07d52a000000002501da7e",
+    "source_url": "https://www.xiaohongshu.com/explore/6b07d52a000000002501da7e?xsec_token=ABeCi87LFkQQ69oFY9zwUwUv_QMRTE8137QNxQDhfr4Sk=&xsec_source=pc_user",
+    "image_ids": [
+      "6b07d52a000000002501da7e-02"
+    ],
+    "analysis_note": "已实际查看原帖第 2 张图片，核对主体和具体物件、景别构图、配色、光照及材料。冲天橘色火舌吞没密林，成列兵士站在画面下沿，火色反射在脚下水面。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

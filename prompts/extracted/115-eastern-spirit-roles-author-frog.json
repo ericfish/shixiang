@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "id": "115-eastern-spirit-roles-author-frog",
+  "title": "战国楚地青蛙妖贵妇",
+  "platform": "Midjourney",
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "巨物与奇境",
+    "古风叙事",
+    "摄影与光影"
+  ],
+  "tags": [
+    "蛙首贵妇",
+    "团扇",
+    "战国高冠",
+    "织锦曲裾",
+    "蹼足"
+  ],
+  "series": "东方精怪职业角色",
+  "positive_prompt": [
+    {
+      "section": "主体与造型",
+      "text": "东方国风精怪美学，一位约90厘米高、端庄优雅的战国楚地青蛙妖贵妇，完整蛙首与拟人身体，头顶两只大而突出的圆眼睛，碧绿色皮肤光滑湿润，阔嘴微抿，神情端庄含笑，不是人类面孔"
+    },
+    {
+      "section": "服饰与动作",
+      "text": "头戴玄色战国高冠，装饰旧金饰件、珠翠横簪与白玉笄，冠侧斜插一朵大红绢花；身穿朱砂红与深青相间的华丽织锦曲裾深衣，绕襟层层压叠，宽袖自然垂坠，衣缘镶旧金织锦边，腰束丝绦，佩戴玉环与香囊；一只蛙手执圆形团扇，另一只蛙手端庄拢袖，双腿直立，带蹼蛙足完整可见"
+    },
+    {
+      "section": "场景与光影",
+      "text": "暗色楚地漆木厅堂，身侧放置略大于她的青铜灯作为比例参照，东方古典意境，略低机位，正面全身角色肖像，从高冠到蛙足完整入镜，居中稳定构图，真人奇幻电影生物角色设计，真实湿润蛙皮、织锦、玉石与旧金属质感，高级克制的电影灯光"
+    }
+  ],
+  "negative_prompt": "watermark text signature logo frame human-face cute-cartoon plush-toy anime 3d-render cropped-feet",
+  "parameters": {
+    "no": [
+      "watermark",
+      "text",
+      "signature",
+      "logo",
+      "frame",
+      "human-face",
+      "cute-cartoon",
+      "plush-toy",
+      "anime",
+      "3d-render",
+      "cropped-feet"
+    ],
+    "chaos": 8,
+    "aspect_ratio": "3:4",
+    "stylize": 150,
+    "weird": 4,
+    "hd": true
+  },
+  "parameters_raw": "--no watermark text signature logo frame human-face cute-cartoon plush-toy anime 3d-render cropped-feet --chaos 8 --ar 3:4 --stylize 150 --weird 4 --hd",
+  "provenance": {
+    "type": "post_text",
+    "post_id": "6af530f0000000002b03ffa0",
+    "source_url": "https://www.xiaohongshu.com/explore/6af530f0000000002b03ffa0?xsec_token=AByTlgIflirYKuJLRu8h7R8LqqTypc8BixC95pAg3Da68=&xsec_source=pc_user",
+    "image_ids": [
+      "6af530f0000000002b03ffa0-02"
+    ],
+    "analysis_note": "作者正文明确标注为图2的完整提示词，已逐字保留公开参数，并核对蛙首、团扇、高冠、织锦与蹼足。"
+  },
+  "original_prompt": "东方国风精怪美学，一位约90厘米高、端庄优雅的战国楚地青蛙妖贵妇，完整蛙首与拟人身体，头顶两只大而突出的圆眼睛，碧绿色皮肤光滑湿润，阔嘴微抿，神情端庄含笑，不是人类面孔；头戴玄色战国高冠，装饰旧金饰件、珠翠横簪与白玉笄，冠侧斜插一朵大红绢花；身穿朱砂红与深青相间的华丽织锦曲裾深衣，绕襟层层压叠，宽袖自然垂坠，衣缘镶旧金织锦边，腰束丝绦，佩戴玉环与香囊；一只蛙手执圆形团扇，另一只蛙手端庄拢袖，双腿直立，带蹼蛙足完整可见；暗色楚地漆木厅堂，身侧放置略大于她的青铜灯作为比例参照，东方古典意境，略低机位，正面全身角色肖像，从高冠到蛙足完整入镜，居中稳定构图，真人奇幻电影生物角色设计，真实湿润蛙皮、织锦、玉石与旧金属质感，高级克制的电影灯光 --no watermark text signature logo frame human-face cute-cartoon plush-toy anime 3d-render cropped-feet --chaos 8 --ar 3:4 --stylize 150 --weird 4 --hd"
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "id": "087-fantasy-station-author",
+  "title": "等待出发的旅人｜崖边机械车站",
+  "platform": "Midjourney",
+  "language": "en",
+  "category": "图像生成",
+  "categories": [
+    "风景与建筑",
+    "科幻与机械",
+    "插画与风格"
+  ],
+  "tags": [
+    "水彩",
+    "黄铜机械",
+    "游戏场景",
+    "观景舱"
+  ],
+  "series": "等待出发的旅人",
+  "positive_prompt": [
+    {
+      "section": "画幅与风格",
+      "text": "2D side scrolling adventure game environment, medium wide horizontal composition, orthographic front elevation, no perspective distortion. Warm Japanese animation aesthetics, retro mechanical fantasy, transparent hand painted watercolor style, translucent washes, paper grain, ivory sky."
+    },
+    {
+      "section": "站房与旅人",
+      "text": "Left: weathered plaster and timber station against ivy covered rock wall, warm pendant lamp under deep eaves, yellowed map pinned to wall, wooden bench. A young traveler in dark teal coat and ochre satchel stands full body (~1/7 image height) at controls."
+    },
+    {
+      "section": "黄铜机构",
+      "text": "Center: brass handwheel connected via exposed transmission rods to turning mechanism below, brake lever, threshold locking pin; structural cutaway reveals stationary supports, central vertical pivot, load bearing rollers."
+    },
+    {
+      "section": "观景舱",
+      "text": "Right: wedge shaped timber observation room on cantilevered curved rail, slightly turned and undocked, entrance barrier closed, wooden bench and sloping map desk inside, broad reservoir facing aperture, ochre alignment mark on rail."
+    },
+    {
+      "section": "基座",
+      "text": "Base: moss covered stone retaining wall, small shrubs."
+    },
+    {
+      "section": "远景",
+      "text": "Background: soft watercolor reservoir islands and layered mountains. Quiet anticipation. 16:9."
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {
+    "chaos": 5,
+    "aspect_ratio": "16:9",
+    "profile": [
+      "89xrdly",
+      "h1brtgu",
+      "d7wsxqx"
+    ],
+    "hd": true
+  },
+  "parameters_raw": "--chaos 5 --ar 16:9 --profile 89xrdly h1brtgu d7wsxqx --hd",
+  "provenance": {
+    "type": "post_text",
+    "post_id": "6af053f1000000001503e83e",
+    "source_url": "https://www.xiaohongshu.com/explore/6af053f1000000001503e83e?xsec_token=ABvo4EIvr21bZ7DY8tUzpbNAyhgYFTXVFbmdVW9juqFH8=&xsec_source=pc_user",
+    "image_ids": [
+      "6af053f1000000001503e83e-01"
+    ],
+    "analysis_note": "逐字提取帖子正文明确标为英文原词的段落，包含作者公开的 Midjourney 参数。"
+  },
+  "original_prompt": "2D side scrolling adventure game environment, medium wide horizontal composition, orthographic front elevation, no perspective distortion. Warm Japanese animation aesthetics, retro mechanical fantasy, transparent hand painted watercolor style, translucent washes, paper grain, ivory sky. Left: weathered plaster and timber station against ivy covered rock wall, warm pendant lamp under deep eaves, yellowed map pinned to wall, wooden bench. A young traveler in dark teal coat and ochre satchel stands full body (~1/7 image height) at controls. Center: brass handwheel connected via exposed transmission rods to turning mechanism below, brake lever, threshold locking pin; structural cutaway reveals stationary supports, central vertical pivot, load bearing rollers. Right: wedge shaped timber observation room on cantilevered curved rail, slightly turned and undocked, entrance barrier closed, wooden bench and sloping map desk inside, broad reservoir facing aperture, ochre alignment mark on rail. Base: moss covered stone retaining wall, small shrubs. Background: soft watercolor reservoir islands and layered mountains. Quiet anticipation. 16:9. --chaos 5 --ar 16:9 --profile 89xrdly h1brtgu d7wsxqx --hd"
+}

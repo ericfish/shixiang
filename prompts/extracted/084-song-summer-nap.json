@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "084-song-summer-nap",
+  "title": "水榭午睡初醒",
+  "platform": "Midjourney",
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "古风叙事",
+    "摄影与光影"
+  ],
+  "tags": [
+    "水榭",
+    "团扇",
+    "荔枝",
+    "竹榻"
+  ],
+  "series": "宋韵夏日",
+  "positive_prompt": [
+    {
+      "section": "作者正文",
+      "text": "电影质感照片，一位年轻的中国宋代贵族女子，身着素淡青瓷色与象牙色丝质的层叠襦裙，外搭一件薄纱褙子，头发挽成低雅的发髻，仅插一支玉簪，斜倚在私家园林水榭的竹制卧榻上，刚从午后小睡中醒来，慵懒地握着一柄团扇，黑漆托盘上盛着荔枝，旁侧摆着盛有融冰的冰盆，敞开的花格窗外荷塘泛着粼光，蝉鸣慵懒的夏日午后光线穿过梧桐叶洒落，尽显宋代绘画美学，画面写实，光线柔和漫射，尽显贵族闲适的静谧氛围。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {
+    "chaos": 5,
+    "aspect_ratio": "3:4",
+    "raw": true,
+    "stylize": 130,
+    "weird": 4,
+    "hd": true
+  },
+  "parameters_raw": "--chaos 5 --ar 3:4  --raw  --stylize 130 --weird 4 --hd",
+  "provenance": {
+    "type": "post_text",
+    "post_id": "6ae78965000000001b01e4de",
+    "source_url": "https://www.xiaohongshu.com/explore/6ae78965000000001b01e4de?xsec_token=ABe-gOGR6rz_t4f483WeP0CArPRw57LJbbpgE1PTi4cvQ=&xsec_source=pc_user",
+    "image_ids": [
+      "6ae78965000000001b01e4de-01"
+    ],
+    "analysis_note": "作者在帖子正文中列出的第 1 条提示词，动作和道具与第 1 张示例一致。"
+  },
+  "original_prompt": "电影质感照片，一位年轻的中国宋代贵族女子，身着素淡青瓷色与象牙色丝质的层叠襦裙，外搭一件薄纱褙子，头发挽成低雅的发髻，仅插一支玉簪，斜倚在私家园林水榭的竹制卧榻上，刚从午后小睡中醒来，慵懒地握着一柄团扇，黑漆托盘上盛着荔枝，旁侧摆着盛有融冰的冰盆，敞开的花格窗外荷塘泛着粼光，蝉鸣慵懒的夏日午后光线穿过梧桐叶洒落，尽显宋代绘画美学，画面写实，光线柔和漫射，尽显贵族闲适的静谧氛围。 --chaos 5 --ar 3:4  --raw  --stylize 130 --weird 4 --hd"
+}

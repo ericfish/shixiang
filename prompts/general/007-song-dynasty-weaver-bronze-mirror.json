@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "id": "007-song-dynasty-weaver-bronze-mirror",
+  "title": "宋代织女｜铜镜拈线",
+  "platform": null,
+  "language": "en",
+  "category": "图像生成",
+  "tags": ["宋代", "乡村织女", "铜镜倒影", "过肩视角", "特写肖像", "日常叙事", "写实电影质感"],
+  "positive_prompt": [
+    {
+      "section": "主体、场景与风格",
+      "text": "Cinematic close up portrait of a 21 year old Chinese village weaver reflected in a polished bronze mirror inside a modest Song dynasty weaving room."
+    },
+    {
+      "section": "镜头视角与镜面构图",
+      "text": "Oblique over the shoulder view, three quarter face visible in reflection."
+    },
+    {
+      "section": "动作与神态",
+      "text": "She notices a pale thread beside her wooden hairpin and lifts it away with two fingertips, an amused smile at the corner of her mouth."
+    },
+    {
+      "section": "发型、饰物与服装",
+      "text": "Black hair in a loose practical bun, tiny pale pink flower behind one ear, plain oatmeal and muted green woven clothing."
+    },
+    {
+      "section": "倒影一致性",
+      "text": "Reflection consistent with her gesture and ornaments."
+    },
+    {
+      "section": "前景与虚化",
+      "text": "Foreground: softly blurred bronze rim and near shoulder."
+    },
+    {
+      "section": "背景与环境",
+      "text": "Background: wooden loom, wound yarn, earthen wall, lattice window with daylight."
+    },
+    {
+      "section": "色调与光影",
+      "text": "Warm tea brown, flax ivory, pale spring green tones, low saturation, soft balanced daylight, gentle shadows, subtle hair highlights."
+    },
+    {
+      "section": "对焦与皮肤质感",
+      "text": "Focus on reflected face and fingertips. Natural skin texture, no heavy makeup."
+    },
+    {
+      "section": "整体风格与氛围",
+      "text": "Photorealistic rural period cinema, quiet everyday mood."
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "original_prompt": "Cinematic close up portrait of a 21 year old Chinese village weaver\nreflected in a polished bronze mirror inside a modest Song dynasty\nweaving room. Oblique over the shoulder view, three quarter face\nvisible in reflection. She notices a pale thread beside her wooden\nhairpin and lifts it away with two fingertips, an amused smile at the\ncorner of her mouth. Black hair in a loose practical bun, tiny pale\npink flower behind one ear, plain oatmeal and muted green woven\nclothing. Reflection consistent with her gesture and ornaments.\nForeground: softly blurred bronze rim and near shoulder.\nBackground: wooden loom, wound yarn, earthen wall, lattice\nwindow with daylight. Warm tea brown, flax ivory, pale spring\ngreen tones, low saturation, soft balanced daylight, gentle shadows,\nsubtle hair highlights. Focus on reflected face and fingertips. Natural\nskin texture, no heavy makeup. Photorealistic rural period cinema,\nquiet everyday mood.",
+  "editorial_notes": [
+    "用户未提供标题，中文标题为归档时添加的场景标签。",
+    "用户未指定生成平台，platform 记为 null，归入通用提示词目录。",
+    "original_prompt 保留英文原文与换行；结构化段落仅将原文换行合并为空格，未改写措辞。",
+    "用户未提供独立反向提示词或生成参数，分别记为 null、空对象与空字符串；正文中的 no heavy makeup 保留在原段落中。"
+  ],
+  "assembly": {
+    "full_prompt": "直接使用 original_prompt 可复制含原始换行的完整提示词；或按顺序以一个空格连接 positive_prompt 中的 text，得到合并换行后的版本。"
+  }
+}

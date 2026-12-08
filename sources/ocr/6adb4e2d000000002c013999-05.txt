@@ -1,0 +1,12 @@
+ENGLISH PROMPT - MIDJOURNEY
+
+Wuxia film still, wide shot inside a two-story wooden inn just
+after a fight, overturned tables and broken bowls scattered
+across the floor, dust drifting through shafts of daylight from
+carved lattice windows, the young woman in pale green silk
+stands alone on the upper balcony railing with her sword
+lowered, chin raised in defiance, a few frightened patrons
+hiding far below, warm wood tones under cool light, 35mm
+film --no armor, blood, cartoon, 3D render, merged bodies,
+text, watermark --chaos 3 --ar 16:9 --raw -- profile ieuavic
+--stylize 150 --hd --v 8.2

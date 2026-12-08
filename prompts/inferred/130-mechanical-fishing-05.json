@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "130-mechanical-fishing-05",
+  "title": "远山湖畔的躺椅钓客",
+  "platform": "Midjourney",
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "科幻与机械",
+    "古风叙事"
+  ],
+  "tags": [
+    "躺椅",
+    "机械箱",
+    "圆形仪表",
+    "远山湖泊"
+  ],
+  "series": "机械仙人垂钓",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "短发人物靠在露营椅上，腿边青绿机械箱连着发亮圆表与钓竿，前景草叶斜出湖岸。"
+    },
+    {
+      "section": "构图",
+      "text": "竖幅侧面中景，用倾斜躺椅和长鱼竿形成交叉线，湖岸草叶从两角围住人物，远处青山展开宽水平带。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "天空米白、水面淡蓝，青绿机箱和橘红椅背作小面积饱和色，细线与轻水彩刻画按钮、布料、芦苇和波纹。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6b0430a60000000023011706",
+    "source_url": "https://www.xiaohongshu.com/explore/6b0430a60000000023011706?xsec_token=ABf76_LRg3WtoiFnNVo4pszSHQnV8gt8vyXDAR1hEwIyQ=&xsec_source=pc_user",
+    "image_ids": [
+      "6b0430a60000000023011706-05"
+    ],
+    "analysis_note": "已实际查看原帖第 5 张图片，核对主体和具体物件、景别构图、配色、光照及材料。短发人物靠在露营椅上，腿边青绿机械箱连着发亮圆表与钓竿，前景草叶斜出湖岸。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

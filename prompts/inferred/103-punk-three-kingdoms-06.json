@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "103-punk-three-kingdoms-06",
+  "title": "赤兽战士踏火而行",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "平面与设计"
+  ],
+  "tags": [
+    "赤兽",
+    "红缎带",
+    "骷髅配件",
+    "动势斜线"
+  ],
+  "series": "朋克三国",
+  "positive_prompt": [
+    {
+      "section": "主体与画面",
+      "text": "红甲战士与骷髅饰和赤色巨兽相叠，缎带自上沿垂落，斜坡般的橘色火焰托住脚下。"
+    },
+    {
+      "section": "构图",
+      "text": "以夸张前后尺度组织骑战式形象，巨大兽首压住右侧，人物与武器沿左上至右下形成对角，边缘留青蓝色框。"
+    },
+    {
+      "section": "色彩、光影与质感",
+      "text": "鲜红和黑墨轮廓对撞高明度湖蓝，以橘色火焰和少量骨白提亮，混用涂鸦飞溅、金属尖刺与颗粒套印。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6ae344c400000000350309e1",
+    "source_url": "https://www.xiaohongshu.com/explore/6ae344c400000000350309e1?xsec_token=AB5p7wtgGgt0EpJZoh-pMFRF3LUcCfxSS-K6K2GJC5rw0=&xsec_source=pc_user",
+    "image_ids": [
+      "6ae344c400000000350309e1-06"
+    ],
+    "analysis_note": "已查看第 6 张原图。红甲战士与骷髅饰和赤色巨兽相叠，缎带自上沿垂落，斜坡般的橘色火焰托住脚下。据可见的构图、光照、色彩和材质编写。"
+  }
+}

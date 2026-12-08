@@ -1,0 +1,12 @@
+ENGLISH PROMPT - MIDJOURNEY
+
+Wuxia film still, low angle wide shot of a tall white plastered
+courtyard wall in the soft morning, the young woman in pale
+green silk runs straight up the wall, the tips of her feet touching
+its surface, sleeves and sash streaming behind her, a startled
+servant small at the foot of the wall, grey roof tiles and a
+leaning pine above, soft diffused daylight, palette of jade
+green, pale grey and white, 35mm film --no armor, saturated
+colors, cartoon, 3D render, extra limbs, text, watermark
+--chaos 3 --ar 16:9 --raw --profile ieuavie - -stylize 150 --hd
+=-V 82

@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "id": "025-wuxia-06",
+  "title": "留白武侠｜闺房夜书",
+  "platform": "Midjourney",
+  "language": "en",
+  "category": "图像生成",
+  "categories": [
+    "古风叙事",
+    "摄影与光影"
+  ],
+  "tags": [
+    "武侠",
+    "留白",
+    "胶片",
+    "青灰紫色调",
+    "闺房夜书"
+  ],
+  "positive_prompt": [
+    {
+      "section": "图片中的英文提示词",
+      "text": "Wuxia film still, medium shot at night in a noble young lady's chamber, the young woman, dressed in pale green silk, sits by a carved lattice window writing calligraphy with a brush, a single candle beside the inkstone, her gaze drifting away from the paper toward the dark rooftops outside, sheer curtains stirring, warm candlelight on her face against blue night, 35mm film, a caged restless heart"
+    }
+  ],
+  "negative_prompt": "modern objects, flat lighting, extra fingers, distorted hands, text, watermark",
+  "parameters": {
+    "chaos": 3,
+    "aspect_ratio": "16:9",
+    "raw": true,
+    "profile": [
+      "ieuavlc"
+    ],
+    "stylize": 150,
+    "hd": true,
+    "version": "8.2",
+    "no": [
+      "modern objects",
+      "flat lighting",
+      "extra fingers",
+      "distorted hands",
+      "text",
+      "watermark"
+    ]
+  },
+  "parameters_raw": "--no modern objects, flat lighting, extra fingers, distorted hands, text, watermark --chaos 3 --ar 16:9 --raw --profile ieuavlc --stylize 150 --hd --v 8.2",
+  "provenance": {
+    "type": "image_ocr",
+    "post_id": "6adb4e2d000000002c013999",
+    "source_url": "https://www.xiaohongshu.com/board/6ac51900000000000c03511b/6adb4e2d000000002c013999?xsec_token=AB2T_SFg-azmicIwdFdQWf71A9tcEHyhZYZWJx769pJ_k=&xsec_source=",
+    "image_ids": [
+      "6adb4e2d000000002c013999-07"
+    ],
+    "analysis_note": "从源图右栏英文提示词转录，合并换行并结合放大图校正 OCR 误识别；profile 经源图核对为 ieuavlc。原始 OCR 文本保存在 sources/ocr/。"
+  },
+  "editorial_notes": [
+    "作者原文与帖子快照保存在 sources/ 中，原始图片保存在 assets/images/ 中。"
+  ],
+  "assembly": {
+    "full_prompt": "依次用换行连接 positive_prompt 中的 text；按需添加反向提示词与 parameters_raw。"
+  },
+  "series": "留白武侠",
+  "original_prompt": "Wuxia film still, medium shot at night in a noble young lady's chamber, the young woman, dressed in pale green silk, sits by a carved lattice window writing calligraphy with a brush, a single candle beside the inkstone, her gaze drifting away from the paper toward the dark rooftops outside, sheer curtains stirring, warm candlelight on her face against blue night, 35mm film, a caged restless heart --no modern objects, flat lighting, extra fingers, distorted hands, text, watermark --chaos 3 --ar 16:9 --raw --profile ieuavlc --stylize 150 --hd --v 8.2"
+}

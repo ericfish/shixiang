@@ -1,0 +1,302 @@
+{
+  "atUserList": [],
+  "lastUpdateTime": 1792757294000,
+  "ipLocation": "四川",
+  "noteStatement": "作者声明：含ai生成内容",
+  "noteId": "6adb4e2d000000002c013999",
+  "type": "normal",
+  "title": "复刻，李安《卧虎藏龙》的留白武侠，失败了",
+  "desc": "《卧虎藏龙》不知道你们映像最深的是哪个画面\n反正我依旧记得竹林那场戏很是难忘\n两个人立在竹梢上过招，竹子随着身体起伏\n在那个年代，我觉得把武侠打斗的戏拍出了像画一样的艺术感\n摄影师鲍德熹也凭这部电影拿了奥斯卡最佳摄影\n-\n虽然原著中的这个画面很美，但是，要用AI来还原\n确实还是很有难度的，就光是跑图做风格的对比测试，我就用了三种模型\nMJ出来的图片确实挺美的，但是画面真的很随机\n跑了20多版，都没有融合到原著中相似的风格，真的太难拿捏了\n后来我试了试之前做的港风武侠，就是你们现在看到的画面了\n不说能还原，但是至少出来的画面有点那个味道吧！\n-\n在原片中，竹林、庭院和山寺的戏，多是竹青、灰白和石板蓝\n第二个就是留白，有点像我们现在所看到的中式天宫的那种留白\n但是把留白放进了山间，竹林，云雾，湖面......\n第三个是人物的动作配合服饰都展现出了“轻”\n所以在画面的线条上也是很轻的，包括在打斗的戏份中，都看不到很重的画面\n-\n以上都是我个人对影视作品和美学的理解\n关于是否依照原著画面复刻，都是我自己的一些创作想法\n说【跟原片不像】的朋友，不喜勿赏！\n#与电影对视120次[话题]# #AI进化生活howto[话题]# #AI新手村[话题]# #AI生图[话题]# #AI工作流[话题]# #AI提示词[话题]# #skill[话题]#",
+  "user": {
+    "xsecToken": "ABRtgQLgOd0p1nlcUxWZ-jxfEfWRavt4lpZe9s2MYkB6A=",
+    "userId": "5a4cff344eacab788d94e10c",
+    "nickname": "芃芃与AIGC",
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo324ce8gttga004a0l1ivj9o8c35iuj4g"
+  },
+  "tagList": [
+    {
+      "id": "68edfe0f000000002401310d",
+      "name": "与电影对视120次",
+      "type": "topic"
+    },
+    {
+      "id": "6a59ed320000000028033f24",
+      "name": "AI进化生活howto",
+      "type": "topic"
+    },
+    {
+      "name": "AI新手村",
+      "type": "topic",
+      "id": "63ed18c40000000001000a8d"
+    },
+    {
+      "id": "638657bb0000000001008e36",
+      "name": "AI生图",
+      "type": "topic"
+    },
+    {
+      "id": "644328fd000000002e021aea",
+      "name": "AI工作流",
+      "type": "topic"
+    },
+    {
+      "id": "6433cdbe0000000009011349",
+      "name": "AI提示词",
+      "type": "topic"
+    },
+    {
+      "name": "skill",
+      "type": "topic",
+      "id": "5ceaa71b000000000f02295f"
+    }
+  ],
+  "time": 1792757293000,
+  "shareInfo": {
+    "unShare": false
+  },
+  "interactInfo": {
+    "followed": false,
+    "relation": "none",
+    "niceCount": "",
+    "liked": false,
+    "likedCount": "19",
+    "collected": true,
+    "collectedCount": "26",
+    "commentCount": "3",
+    "shareCount": "2"
+  },
+  "imageList": [
+    {
+      "fileId": "spectrum/1040g34o326lqvhb64c5g4a0l1ivj9o8cmq2s7e0",
+      "width": 1080,
+      "traceId": "",
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/932db1f20b75a9de65335ceaa8369496/spectrum/1040g34o326lqvhb64c5g4a0l1ivj9o8cmq2s7e0!nd_prv_wlteh_webp_3",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/15e61134dcc9164c25c6d9e6637e22a8/spectrum/1040g34o326lqvhb64c5g4a0l1ivj9o8cmq2s7e0!nd_dft_wlteh_webp_3",
+      "stream": {},
+      "height": 1440,
+      "url": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/932db1f20b75a9de65335ceaa8369496/spectrum/1040g34o326lqvhb64c5g4a0l1ivj9o8cmq2s7e0!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/15e61134dcc9164c25c6d9e6637e22a8/spectrum/1040g34o326lqvhb64c5g4a0l1ivj9o8cmq2s7e0!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "livePhoto": false
+    },
+    {
+      "fileId": "spectrum/1040g34o326lqvhb64c604a0l1ivj9o8cr4p8je8",
+      "height": 1440,
+      "width": 1080,
+      "url": "",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/af0c5231c8e4fd1ae943587d93556ddc/spectrum/1040g34o326lqvhb64c604a0l1ivj9o8cr4p8je8!nd_dft_wlteh_webp_3",
+      "stream": {},
+      "livePhoto": false,
+      "traceId": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/52c657fa5abc8ac04f9daaaef8d98847/spectrum/1040g34o326lqvhb64c604a0l1ivj9o8cr4p8je8!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/af0c5231c8e4fd1ae943587d93556ddc/spectrum/1040g34o326lqvhb64c604a0l1ivj9o8cr4p8je8!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/52c657fa5abc8ac04f9daaaef8d98847/spectrum/1040g34o326lqvhb64c604a0l1ivj9o8cr4p8je8!nd_prv_wlteh_webp_3"
+    },
+    {
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/4601f8637b2b2c28418525fde414ae07/spectrum/1040g34o326lqvhb64c6g4a0l1ivj9o8cuv5ebtg!nd_prv_wlteh_webp_3",
+      "stream": {},
+      "fileId": "spectrum/1040g34o326lqvhb64c6g4a0l1ivj9o8cuv5ebtg",
+      "width": 1080,
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/766468088464424cd5fe56d06fadbf8c/spectrum/1040g34o326lqvhb64c6g4a0l1ivj9o8cuv5ebtg!nd_dft_wlteh_webp_3",
+      "livePhoto": false,
+      "height": 1440,
+      "url": "",
+      "traceId": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/4601f8637b2b2c28418525fde414ae07/spectrum/1040g34o326lqvhb64c6g4a0l1ivj9o8cuv5ebtg!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/766468088464424cd5fe56d06fadbf8c/spectrum/1040g34o326lqvhb64c6g4a0l1ivj9o8cuv5ebtg!nd_dft_wlteh_webp_3"
+        }
+      ]
+    },
+    {
+      "fileId": "spectrum/1040g34o326lqvhb64c704a0l1ivj9o8c1bjg1c0",
+      "width": 1080,
+      "traceId": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/2de407f7a0940e8c1afe7ff7c81d2604/spectrum/1040g34o326lqvhb64c704a0l1ivj9o8c1bjg1c0!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/b93e98330d94cadbc6b5fbe7cd41f3d0/spectrum/1040g34o326lqvhb64c704a0l1ivj9o8c1bjg1c0!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/2de407f7a0940e8c1afe7ff7c81d2604/spectrum/1040g34o326lqvhb64c704a0l1ivj9o8c1bjg1c0!nd_prv_wlteh_webp_3",
+      "livePhoto": false,
+      "height": 1440,
+      "url": "",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/b93e98330d94cadbc6b5fbe7cd41f3d0/spectrum/1040g34o326lqvhb64c704a0l1ivj9o8c1bjg1c0!nd_dft_wlteh_webp_3",
+      "stream": {}
+    },
+    {
+      "fileId": "spectrum/1040g34o326lqvhb64c7g4a0l1ivj9o8c3duktfg",
+      "height": 1440,
+      "url": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/1e7070a5895435e3f8e298b5f0c74c77/spectrum/1040g34o326lqvhb64c7g4a0l1ivj9o8c3duktfg!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/0b1a941d7bce8c63e6071dd8d7a60002/spectrum/1040g34o326lqvhb64c7g4a0l1ivj9o8c3duktfg!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/1e7070a5895435e3f8e298b5f0c74c77/spectrum/1040g34o326lqvhb64c7g4a0l1ivj9o8c3duktfg!nd_prv_wlteh_webp_3",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/0b1a941d7bce8c63e6071dd8d7a60002/spectrum/1040g34o326lqvhb64c7g4a0l1ivj9o8c3duktfg!nd_dft_wlteh_webp_3",
+      "livePhoto": false,
+      "width": 1080,
+      "traceId": "",
+      "stream": {}
+    },
+    {
+      "height": 1440,
+      "url": "",
+      "traceId": "",
+      "livePhoto": false,
+      "width": 1080,
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/e8620a3163c3d428076f1cbef2482f7d/spectrum/1040g34o326lqvhb64c804a0l1ivj9o8c33l7ur0!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/aafa5ee28c5998aa27d1615bcc9db18c/spectrum/1040g34o326lqvhb64c804a0l1ivj9o8c33l7ur0!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/e8620a3163c3d428076f1cbef2482f7d/spectrum/1040g34o326lqvhb64c804a0l1ivj9o8c33l7ur0!nd_prv_wlteh_webp_3",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/aafa5ee28c5998aa27d1615bcc9db18c/spectrum/1040g34o326lqvhb64c804a0l1ivj9o8c33l7ur0!nd_dft_wlteh_webp_3",
+      "stream": {},
+      "fileId": "spectrum/1040g34o326lqvhb64c804a0l1ivj9o8c33l7ur0"
+    },
+    {
+      "fileId": "spectrum/1040g34o326lqvhb64c8g4a0l1ivj9o8cn7fcfng",
+      "width": 1080,
+      "url": "",
+      "traceId": "",
+      "infoList": [
+        {
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/c940ce83452c88f92835ec81d0e426e5/spectrum/1040g34o326lqvhb64c8g4a0l1ivj9o8cn7fcfng!nd_prv_wlteh_webp_3",
+          "imageScene": "WB_PRV"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/56e947bb5507e27e2aa43b8339227557/spectrum/1040g34o326lqvhb64c8g4a0l1ivj9o8cn7fcfng!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/c940ce83452c88f92835ec81d0e426e5/spectrum/1040g34o326lqvhb64c8g4a0l1ivj9o8cn7fcfng!nd_prv_wlteh_webp_3",
+      "height": 1440,
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/56e947bb5507e27e2aa43b8339227557/spectrum/1040g34o326lqvhb64c8g4a0l1ivj9o8cn7fcfng!nd_dft_wlteh_webp_3",
+      "stream": {},
+      "livePhoto": false
+    },
+    {
+      "traceId": "",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/a19dd92567d3435fbd5949ab553bd1dd/spectrum/1040g34o326lqvhb64c904a0l1ivj9o8cojqse4g!nd_dft_wlteh_webp_3",
+      "livePhoto": false,
+      "height": 1440,
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/0fcaf7eaba15a19ef1e09b9e4a4e5bc0/spectrum/1040g34o326lqvhb64c904a0l1ivj9o8cojqse4g!nd_prv_wlteh_webp_3"
+        },
+        {
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/a19dd92567d3435fbd5949ab553bd1dd/spectrum/1040g34o326lqvhb64c904a0l1ivj9o8cojqse4g!nd_dft_wlteh_webp_3",
+          "imageScene": "WB_DFT"
+        }
+      ],
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/0fcaf7eaba15a19ef1e09b9e4a4e5bc0/spectrum/1040g34o326lqvhb64c904a0l1ivj9o8cojqse4g!nd_prv_wlteh_webp_3",
+      "stream": {},
+      "fileId": "spectrum/1040g34o326lqvhb64c904a0l1ivj9o8cojqse4g",
+      "width": 1080,
+      "url": ""
+    },
+    {
+      "height": 1440,
+      "width": 1080,
+      "traceId": "",
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/124c2301af7c0a91176c3a6fac029db8/spectrum/1040g34o326lqvhb64c9g4a0l1ivj9o8cfnard8g!nd_prv_wlteh_webp_3",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/f897e182a4d2a60bcb0dd35449156d8d/spectrum/1040g34o326lqvhb64c9g4a0l1ivj9o8cfnard8g!nd_dft_wlteh_webp_3",
+      "stream": {},
+      "livePhoto": false,
+      "fileId": "spectrum/1040g34o326lqvhb64c9g4a0l1ivj9o8cfnard8g",
+      "url": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/124c2301af7c0a91176c3a6fac029db8/spectrum/1040g34o326lqvhb64c9g4a0l1ivj9o8cfnard8g!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/f897e182a4d2a60bcb0dd35449156d8d/spectrum/1040g34o326lqvhb64c9g4a0l1ivj9o8cfnard8g!nd_dft_wlteh_webp_3"
+        }
+      ]
+    },
+    {
+      "height": 1440,
+      "width": 1080,
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/b1b25fa251ba8f2406dcb086d9447a91/spectrum/1040g34o326lqvhb64ca04a0l1ivj9o8ckas45jg!nd_prv_wlteh_webp_3",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/53d53a57937d836e02d379005753d758/spectrum/1040g34o326lqvhb64ca04a0l1ivj9o8ckas45jg!nd_dft_wlteh_webp_3",
+      "livePhoto": false,
+      "fileId": "spectrum/1040g34o326lqvhb64ca04a0l1ivj9o8ckas45jg",
+      "url": "",
+      "traceId": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/b1b25fa251ba8f2406dcb086d9447a91/spectrum/1040g34o326lqvhb64ca04a0l1ivj9o8ckas45jg!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/53d53a57937d836e02d379005753d758/spectrum/1040g34o326lqvhb64ca04a0l1ivj9o8ckas45jg!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "stream": {}
+    },
+    {
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/f8e3225d4bbfe657a3bdc7eb05f7680c/spectrum/1040g34o326lqvhb64cag4a0l1ivj9o8c63q42s8!nd_prv_wlteh_webp_3",
+      "height": 1440,
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/f8e3225d4bbfe657a3bdc7eb05f7680c/spectrum/1040g34o326lqvhb64cag4a0l1ivj9o8c63q42s8!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/9507d7bbd50e60192b763c94f8acd378/spectrum/1040g34o326lqvhb64cag4a0l1ivj9o8c63q42s8!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/9507d7bbd50e60192b763c94f8acd378/spectrum/1040g34o326lqvhb64cag4a0l1ivj9o8c63q42s8!nd_dft_wlteh_webp_3",
+      "stream": {},
+      "livePhoto": false,
+      "fileId": "spectrum/1040g34o326lqvhb64cag4a0l1ivj9o8c63q42s8",
+      "width": 1080,
+      "url": "",
+      "traceId": ""
+    }
+  ],
+  "xsecToken": "AB2T_SFg-azmicIwdFdQWf71A9tcEHyhZYZWJx769pJ_k="
+}

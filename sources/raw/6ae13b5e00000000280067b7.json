@@ -1,0 +1,280 @@
+{
+  "video": {
+    "mediaV2": "{\"video_id\":\"138169852997241013\",\"video\":{\"biz_name\":110,\"biz_id\":\"282285571770967991\",\"duration\":50,\"md5\":\"d81ce2dc3c4b7eba59655c53956fded8\",\"hdr_type\":0,\"drm_type\":0,\"stream_types\":[258,520,521,268],\"width\":1080,\"height\":1440,\"bound\":[{\"x\":0,\"y\":0,\"w\":0,\"h\":0}],\"bbox\":{\"ocr_v5\":[{\"x\":0,\"y\":0,\"w\":0,\"h\":0}],\"ocr_v3\":[{\"x\":178,\"y\":658,\"w\":670,\"h\":670}],\"ocr_v4\":[{\"x\":0,\"y\":0,\"w\":0,\"h\":0}],\"ocr_v2\":[{\"x\":38,\"y\":34,\"w\":810,\"h\":1296}]},\"opaque1\":{\"bottomAvgLuma\":\"159\",\"loudnorm\":\"{\\\"lpf\\\":11000.0,\\\"thrs\\\":-28.08,\\\"htp\\\":0.23,\\\"hldns\\\":-16.76,\\\"lras\\\":2.5,\\\"version\\\":1.0,\\\"ldns\\\":-17.64,\\\"tps\\\":1.2,\\\"ldn\\\":-11.19,\\\"lra\\\":3.0,\\\"tp\\\":0.23,\\\"hldn\\\":-10.4,\\\"htps\\\":1.2,\\\"hpf\\\":500.0,\\\"thr\\\":-21.62}\",\"domestic\":\"0\",\"isSupportSubtitle\":\"true\",\"rightAvgLuma\":\"193\",\"hasHumanVoice\":\"true\",\"videoLanguage\":\"[\\\"zh-CN\\\"]\",\"audioLevInfo\":\"{\\\"audio_quality_level\\\":\\\"E\\\",\\\"mos_overall\\\":4.0609,\\\"version\\\":\\\"3.0\\\"}\",\"insertSubtitleLanguages\":\"[\\\"zh-CN\\\"]\",\"topAvgLuma\":\"163\",\"audioClsInfo\":\"{\\\"music_ratio\\\":0.8876427225195203,\\\"freesound_ratio\\\":0.006933115682440544,\\\"speech_ratio\\\":0.997552997602916}\"},\"subtitles\":{\"en-US\":[{\"url\":\"https://sns-subtitle-s10.xhscdn.com/subtitle/1/110/1/01eae0bfce9188b501037003a17fcffbdb_12.srt?sign=986baee98622ab51ae70c02394d267a4&t=6AEA368B\",\"language\":\"en-US\",\"format\":0,\"type\":0}],\"source\":[{\"url\":\"https://sns-subtitle-s10.xhscdn.com/subtitle/1/110/1/01eae0bfce9188b501037003a17fcff75e_1.srt?sign=11ab47ec8d7debc6ef87b036a750f62f&t=6AEA368B\",\"language\":\"zh-CN\",\"format\":0,\"type\":0}],\"zh-CN\":[{\"url\":\"https://sns-subtitle-s10.xhscdn.com/subtitle/1/110/1/01eae0bfce9188b501037003a17fcff7f7_11.srt?sign=75d87bde71aca74f20cf8473edfdcbac&t=6AEA368B\",\"language\":\"zh-CN\",\"format\":0,\"type\":0}]}},\"stream\":{\"EF4\":[{\"stream_type\":258,\"stream_desc\":\"hd_258\",\"default_stream\":0,\"format\":\"mp4\",\"width\":720,\"height\":960,\"duration\":49041,\"size\":4172049,\"volume\":0.0,\"avg_bitrate\":680581,\"fps\":30,\"video_codec\":\"EF4\",\"video_bitrate\":617763,\"video_duration\":49033,\"audio_codec\":\"aac\",\"audio_bitrate\":56050,\"audio_duration\":49040,\"audio_channels\":2,\"rotate\":0,\"master_url\":\"http://sns-video-v14.xhscdn.com/stream/79/110/258/01eae0bfce9188b54f037001a17fd00c82_258.mp4?sign=7633cd489861490e7ce30c49e9e112ac&t=6aea368b\",\"backup_urls\":[\"http://sns-bak-v11.xhscdn.com/stream/79/110/258/01eae0bfce9188b54f037001a17fd00c82_258.mp4\",\"http://sns-bak-v10.xhscdn.com/stream/79/110/258/01eae0bfce9188b54f037001a17fd00c82_258.mp4\"],\"hdr_type\":0,\"vmaf\":-1.0,\"psnr\":0.0,\"ssim\":0.0,\"weight\":59,\"quality_type\":\"HD\",\"sr\":0,\"opaque1\":{\"pcdn_302_flag\":\"false\",\"didLoudnorm\":\"false\",\"pcdn_supplier\":\"\",\"encode_stream\":\"0\"}},{\"stream_type\":268,\"stream_desc\":\"fhd_268\",\"default_stream\":0,\"format\":\"mp4\",\"width\":1080,\"height\":1440,\"duration\":49041,\"size\":7632367,\"volume\":0.0,\"avg_bitrate\":1245058,\"fps\":30,\"video_codec\":\"EF4\",\"video_bitrate\":1182434,\"video_duration\":49033,\"audio_codec\":\"aac\",\"audio_bitrate\":56050,\"audio_duration\":49040,\"audio_channels\":2,\"rotate\":0,\"master_url\":\"http://sns-video-v14.xhscdn.com/stream/1/110/268/01eae0bfce9188b501037001a17fd0079e_268.mp4?sign=6291391d94d324288a4b29a9345c63c3&t=6aea368b\",\"backup_urls\":[\"http://sns-bak-v11.xhscdn.com/stream/1/110/268/01eae0bfce9188b501037001a17fd0079e_268.mp4\",\"http://sns-bak-v10.xhscdn.com/stream/1/110/268/01eae0bfce9188b501037001a17fd0079e_268.mp4\"],\"hdr_type\":0,\"vmaf\":-1.0,\"psnr\":0.0,\"ssim\":0.0,\"weight\":70,\"quality_type\":\"HD\",\"sr\":0,\"opaque1\":{\"pcdn_302_flag\":\"false\",\"didLoudnorm\":\"false\",\"pcdn_supplier\":\"\",\"encode_stream\":\"0\"}}],\"EF6\":[],\"EF5\":[{\"stream_type\":520,\"stream_desc\":\"WEB_520\",\"default_stream\":0,\"format\":\"mp4\",\"width\":720,\"height\":960,\"duration\":49041,\"size\":4167857,\"volume\":0.0,\"avg_bitrate\":679897,\"fps\":30,\"video_codec\":\"EF5\",\"video_bitrate\":577148,\"video_duration\":49033,\"audio_codec\":\"aac\",\"audio_bitrate\":95999,\"audio_duration\":49040,\"audio_channels\":2,\"rotate\":0,\"master_url\":\"http://sns-video-v14.xhscdn.com/stream/79/110/520/01eae0bfce9188b54f037001a17fd11488_520.mp4?sign=18584df4773d0c734c23630acf2f4333&t=6aea368b\",\"backup_urls\":[\"http://sns-bak-v11.xhscdn.com/stream/79/110/520/01eae0bfce9188b54f037001a17fd11488_520.mp4\",\"http://sns-bak-v10.xhscdn.com/stream/79/110/520/01eae0bfce9188b54f037001a17fd11488_520.mp4\"],\"hdr_type\":0,\"vmaf\":-1.0,\"psnr\":47.54499816894531,\"ssim\":0.0,\"weight\":62,\"quality_type\":\"HD\",\"sr\":0,\"opaque1\":{\"pcdn_302_flag\":\"false\",\"didLoudnorm\":\"false\",\"pcdn_supplier\":\"\",\"encode_stream\":\"0\"}},{\"stream_type\":521,\"stream_desc\":\"WEB_521\",\"default_stream\":0,\"format\":\"mp4\",\"width\":1080,\"height\":1440,\"duration\":49041,\"size\":4510314,\"volume\":0.0,\"avg_bitrate\":735762,\"fps\":30,\"video_codec\":\"EF5\",\"video_bitrate\":633022,\"video_duration\":49033,\"audio_codec\":\"aac\",\"audio_bitrate\":95999,\"audio_duration\":49040,\"audio_channels\":2,\"rotate\":0,\"master_url\":\"http://sns-video-v14.xhscdn.com/stream/1/110/521/01eae0bfce9188b501037001a17fd0d694_521.mp4?sign=ef1612ad8bb16a23836145f7b3cdbdf2&t=6aea368b\",\"backup_urls\":[\"http://sns-bak-v11.xhscdn.com/stream/1/110/521/01eae0bfce9188b501037001a17fd0d694_521.mp4\",\"http://sns-bak-v10.xhscdn.com/stream/1/110/521/01eae0bfce9188b501037001a17fd0d694_521.mp4\"],\"hdr_type\":0,\"vmaf\":-1.0,\"psnr\":45.63600158691406,\"ssim\":0.0,\"weight\":62,\"quality_type\":\"HD\",\"sr\":0,\"opaque1\":{\"pcdn_302_flag\":\"false\",\"didLoudnorm\":\"false\",\"pcdn_supplier\":\"\",\"encode_stream\":\"0\"}}],\"EF7\":[]},\"user_level\":0}",
+    "media": {
+      "videoId": 138169852997241010,
+      "video": {
+        "md5": "d81ce2dc3c4b7eba59655c53956fded8",
+        "hdrType": 0,
+        "drmType": 0,
+        "streamTypes": [
+          258,
+          520,
+          521,
+          268
+        ],
+        "bizName": 110,
+        "bizId": "282285571770967991",
+        "duration": 50
+      },
+      "stream": {
+        "EF6": [],
+        "EF5": [
+          {
+            "videoBitrate": 577148,
+            "audioCodec": "aac",
+            "vmaf": -1,
+            "psnr": 47.54499816894531,
+            "weight": 62,
+            "height": 960,
+            "duration": 49041,
+            "avgBitrate": 679897,
+            "fps": 30,
+            "videoCodec": "EF5",
+            "backupUrls": [
+              "http://sns-bak-v11.xhscdn.com/stream/79/110/520/01eae0bfce9188b54f037001a17fd11488_520.mp4",
+              "http://sns-bak-v10.xhscdn.com/stream/79/110/520/01eae0bfce9188b54f037001a17fd11488_520.mp4"
+            ],
+            "qualityType": "HD",
+            "streamDesc": "WEB_520",
+            "width": 720,
+            "size": 4167857,
+            "audioBitrate": 95999,
+            "rotate": 0,
+            "masterUrl": "http://sns-video-v14.xhscdn.com/stream/79/110/520/01eae0bfce9188b54f037001a17fd11488_520.mp4?sign=18584df4773d0c734c23630acf2f4333&t=6aea368b",
+            "ssim": 0,
+            "streamType": 520,
+            "volume": 0,
+            "videoDuration": 49033,
+            "audioDuration": 49040,
+            "audioChannels": 2,
+            "hdrType": 0,
+            "defaultStream": 0,
+            "format": "mp4"
+          },
+          {
+            "rotate": 0,
+            "masterUrl": "http://sns-video-v14.xhscdn.com/stream/1/110/521/01eae0bfce9188b501037001a17fd0d694_521.mp4?sign=ef1612ad8bb16a23836145f7b3cdbdf2&t=6aea368b",
+            "defaultStream": 0,
+            "fps": 30,
+            "backupUrls": [
+              "http://sns-bak-v11.xhscdn.com/stream/1/110/521/01eae0bfce9188b501037001a17fd0d694_521.mp4",
+              "http://sns-bak-v10.xhscdn.com/stream/1/110/521/01eae0bfce9188b501037001a17fd0d694_521.mp4"
+            ],
+            "hdrType": 0,
+            "vmaf": -1,
+            "psnr": 45.63600158691406,
+            "ssim": 0,
+            "size": 4510314,
+            "avgBitrate": 735762,
+            "videoCodec": "EF5",
+            "audioCodec": "aac",
+            "weight": 62,
+            "qualityType": "HD",
+            "streamType": 521,
+            "format": "mp4",
+            "width": 1080,
+            "duration": 49041,
+            "videoBitrate": 633022,
+            "audioBitrate": 95999,
+            "audioDuration": 49040,
+            "audioChannels": 2,
+            "streamDesc": "WEB_521",
+            "height": 1440,
+            "volume": 0,
+            "videoDuration": 49033
+          }
+        ],
+        "EF7": [],
+        "EF4": [
+          {
+            "audioChannels": 2,
+            "masterUrl": "http://sns-video-v14.xhscdn.com/stream/79/110/258/01eae0bfce9188b54f037001a17fd00c82_258.mp4?sign=7633cd489861490e7ce30c49e9e112ac&t=6aea368b",
+            "backupUrls": [
+              "http://sns-bak-v11.xhscdn.com/stream/79/110/258/01eae0bfce9188b54f037001a17fd00c82_258.mp4",
+              "http://sns-bak-v10.xhscdn.com/stream/79/110/258/01eae0bfce9188b54f037001a17fd00c82_258.mp4"
+            ],
+            "defaultStream": 0,
+            "videoCodec": "EF4",
+            "hdrType": 0,
+            "ssim": 0,
+            "streamDesc": "hd_258",
+            "height": 960,
+            "fps": 30,
+            "vmaf": -1,
+            "psnr": 0,
+            "weight": 59,
+            "qualityType": "HD",
+            "streamType": 258,
+            "format": "mp4",
+            "width": 720,
+            "size": 4172049,
+            "volume": 0,
+            "audioBitrate": 56050,
+            "audioDuration": 49040,
+            "rotate": 0,
+            "duration": 49041,
+            "avgBitrate": 680581,
+            "videoBitrate": 617763,
+            "videoDuration": 49033,
+            "audioCodec": "aac"
+          },
+          {
+            "videoCodec": "EF4",
+            "audioCodec": "aac",
+            "audioChannels": 2,
+            "ssim": 0,
+            "streamDesc": "fhd_268",
+            "width": 1080,
+            "fps": 30,
+            "videoBitrate": 1182434,
+            "audioDuration": 49040,
+            "rotate": 0,
+            "psnr": 0,
+            "qualityType": "HD",
+            "defaultStream": 0,
+            "format": "mp4",
+            "volume": 0,
+            "masterUrl": "http://sns-video-v14.xhscdn.com/stream/1/110/268/01eae0bfce9188b501037001a17fd0079e_268.mp4?sign=6291391d94d324288a4b29a9345c63c3&t=6aea368b",
+            "backupUrls": [
+              "http://sns-bak-v11.xhscdn.com/stream/1/110/268/01eae0bfce9188b501037001a17fd0079e_268.mp4",
+              "http://sns-bak-v10.xhscdn.com/stream/1/110/268/01eae0bfce9188b501037001a17fd0079e_268.mp4"
+            ],
+            "weight": 70,
+            "duration": 49041,
+            "size": 7632367,
+            "avgBitrate": 1245058,
+            "videoDuration": 49033,
+            "audioBitrate": 56050,
+            "hdrType": 0,
+            "vmaf": -1,
+            "streamType": 268,
+            "height": 1440
+          }
+        ]
+      }
+    },
+    "image": {
+      "thumbnailFileid": "frame/110/0/01eae0bfce9188b5001000000001a17fd009f2_0.webp"
+    },
+    "capa": {
+      "duration": 49
+    }
+  },
+  "tagList": [
+    {
+      "id": "62b20313000000000101f2ce",
+      "name": "AIGC",
+      "type": "topic"
+    },
+    {
+      "id": "629d96e20000000001002bac",
+      "name": "风格化角色",
+      "type": "topic"
+    },
+    {
+      "id": "5c474cc9000000000e027475",
+      "name": "ink",
+      "type": "topic"
+    },
+    {
+      "name": "AI替我说",
+      "type": "topic",
+      "id": "6acca064000000002302cc07"
+    },
+    {
+      "type": "topic",
+      "id": "6aca516f000000002200ce88",
+      "name": "用AI讲知识"
+    },
+    {
+      "id": "6979f5300000000024030aa6",
+      "name": "好视频扶持计划",
+      "type": "topic"
+    },
+    {
+      "type": "topic",
+      "id": "5eec2c3700000000010043a8",
+      "name": "角色设定"
+    },
+    {
+      "id": "632c3af80000000001006802",
+      "name": "ai角色",
+      "type": "topic"
+    },
+    {
+      "name": "WeeklyPick",
+      "type": "topic",
+      "id": "692f2914000000002303ed19"
+    }
+  ],
+  "atUserList": [
+    {
+      "xsecToken": "ABdKncxJ_hrl7huW55GiGajm83vOM0nSVlfcrLuN6-89Y=",
+      "userId": "605872ad000000000101d17d",
+      "nickname": "艺术薯",
+      "redOfficialVerifyType": 0
+    },
+    {
+      "redOfficialVerifyType": 0,
+      "xsecToken": "ABLzVtyHgMr8Bp71GI3CCs5g8QnWqxdGLfKgI1LRk5Syk=",
+      "userId": "668ccf28000000000303311d",
+      "nickname": "科技薯"
+    }
+  ],
+  "time": 1793145694000,
+  "noteStatement": "作者声明：含ai生成内容",
+  "videoPlayInfo": {
+    "playbackProgressMs": 40056
+  },
+  "desc": "✨ INK大佬分享的风格p值：--profile qilq22f\n🔑 转三维手绘插画风格提示词：\n将 {{Image 1}} 转为 {{Image 2}} {{Image 3}} {{Image 4}} {{Image 5}} {{Image 6}} 同样的画风。\n以用户上传的图片 {{Image 1}} 为唯一内容与构图参考，准确保留原图中的主体身份、数量、姿态、动作、视角、空间关系、服装结构、物体特征和画面布局，自动修复人体结构中不符合常理的部分，尤其是四肢手指等，不增删关键元素；将整张图片转换为精致的风格化三维手绘插画。\n整体呈现高级动画电影角色设定图质感，造型适度概括与轻微夸张，轮廓清晰流畅，体块圆润而富有雕塑感，兼具三维渲染的空间体积和传统手绘插画的温度。使用柔和的黏土、磨砂树脂与细腻织物材质，表面不过度光滑，可见极轻微的纤维纹理、铅笔排线、擦拭痕迹和手工塑形质感。色彩柔和克制，低至中等饱和度，明暗过渡细腻，阴影柔软，视觉干净高级。只保留主体，纯白色背景。\n重点加入清晰可见但不过量的手绘痕迹：在皮肤暗部、关节结构阴影处，叠加细密、短促、方向自然的铅笔排线与彩铅笔触；笔触略带粗糙感和不规则感，顺着形体结构排列，与三维明暗自然融合。在主体轮廓边缘、衣物边缘、头发末端、四肢外侧以及道具边缘，加入少量断续、纤细、略有错位的手绘勾线和逸出线条。\n线条颜色根据主体局部颜色自适应选择，比相邻区域稍深或稍暖，可使用棕红、赭色、灰蓝、深绿或低饱和同类色，禁止统一使用纯黑描边。线条数量克制、分布疏密有致，但必须一眼能够看出明确的手绘线条细节。\n灯光采用明亮柔和的摄影棚漫射光，主体受光均匀，保留温和的接触阴影与自然环境遮蔽，避免强烈硬阴影。背景保持简洁、留白充足、轻微暖白或浅灰渐变，不喧宾夺主；若原图具有重要环境，则保留环境结构，同时用简洁柔和的方式重新绘制。高精度细节，完整主体，构图稳定，轮廓辨识度高，三维动画插画，手绘线稿叠加，细腻磨砂材质，柔和电影级光照。\n❗️ 超字数了，反向提示词我放到下面哈！\n#AIGC[话题]# #风格化角色[话题]# #ink[话题]# #AI替我说[话题]# #用AI讲知识[话题]# #好视频扶持计划[话题]# #角色设定[话题]# #ai角色[话题]# @艺术薯 @科技薯  #WeeklyPick[话题]#",
+  "user": {
+    "nickname": "动不动就饿",
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/5b8ec83856254c00018c1337.jpg",
+    "xsecToken": "ABDLBfv0Q-qurdfeGFsILs0YiKLNeKiav5bn8UIuK0VR4=",
+    "userId": "5b8ec7d6c93b0900010c6d81"
+  },
+  "imageList": [
+    {
+      "height": 1348,
+      "width": 1011,
+      "url": "",
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311531/1ce74f8444220ad53ade815321569710/spectrum/1040g34o326r5mts6l8104aqhe93tcrc1tetna78!nd_prv_wlteh_webp_3",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311531/6a2cb985f3ec32b457e68403ab4603af/spectrum/1040g34o326r5mts6l8104aqhe93tcrc1tetna78!nd_dft_wlteh_webp_3",
+      "stream": {},
+      "fileId": "spectrum/1040g34o326r5mts6l8104aqhe93tcrc1tetna78",
+      "traceId": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311531/1ce74f8444220ad53ade815321569710/spectrum/1040g34o326r5mts6l8104aqhe93tcrc1tetna78!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311531/6a2cb985f3ec32b457e68403ab4603af/spectrum/1040g34o326r5mts6l8104aqhe93tcrc1tetna78!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "livePhoto": false
+    }
+  ],
+  "type": "video",
+  "title": "👉只需两步 | 快速搞定三维插画人物设定",
+  "lastUpdateTime": 1793145694000,
+  "shareInfo": {
+    "unShare": false
+  },
+  "noteId": "6ae13b5e00000000280067b7",
+  "interactInfo": {
+    "liked": false,
+    "likedCount": "318",
+    "collected": true,
+    "shareCount": "50",
+    "collectedCount": "406",
+    "commentCount": "27",
+    "followed": false,
+    "relation": "none",
+    "niceCount": ""
+  },
+  "ipLocation": "北京",
+  "xsecToken": "ABWPcgnf1GJzGEwHILRD0y4-uHS2LjRGtyBqbf8BBSaWY="
+}

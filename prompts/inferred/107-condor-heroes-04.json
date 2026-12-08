@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "107-condor-heroes-04",
+  "title": "雾蓝底独行剑客",
+  "platform": "Midjourney",
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "古风叙事",
+    "插画与风格"
+  ],
+  "tags": [
+    "剑客独像",
+    "雾蓝纯色",
+    "长袍",
+    "背剑"
+  ],
+  "series": "神雕侠侣",
+  "positive_prompt": [
+    {
+      "section": "主体与画面",
+      "text": "长发剑客身着青黑长袍，背剑站在均匀的雾蓝背景里，衣摆被风吹向两侧。"
+    },
+    {
+      "section": "构图",
+      "text": "竖幅全身独像，细高站姿居中，剑柄由肩后斜挑出，散开的袍角组成下宽上窄的剪影。"
+    },
+    {
+      "section": "色彩、光影与质感",
+      "text": "粉尘雾蓝衬暗青与墨黑，衣料用干净硬边与稀少灰蓝折面区分，背景均匀平光，画成克制的二维武侠造型稿。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6aed2c10000000002501f1d6",
+    "source_url": "https://www.xiaohongshu.com/explore/6aed2c10000000002501f1d6?xsec_token=AB2cIFTCcL_oP1zIjxtpf5Vc4lfElAxm-FvTG8xjZX4bA=&xsec_source=pc_user",
+    "image_ids": [
+      "6aed2c10000000002501f1d6-04"
+    ],
+    "analysis_note": "已查看第 4 张原图。长发剑客身着青黑长袍，背剑站在均匀的雾蓝背景里，衣摆被风吹向两侧。据可见的构图、光照、色彩和材质编写。"
+  }
+}

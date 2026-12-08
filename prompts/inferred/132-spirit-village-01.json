@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "132-spirit-village-01",
+  "title": "龙面水池与清衣旅人",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "巨物与奇境",
+    "古风叙事"
+  ],
+  "tags": [
+    "三格分镜",
+    "多眼龙面",
+    "水池",
+    "绿石神像"
+  ],
+  "series": "神去村场景拼图",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "三格从上到下展示粉色多眼龙面与白龙、水边捧物的清衣男子、绿石神像围起的殿堂。"
+    },
+    {
+      "section": "构图",
+      "text": "竖向等宽三格，第一格用巨型脸部压满画面，第二格人物中景居中，第三格转为对称大殿远景，景别递变。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "翠绿、暗红、粉白与金色繁密相间，细密雕纹、浮动水光和强轮廓光并用，东方怪谈动画场景质感。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6b045b14000000002500bc2b",
+    "source_url": "https://www.xiaohongshu.com/explore/6b045b14000000002500bc2b?xsec_token=ABf76_LRg3WtoiFnNVo4pszYvnJqk8ePfQBToC9W45TOo=&xsec_source=pc_user",
+    "image_ids": [
+      "6b045b14000000002500bc2b-01"
+    ],
+    "analysis_note": "已实际查看原帖第 1 张图片，核对主体和具体物件、景别构图、配色、光照及材料。三格从上到下展示粉色多眼龙面与白龙、水边捧物的清衣男子、绿石神像围起的殿堂。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

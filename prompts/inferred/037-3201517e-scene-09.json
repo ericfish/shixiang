@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "id": "037-3201517e-scene-09",
+  "title": "将军与队伍",
+  "platform": null,
+  "language": "en",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "古风叙事"
+  ],
+  "tags": [
+    "国风动画",
+    "几何造型",
+    "青绿淡紫",
+    "古城守卫",
+    "宽银幕",
+    "圆盾",
+    "角色群像",
+    "竹林"
+  ],
+  "positive_prompt": [
+    {
+      "section": "构图、主体与环境",
+      "text": "A friendly broad-bodied general with a tall mint helmet and short white beard stands in the left foreground, holding an oversized circular dark shield. A row of smaller soldiers with narrow spears recedes to the right. Bamboo, purple flowers and pale rocky peaks build a shallow layered environment. Keep the figure angular and rounded at once, with an amusingly tiny face."
+    },
+    {
+      "section": "媒介、色彩与光影",
+      "text": "Stylized 2D animated feature concept art, simplified sculptural silhouettes, broad clean shapes, subtle painterly gradients. A cool palette of mint green, pale lavender and blue mountain mist, with small warm accents. Soft diffuse light, deep atmospheric perspective, quiet playful mood. Wide panoramic composition; no readable lettering."
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6adc98f5000000003201517e",
+    "source_url": "https://www.xiaohongshu.com/board/6ac51900000000000c03511b/6adc98f5000000003201517e?xsec_token=ABOJrUzGh5qEcA-rgWUAuVRnVmS9wtMtxQGjE3qbcTy7E=&xsec_source=",
+    "image_ids": [
+      "6adc98f5000000003201517e-09"
+    ],
+    "analysis_note": "基于已查看的源图分析主体、构图、配色、光照与材质；不是作者原词，未推断模型、seed 或隐藏参数。"
+  },
+  "editorial_notes": [
+    "图片反推提示词仅作为复用参考，不代表原图的实际生成过程。"
+  ],
+  "assembly": {
+    "full_prompt": "依次用换行连接 positive_prompt 中的 text；按需添加反向提示词与 parameters_raw。"
+  },
+  "series": "雾中古城与胖将军"
+}

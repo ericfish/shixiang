@@ -1,0 +1,12 @@
+ENGLISH PROMPT - MIDJOURNEY
+
+Wuxia film still, medium shot at night in a noble young lady's
+chamber, the young woman, dressed in pale green silk, sits by
+a carved lattice window writing calligraphy with a brush, a
+single candle beside the inkstone, her gaze drifting away from
+the paper toward the dark rooftops outside, sheer curtains
+stirring, warm candlelight on her face against blue night, 35mm
+film, a caged restless heart --no modern objects, flat lighting,
+extra fingers, distorted hands, text, watermark --chaos 3
+
+--ar 16:9 --raw --profile leuavic --stylize 150 --hd --v8.2

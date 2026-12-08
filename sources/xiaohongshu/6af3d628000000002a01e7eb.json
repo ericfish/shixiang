@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "6af3d628000000002a01e7eb",
+  "platform": "xiaohongshu",
+  "source_url": "https://www.xiaohongshu.com/explore/6af3d628000000002a01e7eb?xsec_token=ABeOMoHVgSord8mGfWVjAagvEUDQLnb6ze2nk_xzBofJM=&xsec_source=pc_user",
+  "fetched_at": "2026-11-27T03:25:30.207Z",
+  "status": "downloaded",
+  "images": [
+    {
+      "id": "6af3d628000000002a01e7eb-01",
+      "order": 1,
+      "source_file_id": "spectrum/1040g0k0327dq3hkp6i005n51lvqkeco2dcvhkt8",
+      "source_url": "http://sns-web-i10.rednotecdn.com/202611271125/fa59c3183418f247599970438f20a599/spectrum/1040g0k0327dq3hkp6i005n51lvqkeco2dcvhkt8!nd_dft_wlteh_webp_3",
+      "source_width": 2526,
+      "source_height": 3368,
+      "status": "downloaded",
+      "path": "assets/images/6af3d628000000002a01e7eb/01.webp",
+      "content_type": "image/webp",
+      "bytes": 539374,
+      "sha256": "f34c9db4b1483a752457260d6a25c31a985c6f2070bcd386c8ca5f2ec6eb640d",
+      "thumbnail": "assets/thumbnails/6af3d628000000002a01e7eb/01.jpg",
+      "width": 1080,
+      "height": 1440
+    }
+  ],
+  "prompt_ids": [
+    "163-vertical-ruins-01"
+  ],
+  "title": "星际废墟纪元",
+  "description": "公元2800年，地球文明进入后末日时代。\n曾经繁华的超级都市沦为钢铁废墟，摩天巨塔直插云霄，破碎的玻璃幕墙、锈蚀的机械骨架与纵横交错的空中廊桥，构成一座座悬浮于云海之上的垂直城市。\n人类并未消失，而是在旧世界的残骸中重建文明。\n废弃楼层被改造成温室农场、空中集市、机械工坊与微型住宅。飞行器穿梭于高楼之间，悬空列车连接孤立的建筑群。巨型管道沿着城市外墙延伸，数以千计的微小生命在钢铁迷宫中延续日常。\n荒芜与繁华交织，机械与自然共生。\n每一座废墟，都是一座正在苏醒的未来之城。\n\t\n#星际废墟纪元 #未来城市 #末日废土 #科幻世界 #极繁主义 #建筑剖面 #AI艺术创作 #赛博朋克 #微缩世界 #概念艺术",
+  "author": {
+    "id": "5ca1aff50000000011033302",
+    "name": "CubeTale"
+  },
+  "source_tags": [],
+  "published_at": "2026-11-11T04:15:09.000Z",
+  "type": "video",
+  "resolved_url": "https://www.rednote.com/discovery/item/6af3d628000000002a01e7eb?xsec_token=ABeOMoHVgSord8mGfWVjAagvEUDQLnb6ze2nk_xzBofJM%3D&xsec_source=pc_feed",
+  "curation_status": "reviewed"
+}

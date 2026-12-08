@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "161-cyber-wuxia-city-03",
+  "title": "夜城高楼间的霓虹谷",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "风景与建筑",
+    "科幻与机械",
+    "古风叙事"
+  ],
+  "tags": [
+    "霓虹广告",
+    "高楼峡谷",
+    "空中连廊",
+    "夜街"
+  ],
+  "series": "澄垓中州赛博武侠",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "两侧暗色高楼挤成深谷，悬空广告屏、红蓝灯牌和架空连廊沿视线层层后退。"
+    },
+    {
+      "section": "构图",
+      "text": "宽幅低角度街景，左右高楼上升到画外，上方吊桥和线缆切出不规则天空，暖亮街口落在中央远处。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "黑蓝建筑体里分布红白广告和橘黄窗口，近景店铺檐口、金属架和潮湿路面细节丰富，轻烟拉出电影级纵深。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6af51bce000000002b031f38",
+    "source_url": "https://www.xiaohongshu.com/explore/6af51bce000000002b031f38?xsec_token=AByTlgIflirYKuJLRu8h7R8NZKTn4mpAcyFS5ZzA3MdG4=&xsec_source=pc_user",
+    "image_ids": [
+      "6af51bce000000002b031f38-03"
+    ],
+    "analysis_note": "已实际查看原帖第 3 张图片，核对主体和具体物件、景别构图、配色、光照及材料。两侧暗色高楼挤成深谷，悬空广告屏、红蓝灯牌和架空连廊沿视线层层后退。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

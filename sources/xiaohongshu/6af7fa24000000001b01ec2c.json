@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "id": "6af7fa24000000001b01ec2c",
+  "platform": "xiaohongshu",
+  "source_url": "https://www.xiaohongshu.com/explore/6af7fa24000000001b01ec2c?xsec_token=ABNULcltiNuZeoDymqG6Xbd8ahhdB3VqX_7ZVXq5dIEtg=&xsec_source=pc_user",
+  "fetched_at": "2026-11-27T03:24:38.295Z",
+  "status": "downloaded",
+  "images": [
+    {
+      "id": "6af7fa24000000001b01ec2c-01",
+      "order": 1,
+      "source_file_id": "spectrum/1040g0k0327hrfsc46e0g5nq44qagbumm3k1j07o",
+      "source_url": "http://sns-web-i10.rednotecdn.com/202611271124/f0d84c1c31a7a734299ea46164c629d4/spectrum/1040g0k0327hrfsc46e0g5nq44qagbumm3k1j07o!nd_dft_wlteh_webp_3",
+      "source_width": 928,
+      "source_height": 1232,
+      "status": "downloaded",
+      "path": "assets/images/6af7fa24000000001b01ec2c/01.webp",
+      "content_type": "image/webp",
+      "bytes": 310942,
+      "sha256": "65bcea6fd6011465e863b9eeb6c01545c04ae3063106ce42dd4f55c3464c92dd",
+      "thumbnail": "assets/thumbnails/6af7fa24000000001b01ec2c/01.jpg",
+      "width": 928,
+      "height": 1232
+    },
+    {
+      "id": "6af7fa24000000001b01ec2c-02",
+      "order": 2,
+      "source_file_id": "spectrum/1040g0k0327hrfsc46e005nq44qagbumm81hc8mg",
+      "source_url": "http://sns-web-i10.rednotecdn.com/202611271124/b2acd6780c81412c88940b839d51c5fa/spectrum/1040g0k0327hrfsc46e005nq44qagbumm81hc8mg!nd_dft_wlteh_webp_3",
+      "source_width": 928,
+      "source_height": 1232,
+      "status": "downloaded",
+      "path": "assets/images/6af7fa24000000001b01ec2c/02.webp",
+      "content_type": "image/webp",
+      "bytes": 311808,
+      "sha256": "d37aa879bb2c4bb3b26a7439817c4ccbc0bc69168ddd26f7d0e68683de728cf6",
+      "thumbnail": "assets/thumbnails/6af7fa24000000001b01ec2c/02.jpg",
+      "width": 928,
+      "height": 1232
+    }
+  ],
+  "prompt_ids": [
+    "157-cloud-cities-01",
+    "158-cloud-cities-02"
+  ],
+  "title": "未来都市，两幅",
+  "description": "可能是中式城邦，飞艇飞翔，云朵在城市间飘荡\n\t\n#数字艺术[话题]# #繁荣美学[话题]# #插画[话题]# #数字造梦季[话题]# #未来人工智能城市[话题]# #科学幻想[话题]# #未来天空之城[话题]#",
+  "author": {
+    "id": "5f442695000000000101fad6",
+    "name": "涛声依旧"
+  },
+  "source_tags": [
+    "数字艺术",
+    "繁荣美学",
+    "插画",
+    "数字造梦季",
+    "未来人工智能城市",
+    "科学幻想",
+    "未来天空之城"
+  ],
+  "published_at": "2026-11-14T06:05:24.000Z",
+  "type": "normal",
+  "resolved_url": "https://www.rednote.com/discovery/item/6af7fa24000000001b01ec2c?xsec_token=ABNULcltiNuZeoDymqG6Xbd8ahhdB3VqX_7ZVXq5dIEtg%3D&xsec_source=pc_feed",
+  "curation_status": "reviewed"
+}

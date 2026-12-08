@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "id": "6ae13b5e00000000280067b7",
+  "platform": "xiaohongshu",
+  "source_url": "https://www.xiaohongshu.com/board/65a8aff20000000034024c67/6ae13b5e00000000280067b7?xsec_token=ABWPcgnf1GJzGEwHILRD0y4-uHS2LjRGtyBqbf8BBSaWY=&xsec_source=pc_user",
+  "fetched_at": "2026-10-31T07:31:23.104Z",
+  "status": "downloaded",
+  "images": [
+    {
+      "id": "6ae13b5e00000000280067b7-01",
+      "order": 1,
+      "source_file_id": "spectrum/1040g34o326r5mts6l8104aqhe93tcrc1tetna78",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202610311531/6a2cb985f3ec32b457e68403ab4603af/spectrum/1040g34o326r5mts6l8104aqhe93tcrc1tetna78!nd_dft_wlteh_webp_3",
+      "source_width": 1011,
+      "source_height": 1348,
+      "status": "downloaded",
+      "path": "assets/images/6ae13b5e00000000280067b7/01.webp",
+      "content_type": "image/webp",
+      "bytes": 203480,
+      "sha256": "b52c4bbd30e2fbed8f6cfda07b0de2baa015c9c447eaa96c0b0b97f6fb27e6f5",
+      "thumbnail": "assets/thumbnails/6ae13b5e00000000280067b7/01.jpg",
+      "width": 1011,
+      "height": 1348
+    }
+  ],
+  "prompt_ids": [
+    "001-3d-hand-drawn-illustration"
+  ],
+  "title": "👉只需两步 | 快速搞定三维插画人物设定",
+  "description": "✨ INK大佬分享的风格p值：--profile qilq22f\n🔑 转三维手绘插画风格提示词：\n将 {{Image 1}} 转为 {{Image 2}} {{Image 3}} {{Image 4}} {{Image 5}} {{Image 6}} 同样的画风。\n以用户上传的图片 {{Image 1}} 为唯一内容与构图参考，准确保留原图中的主体身份、数量、姿态、动作、视角、空间关系、服装结构、物体特征和画面布局，自动修复人体结构中不符合常理的部分，尤其是四肢手指等，不增删关键元素；将整张图片转换为精致的风格化三维手绘插画。\n整体呈现高级动画电影角色设定图质感，造型适度概括与轻微夸张，轮廓清晰流畅，体块圆润而富有雕塑感，兼具三维渲染的空间体积和传统手绘插画的温度。使用柔和的黏土、磨砂树脂与细腻织物材质，表面不过度光滑，可见极轻微的纤维纹理、铅笔排线、擦拭痕迹和手工塑形质感。色彩柔和克制，低至中等饱和度，明暗过渡细腻，阴影柔软，视觉干净高级。只保留主体，纯白色背景。\n重点加入清晰可见但不过量的手绘痕迹：在皮肤暗部、关节结构阴影处，叠加细密、短促、方向自然的铅笔排线与彩铅笔触；笔触略带粗糙感和不规则感，顺着形体结构排列，与三维明暗自然融合。在主体轮廓边缘、衣物边缘、头发末端、四肢外侧以及道具边缘，加入少量断续、纤细、略有错位的手绘勾线和逸出线条。\n线条颜色根据主体局部颜色自适应选择，比相邻区域稍深或稍暖，可使用棕红、赭色、灰蓝、深绿或低饱和同类色，禁止统一使用纯黑描边。线条数量克制、分布疏密有致，但必须一眼能够看出明确的手绘线条细节。\n灯光采用明亮柔和的摄影棚漫射光，主体受光均匀，保留温和的接触阴影与自然环境遮蔽，避免强烈硬阴影。背景保持简洁、留白充足、轻微暖白或浅灰渐变，不喧宾夺主；若原图具有重要环境，则保留环境结构，同时用简洁柔和的方式重新绘制。高精度细节，完整主体，构图稳定，轮廓辨识度高，三维动画插画，手绘线稿叠加，细腻磨砂材质，柔和电影级光照。\n❗️ 超字数了，反向提示词我放到下面哈！\n#AIGC[话题]# #风格化角色[话题]# #ink[话题]# #AI替我说[话题]# #用AI讲知识[话题]# #好视频扶持计划[话题]# #角色设定[话题]# #ai角色[话题]# @艺术薯 @科技薯  #WeeklyPick[话题]#",
+  "author": {
+    "id": "5b8ec7d6c93b0900010c6d81",
+    "name": "动不动就饿"
+  },
+  "source_tags": [
+    "AIGC",
+    "风格化角色",
+    "ink",
+    "AI替我说",
+    "用AI讲知识",
+    "好视频扶持计划",
+    "角色设定",
+    "ai角色",
+    "WeeklyPick"
+  ],
+  "published_at": "2026-10-28T00:01:34.000Z",
+  "type": "video",
+  "resolved_url": "https://www.xiaohongshu.com/explore/6ae13b5e00000000280067b7?xsec_token=ABWPcgnf1GJzGEwHILRD0y4-uHS2LjRGtyBqbf8BBSaWY%3D&xsec_source=pc_feed",
+  "curation_status": "reviewed"
+}

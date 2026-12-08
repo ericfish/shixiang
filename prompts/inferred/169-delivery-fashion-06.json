@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "169-delivery-fashion-06",
+  "title": "薄荷绿骑手的夜路封面",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "平面与设计",
+    "科幻与机械"
+  ],
+  "tags": [
+    "薄荷绿套装",
+    "白色电车",
+    "厚底鞋",
+    "杂志封面"
+  ],
+  "series": "机能配送少女",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "长黑发少女戴绿帽，穿白绿宽大运动套装，骑在白色电动车上，厚底白鞋伸向镜头。"
+    },
+    {
+      "section": "构图",
+      "text": "竖幅低视点近全身，前轮与白鞋夸张放大，人物转头看镜头，上部和左缘留白排细字，右侧粗体字压入画面。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "薄荷绿、奶白和黑发形成干净块面，青白圆车灯和暖脸侧光穿过深色夜街，硬边阴影与细腻面部相结合的时装海报。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6af471590000000025009253",
+    "source_url": "https://www.xiaohongshu.com/explore/6af471590000000025009253?xsec_token=ABeIZyNtHbMTMn2WgQdCMR5jr8ogPoGjSxywK9Z2h5m68=&xsec_source=pc_user",
+    "image_ids": [
+      "6af471590000000025009253-06"
+    ],
+    "analysis_note": "已实际查看原帖第 6 张图片，核对主体和具体物件、景别构图、配色、光照及材料。长黑发少女戴绿帽，穿白绿宽大运动套装，骑在白色电动车上，厚底白鞋伸向镜头。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

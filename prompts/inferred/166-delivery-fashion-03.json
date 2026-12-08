@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "166-delivery-fashion-03",
+  "title": "奶白长风衣的配送少女",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "平面与设计",
+    "科幻与机械"
+  ],
+  "tags": [
+    "奶白风衣",
+    "褐色长裙",
+    "白色运动鞋",
+    "竖排字"
+  ],
+  "series": "机能配送少女",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "黑发少女戴白色帽子，奶白长风衣罩着褐色长裙，一手扶小车把手，右侧留大号白字。"
+    },
+    {
+      "section": "构图",
+      "text": "细长竖幅正面略侧站立，用帽子、长发、宽衣和厚底鞋串成全身剪影，车把和文字从右侧形成窄框。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "白衣与暖沙裙在深蓝绿城市底上明暗分明，冷侧光刻画光滑雨衣和粗鞋底，动漫写实混合的杂志时装插画。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6af471590000000025009253",
+    "source_url": "https://www.xiaohongshu.com/explore/6af471590000000025009253?xsec_token=ABeIZyNtHbMTMn2WgQdCMR5jr8ogPoGjSxywK9Z2h5m68=&xsec_source=pc_user",
+    "image_ids": [
+      "6af471590000000025009253-03"
+    ],
+    "analysis_note": "已实际查看原帖第 3 张图片，核对主体和具体物件、景别构图、配色、光照及材料。黑发少女戴白色帽子，奶白长风衣罩着褐色长裙，一手扶小车把手，右侧留大号白字。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "088-song-summer-03",
+  "title": "隔荷看团扇",
+  "platform": "Midjourney",
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "古风叙事",
+    "摄影与光影"
+  ],
+  "tags": [
+    "团扇",
+    "前景遮挡",
+    "荷花",
+    "木水榭"
+  ],
+  "series": "宋韵夏日",
+  "positive_prompt": [
+    {
+      "section": "主体与画面",
+      "text": "浅纱襦裙女子坐于暗木水榭中抬起团扇，近处荷花和叶片模糊地遮住下半幅。"
+    },
+    {
+      "section": "构图",
+      "text": "中景从荷塘对岸看向半敞的木水榭，利用近处虚化的粉荷与深绿叶片做框景，人物与圆扇位于中央焦平面。"
+    },
+    {
+      "section": "色彩、光影与质感",
+      "text": "夕阳从侧边打出间断的暖橙斑驳光，保留深褐阴影和青绿荷叶；表现纱袖透光、旧木格纹、轻柔胶片景深。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6ae78965000000001b01e4de",
+    "source_url": "https://www.xiaohongshu.com/explore/6ae78965000000001b01e4de?xsec_token=ABe-gOGR6rz_t4f483WeP0CArPRw57LJbbpgE1PTi4cvQ=&xsec_source=pc_user",
+    "image_ids": [
+      "6ae78965000000001b01e4de-03"
+    ],
+    "analysis_note": "已查看第 3 张原图。浅纱襦裙女子坐于暗木水榭中抬起团扇，近处荷花和叶片模糊地遮住下半幅。据可见的构图、光照、色彩和材质编写。"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "016-bamboo-craftsman-daughter-basket-repair",
+  "title": "竹编父女｜修篮会心",
+  "platform": null,
+  "language": "en",
+  "category": "图像生成",
+  "tags": ["真人电影摄影", "竹编工艺", "成年父女", "修补竹篮", "日常互动", "檐下庭院", "50mm镜头"],
+  "positive_prompt": [
+    {
+      "section": "风格、人物关系与场景",
+      "text": "Live-action cinematic photography, an adult Chinese bamboo craftsman and his adult daughter repairing a broad basket beneath tiled eaves."
+    },
+    {
+      "section": "人物外貌与服装",
+      "text": "He wears charcoal cotton and has a short beard; she wears muted apricot with a low braid."
+    },
+    {
+      "section": "竹编动作与互动",
+      "text": "She threads a flexible strip through the basket, but its loose end springs gently outward; he catches it with two fingers, and they exchange an amused look."
+    },
+    {
+      "section": "可见性与竹条位置约束",
+      "text": "Basket and hands clearly readable, no strip near their eyes."
+    },
+    {
+      "section": "框景、背景与留白",
+      "text": "Bamboo bundles frame the lower corner, a pale courtyard wall and open greenery provide negative space."
+    },
+    {
+      "section": "光照、材质、色调与镜头",
+      "text": "Soft overcast light, realistic bamboo tension, natural skin and cloth, warm tan and muted green palette, 50mm environmental two-shot."
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "original_prompt": "Live-action cinematic photography, an adult Chinese bamboo craftsman and his adult daughter\nrepairing a broad basket beneath tiled eaves. He wears charcoal cotton and has a short beard;\nshe wears muted apricot with a low braid. She threads a flexible strip through the basket, but its\nloose end springs gently outward; he catches it with two fingers, and they exchange an amused\nlook. Basket and hands clearly readable, no strip near their eyes. Bamboo bundles frame the\nlower corner, a pale courtyard wall and open greenery provide negative space. Soft overcast light,\nrealistic bamboo tension, natural skin and cloth, warm tan and muted green palette, 50mm\nenvironmental two-shot.",
+  "editorial_notes": [
+    "用户未提供标题，中文标题为归档时添加的场景标签。",
+    "用户未指定生成平台，platform 记为 null，归入通用提示词目录。",
+    "original_prompt 保留英文原文与换行；结构化段落仅将原文换行合并为空格，未改写措辞。",
+    "保留原文父女均为成年人的设定。",
+    "用户未提供独立反向提示词或生成参数，分别记为 null、空对象与空字符串；竹篮与手部清晰、竹条远离眼部的要求保留在正文中。"
+  ],
+  "assembly": {
+    "full_prompt": "直接使用 original_prompt 可复制含原始换行的完整提示词；或按顺序以一个空格连接 positive_prompt 中的 text，得到合并换行后的版本。"
+  }
+}

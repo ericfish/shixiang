@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "id": "6af40bb2000000002b012557",
+  "platform": "xiaohongshu",
+  "source_url": "https://www.xiaohongshu.com/explore/6af40bb2000000002b012557?xsec_token=ABeIZyNtHbMTMn2WgQdCMR5nLgO-QAkV9dH8Ey1Krh1hc=&xsec_source=pc_user",
+  "fetched_at": "2026-11-27T03:26:41.412Z",
+  "status": "downloaded",
+  "images": [
+    {
+      "id": "6af40bb2000000002b012557-01",
+      "order": 1,
+      "source_file_id": "spectrum/1040g34o327e0k4g7mg5g5pphmtln31nv8v3m5d8",
+      "source_url": "http://sns-web-i10.rednotecdn.com/202611271126/cfa74cc3ead1ca3cdded5c0ff14d02ed/spectrum/1040g34o327e0k4g7mg5g5pphmtln31nv8v3m5d8!nd_dft_wlteh_webp_3",
+      "source_width": 896,
+      "source_height": 1344,
+      "status": "downloaded",
+      "path": "assets/images/6af40bb2000000002b012557/01.webp",
+      "content_type": "image/webp",
+      "bytes": 293382,
+      "sha256": "4f7b6ce9c3d67ad784cc62a48111c93fb454dd8f97df6af5488b0ad27ae2abc4",
+      "thumbnail": "assets/thumbnails/6af40bb2000000002b012557/01.jpg",
+      "width": 896,
+      "height": 1344
+    },
+    {
+      "id": "6af40bb2000000002b012557-02",
+      "order": 2,
+      "source_file_id": "spectrum/1040g34o327e0k4g7mg405pphmtln31nv61lmq3g",
+      "source_url": "http://sns-web-i10.rednotecdn.com/202611271126/604c48ecdc37b4e08fba77c1b1986c7c/spectrum/1040g34o327e0k4g7mg405pphmtln31nv61lmq3g!nd_dft_wlteh_webp_3",
+      "source_width": 896,
+      "source_height": 1344,
+      "status": "downloaded",
+      "path": "assets/images/6af40bb2000000002b012557/02.webp",
+      "content_type": "image/webp",
+      "bytes": 303224,
+      "sha256": "4dd2978e4fb567e7a2060a2ada7bcbff4a7fe318abcd9030566fee8a71a695b2",
+      "thumbnail": "assets/thumbnails/6af40bb2000000002b012557/02.jpg",
+      "width": 896,
+      "height": 1344
+    },
+    {
+      "id": "6af40bb2000000002b012557-03",
+      "order": 3,
+      "source_file_id": "spectrum/1040g34o327e0k4g7mg4g5pphmtln31nv8srhea0",
+      "source_url": "http://sns-web-i10.rednotecdn.com/202611271126/5169148ad1b7fb1c74b67767f04c64f6/spectrum/1040g34o327e0k4g7mg4g5pphmtln31nv8srhea0!nd_dft_wlteh_webp_3",
+      "source_width": 896,
+      "source_height": 1344,
+      "status": "downloaded",
+      "path": "assets/images/6af40bb2000000002b012557/03.webp",
+      "content_type": "image/webp",
+      "bytes": 281120,
+      "sha256": "0be70c26a45b2726383de9bce066b7fa4399b94048cd708fe0a0a4a91667f9f2",
+      "thumbnail": "assets/thumbnails/6af40bb2000000002b012557/03.jpg",
+      "width": 896,
+      "height": 1344
+    },
+    {
+      "id": "6af40bb2000000002b012557-04",
+      "order": 4,
+      "source_file_id": "spectrum/1040g34o327e0k4g7mg505pphmtln31nvu2tren0",
+      "source_url": "http://sns-web-i10.rednotecdn.com/202611271126/983d0b660e982c06b9da796f392a7118/spectrum/1040g34o327e0k4g7mg505pphmtln31nvu2tren0!nd_dft_wlteh_webp_3",
+      "source_width": 896,
+      "source_height": 1344,
+      "status": "downloaded",
+      "path": "assets/images/6af40bb2000000002b012557/04.webp",
+      "content_type": "image/webp",
+      "bytes": 269782,
+      "sha256": "9b06f37f6b386a2a771efc4a8a546142e40cf39b50271d67705c1838fd4c1afb",
+      "thumbnail": "assets/thumbnails/6af40bb2000000002b012557/04.jpg",
+      "width": 896,
+      "height": 1344
+    }
+  ],
+  "prompt_ids": [
+    "116-solarpunk-style-author-style"
+  ],
+  "title": "认识一种风格：太阳朋克",
+  "description": "太阳朋克是围绕气候正义、可再生能源、生态修复和互助社会的推想类型与创作社群，不是单纯“绿色版赛博朋克”。\n它既可呈现可实现的低技术与社区维护，也可讨论冲突和转型；植物覆盖白色未来城市只是其中一种图像。\n————————————\n【无偿分享，拿走请评论区留言~】\n\t\nPrompt 风格提示词：\n以太阳朋克作为清晰可识别的整体风格。只改变视觉处理，保持用户主体身份、数量、动作与关键结构。执行：将用户主体转译为生物系统、可维修设施、地方建筑和适度高技术保持功能可读，保持身份与关键结构；材质与表面呈现为木土石、再生材料、太阳能与风能设施、织物、维修痕迹和生长变化；构图采用从能源、食物、水、交通、修复和公共生活的关系组织社区，不只让高楼长满植物；配色限定为综合色来自生态区、材料和文化，可明亮也可克制，不固定鲜绿陶土天蓝；光影采用真实日光、遮阳和能源条件塑造环境，不用普遍暖光乌托邦滤镜；仅在用户要求文字时，采用能源说明、社群语言和公共标识必须准确；不挪用受限原住民符号作为生态装饰，并保持原文可读。\n#提示词[话题]#   #提示词分享[话题]#  #数字艺术[话题]#   #AI干货[话题]#  #艺术家风格[话题]#   #视觉审美积累[话题]#   #AI新手村[话题]#   #小红书民间艺术大赏[话题]#   #艺术鉴赏[话题]#",
+  "author": {
+    "id": "6731b76b000000001c0186ff",
+    "name": "包包酱✨【主页🈶更多干货】"
+  },
+  "source_tags": [
+    "提示词",
+    "提示词分享",
+    "数字艺术",
+    "AI干货",
+    "艺术家风格",
+    "视觉审美积累",
+    "AI新手村",
+    "小红书民间艺术大赏",
+    "艺术鉴赏"
+  ],
+  "published_at": "2026-11-11T08:43:58.000Z",
+  "type": "normal",
+  "resolved_url": "https://www.rednote.com/discovery/item/6af40bb2000000002b012557?xsec_token=ABeIZyNtHbMTMn2WgQdCMR5nLgO-QAkV9dH8Ey1Krh1hc%3D&xsec_source=pc_feed",
+  "curation_status": "reviewed"
+}

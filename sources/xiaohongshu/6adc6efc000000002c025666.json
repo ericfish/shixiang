@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "id": "6adc6efc000000002c025666",
+  "platform": "xiaohongshu",
+  "source_url": "https://www.xiaohongshu.com/board/6ac51900000000000c03511b/6adc6efc000000002c025666?xsec_token=ABOJrUzGh5qEcA-rgWUAuVRgbHl0fBH6X4GbQTovcodog=&xsec_source=",
+  "fetched_at": "2026-10-31T07:30:38.538Z",
+  "status": "downloaded",
+  "images": [
+    {
+      "id": "6adc6efc000000002c025666-01",
+      "order": 1,
+      "source_file_id": "spectrum/1040g0k0326mum6uqk4005ni5477g8tn2a8dgq40",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202610311530/64ef347cbfa28485b6fc5d9f5f680878/spectrum/1040g0k0326mum6uqk4005ni5477g8tn2a8dgq40!nd_dft_wlteh_webp_3",
+      "source_width": 1242,
+      "source_height": 1660,
+      "status": "downloaded",
+      "path": "assets/images/6adc6efc000000002c025666/01.webp",
+      "content_type": "image/webp",
+      "bytes": 238988,
+      "sha256": "b7779fded66a1104337d90a5b194910b2127b1be03a74ad619583646bc6335c3",
+      "thumbnail": "assets/thumbnails/6adc6efc000000002c025666/01.jpg",
+      "width": 1080,
+      "height": 1443
+    },
+    {
+      "id": "6adc6efc000000002c025666-02",
+      "order": 2,
+      "source_file_id": "spectrum/1040g0k0326mum6uqk40g5ni5477g8tn2lic9o48",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202610311530/702bf1d24f94c82dac83055df25f4ae0/spectrum/1040g0k0326mum6uqk40g5ni5477g8tn2lic9o48!nd_dft_wgth_webp_3",
+      "source_width": 2688,
+      "source_height": 1792,
+      "status": "downloaded",
+      "path": "assets/images/6adc6efc000000002c025666/02.webp",
+      "content_type": "image/webp",
+      "bytes": 154084,
+      "sha256": "8f6568b8b8c6ef767d5c9bd5fef9f679454218312a6430da14a1a0e6b7db3439",
+      "thumbnail": "assets/thumbnails/6adc6efc000000002c025666/02.jpg",
+      "width": 1620,
+      "height": 1080
+    },
+    {
+      "id": "6adc6efc000000002c025666-03",
+      "order": 3,
+      "source_file_id": "spectrum/1040g0k0326mum6uqk4105ni5477g8tn24gn6d38",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202610311530/4cda156a7542d6b9e24bfbed948033a0/spectrum/1040g0k0326mum6uqk4105ni5477g8tn24gn6d38!nd_dft_wgth_webp_3",
+      "source_width": 2688,
+      "source_height": 1792,
+      "status": "downloaded",
+      "path": "assets/images/6adc6efc000000002c025666/03.webp",
+      "content_type": "image/webp",
+      "bytes": 151234,
+      "sha256": "c6079835a05435a324fb22857a0c070e2fed3b02846369660285b5b6f61998f4",
+      "thumbnail": "assets/thumbnails/6adc6efc000000002c025666/03.jpg",
+      "width": 1620,
+      "height": 1080
+    }
+  ],
+  "prompt_ids": [
+    "010-arctic-researcher-aurora-shield",
+    "011-east-asian-judge-mirror-barrier"
+  ],
+  "title": "ai提示词 | 光影美学 AIGC 影视质感",
+  "description": "📐构图：偏左立像，护盾居右\n眼平膝上景别，人物居中偏左、右侧让位给弧形极光护盾，护盾完整入画\n右手前臂投影器、指尖与护盾构成一条 \"张盾\" 动线，左手持追踪器近身平衡重心\n背景冰海、损毁天线与远极地山脉铺陈环境\n白色厚重派克大衣配橙技术织带，是冰原上的高识别色块\n面部无遮挡、举起的整只手完整入画\n-\n☀️光影：站灯塑形，极光示能\n暖站台灯光塑形面部，冷绿蓝极光勾勒护盾与雪面，双光源分工明确\n霜花与编织保暖层纹理真实，光线追踪让反射分层\n发光氛围克制收敛，极光只贴效果不漫溢全画面\n暖光叙事、冷光示能，功能分职清晰\n-\n🎥镜头：眼平膝上，角色定帧\n负空间构图：人物偏左、护盾偏右\nCG 写实语法：皮肤、霜、织物、光能四类材质各自真实\n视线沿右臂上行至护盾，掌控感由动作线承担\n-\n📌落地口诀\n构图：人物偏左、护盾偏右，手脸完整不裁切\n光线：站灯塑脸＋极光勾盾，发光克制不漫溢\n材质：皮肤、霜花、保暖织物、光能四类分开做\n-\n✅完整提示词附后，需要可自取。\n-\n#howto找AI学审美[话题]# #ai关键词[话题]# #ai[话题]# #我和AI有话说[话题]# #midjourney[话题]# #midjourney学习[话题]# #ai提示词[话题]# #提示词[话题]# #aha这也是艺术[话题]# #howto用好AI[话题]#",
+  "author": {
+    "id": "5e4521cf00000000010076e2",
+    "name": "AI灵感工坊-小羊🐑"
+  },
+  "source_tags": [
+    "howto找AI学审美",
+    "ai关键词",
+    "ai",
+    "我和AI有话说",
+    "midjourney",
+    "midjourney学习",
+    "ai提示词",
+    "提示词",
+    "aha这也是艺术",
+    "howto用好AI"
+  ],
+  "published_at": "2026-10-24T08:57:20.000Z",
+  "type": "normal",
+  "resolved_url": "https://www.xiaohongshu.com/explore/6adc6efc000000002c025666?xsec_token=ABOJrUzGh5qEcA-rgWUAuVRgbHl0fBH6X4GbQTovcodog%3D&xsec_source=pc_feed",
+  "curation_status": "reviewed"
+}

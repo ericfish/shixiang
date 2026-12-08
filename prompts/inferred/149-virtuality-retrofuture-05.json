@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "149-virtuality-retrofuture-05",
+  "title": "线缆汇聚的空办公室",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "科幻与机械",
+    "风景与建筑",
+    "插画与风格"
+  ],
+  "tags": [
+    "空办公室",
+    "百叶窗",
+    "线缆",
+    "绿光电脑"
+  ],
+  "series": "Virtuality复古未来场景",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "木饰墙和黄色百叶围起办公室，前景只有空椅，粗线缆在地面绕向后方绿光电脑。"
+    },
+    {
+      "section": "构图",
+      "text": "对称宽角度室内，空椅放中央前景，蜿蜒线缆引向后壁书桌，左右门洞与墙板保持规整。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "绿屏光映亮暗木和地毯，黄色窗光从侧面滤入，旧皮椅、塑料键盘和成束电缆真实粗粝，安静而压抑的复古未来办公空间。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6ae7e31b0000000026024363",
+    "source_url": "https://www.xiaohongshu.com/explore/6ae7e31b0000000026024363?xsec_token=ABe-gOGR6rz_t4f483WeP0CK1PYuuBsDftGHupTekAxyo=&xsec_source=pc_user",
+    "image_ids": [
+      "6ae7e31b0000000026024363-05"
+    ],
+    "analysis_note": "已实际查看原帖第 5 张图片，核对主体和具体物件、景别构图、配色、光照及材料。木饰墙和黄色百叶围起办公室，前景只有空椅，粗线缆在地面绕向后方绿光电脑。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "136-spirit-village-05",
+  "title": "夜宴巨像与荧蓝狐影",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "巨物与奇境",
+    "古风叙事"
+  ],
+  "tags": [
+    "发光菌伞",
+    "神怪脸",
+    "红色戏台",
+    "蓝狐"
+  ],
+  "series": "神去村场景拼图",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "上格菌伞和彩灯环绕一张宽大的神怪脸，中格是红色戏台般的室内，下格两道蓝狐形影守着夜院。"
+    },
+    {
+      "section": "构图",
+      "text": "三幅宽格竖排，上格使用密集近景装饰框住脸部，中格采用正面戏台透视，下格以左右狐影对称包住中央院落。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "深蓝绿夜色里点亮紫蓝狐光、橘红灯笼和金黄小灯，木质彩绘、菌褶与花叶纹理丰富，梦幻怪谈动画气氛。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6b045b14000000002500bc2b",
+    "source_url": "https://www.xiaohongshu.com/explore/6b045b14000000002500bc2b?xsec_token=ABf76_LRg3WtoiFnNVo4pszYvnJqk8ePfQBToC9W45TOo=&xsec_source=pc_user",
+    "image_ids": [
+      "6b045b14000000002500bc2b-05"
+    ],
+    "analysis_note": "已实际查看原帖第 5 张图片，核对主体和具体物件、景别构图、配色、光照及材料。上格菌伞和彩灯环绕一张宽大的神怪脸，中格是红色戏台般的室内，下格两道蓝狐形影守着夜院。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

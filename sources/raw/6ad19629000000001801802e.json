@@ -1,0 +1,181 @@
+{
+  "type": "normal",
+  "desc": "提示词：\n实景真人电影中景镜头，风格典雅的中国历史悬疑剧。身着浅象牙色汉服的年轻中国美女纹丝不动地站在多层半透明青瓷色纱帘后方。她的脸部和上半身可透过中央一道狭窄的竖向缝隙看见，一侧帘边半掩着她的左脸。她神情内敛警觉，红唇轻抿。黑发梳成精致的古代发髻，点缀着小巧的银质额饰，几乎没有佩戴其他首饰。右侧帘幕后方，两名身着深色古装的男性身影化作深浅不一的柔和鬼影般的轮廓。后墙是明亮的方格棂格窗，光线被纱幔柔化。前景的帘幕呈柔和的乳白质感，女子的双眼清晰锐利，背景中的人物轮廓则朦胧虚化。清冷的珍珠白日光从后方打亮帘幕，晕出淡淡的青瓷色反光。整体画面饱和度低，黑色柔和、白色通透，色调泛着浅玉质感。采用真人演员、实景纱幔与木质内景搭建，65mm球面镜头拍摄，浅景深效果，空气中弥漫着氛围感尘埃，带有细腻的35mm胶片颗粒，窗沿有柔和的光晕。无计算机生成特效、无滤镜、无高动态范围成像、无文字、无水印。 --chaos 15 --ar 3:4 --raw --stylize 150 --weird 13 --hd\n提示词：\n中景镜头，低角度拍摄于枝叶繁茂的紫葡萄竹架下方。画面下半部分是两位年轻女子，垂坠的藤蔓与一串紫红色的葡萄构成画面上半部分的中心框景。左侧女子身着米白色外袍，内搭叠穿的苔藓绿交领衣，双手环托着葡萄----一只手托住紫葡萄底部，另一只手轻碰葡萄藤。她仰起脸，眼神专注，双唇轻合。右侧女子下方捧着一只宽大的竹篮，目光也投向同一只紫葡萄。两人的黑发都梳成半束发，几缕碎发被柔和的侧风吹得微微扬起，挽起的衣袖垂下棉麻面料的长长褶皱。从右上方滤下的暖光在她们的脸颊与衣袖上投下叶影，柔和的补光让阴影区域不会过于暗沉。人物的面部、四只手与葡萄藤清晰锐利，前景的叶片呈现虚化效果，后方的白墙与深色屋檐则融在朦胧的背景中。整体色调是柔和的苔藓绿、米白与淡绿，带有细腻的胶片颗粒感，呈现出宋代园林题材古风电影的私密剧照质感， Canon EOS R5, RF 50mm f/2. --ar 3:4 --stylize 200 --hd\n#ai关键词[话题]#\n本期核心：用遮挡、景深与人物关系建立悬念#光影氛围插画[话题]# #AI绘画有点东西[话题]# #AI生成[话题]# #氛围感古风[话题]# #古风氛围感[话题]# #AI画图[话题]# #国风才是顶级浪漫[话题]#",
+  "interactInfo": {
+    "likedCount": "477",
+    "collectedCount": "470",
+    "shareCount": "41",
+    "relation": "none",
+    "liked": false,
+    "collected": true,
+    "commentCount": "14",
+    "followed": false,
+    "niceCount": ""
+  },
+  "imageList": [
+    {
+      "fileId": "spectrum/1040g0k0326cb0pph4c005o3vk0l08025bgbv5no",
+      "height": 2544,
+      "width": 1904,
+      "traceId": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/bad4cc313cf7b66346476d9b7a5b7484/spectrum/1040g0k0326cb0pph4c005o3vk0l08025bgbv5no!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/2d65e86a0e389df8f566fbca1a1e3cab/spectrum/1040g0k0326cb0pph4c005o3vk0l08025bgbv5no!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/bad4cc313cf7b66346476d9b7a5b7484/spectrum/1040g0k0326cb0pph4c005o3vk0l08025bgbv5no!nd_prv_wlteh_webp_3",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/2d65e86a0e389df8f566fbca1a1e3cab/spectrum/1040g0k0326cb0pph4c005o3vk0l08025bgbv5no!nd_dft_wlteh_webp_3",
+      "stream": {},
+      "url": "",
+      "livePhoto": false
+    },
+    {
+      "width": 1904,
+      "traceId": "",
+      "stream": {},
+      "fileId": "spectrum/1040g0k0326cbq5g0k4005o3vk0l08025ravdjog",
+      "height": 2544,
+      "url": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/ae180a6b601a513dcea29e61794eb017/spectrum/1040g0k0326cbq5g0k4005o3vk0l08025ravdjog!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/1023472552c0b80eb736784edf3d187b/spectrum/1040g0k0326cbq5g0k4005o3vk0l08025ravdjog!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/ae180a6b601a513dcea29e61794eb017/spectrum/1040g0k0326cbq5g0k4005o3vk0l08025ravdjog!nd_prv_wlteh_webp_3",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/1023472552c0b80eb736784edf3d187b/spectrum/1040g0k0326cbq5g0k4005o3vk0l08025ravdjog!nd_dft_wlteh_webp_3",
+      "livePhoto": false
+    },
+    {
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/a241180313a18c8dc21b6a1e71d73976/spectrum/1040g0k0326cbbg2hl8005o3vk0l08025v9pr49o!nd_prv_wlteh_webp_3",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/a9e16ef91933a613c97bc5a804224142/spectrum/1040g0k0326cbbg2hl8005o3vk0l08025v9pr49o!nd_dft_wlteh_webp_3",
+      "livePhoto": false,
+      "height": 2544,
+      "stream": {},
+      "fileId": "spectrum/1040g0k0326cbbg2hl8005o3vk0l08025v9pr49o",
+      "width": 1904,
+      "url": "",
+      "traceId": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/a241180313a18c8dc21b6a1e71d73976/spectrum/1040g0k0326cbbg2hl8005o3vk0l08025v9pr49o!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/a9e16ef91933a613c97bc5a804224142/spectrum/1040g0k0326cbbg2hl8005o3vk0l08025v9pr49o!nd_dft_wlteh_webp_3"
+        }
+      ]
+    },
+    {
+      "fileId": "spectrum/1040g0k0326c9iulf44005o3vk0l08025lu7c428",
+      "url": "",
+      "traceId": "",
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/0cde2c27ed1e81483c95013a195d295d/spectrum/1040g0k0326c9iulf44005o3vk0l08025lu7c428!nd_prv_wlteh_webp_3",
+      "stream": {},
+      "height": 2544,
+      "width": 1904,
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/0cde2c27ed1e81483c95013a195d295d/spectrum/1040g0k0326c9iulf44005o3vk0l08025lu7c428!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/1e31b72c565546ddb17c871a0b10f35a/spectrum/1040g0k0326c9iulf44005o3vk0l08025lu7c428!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/1e31b72c565546ddb17c871a0b10f35a/spectrum/1040g0k0326c9iulf44005o3vk0l08025lu7c428!nd_dft_wlteh_webp_3",
+      "livePhoto": false
+    },
+    {
+      "traceId": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/009db7face90ddf1737c72e4145bdff9/spectrum/1040g0k0326c9iulf44105o3vk0l08025ak8rljo!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/8220abb8fa38174874a4f6645513281b/spectrum/1040g0k0326c9iulf44105o3vk0l08025ak8rljo!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/009db7face90ddf1737c72e4145bdff9/spectrum/1040g0k0326c9iulf44105o3vk0l08025ak8rljo!nd_prv_wlteh_webp_3",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/8220abb8fa38174874a4f6645513281b/spectrum/1040g0k0326c9iulf44105o3vk0l08025ak8rljo!nd_dft_wlteh_webp_3",
+      "stream": {},
+      "livePhoto": false,
+      "fileId": "spectrum/1040g0k0326c9iulf44105o3vk0l08025ak8rljo",
+      "url": "",
+      "height": 2544,
+      "width": 1904
+    }
+  ],
+  "time": 1792120361000,
+  "lastUpdateTime": 1792120408000,
+  "shareInfo": {
+    "unShare": false
+  },
+  "noteStatement": "作者声明：含ai生成内容",
+  "noteId": "6ad19629000000001801802e",
+  "title": "Midjourney练习｜古风｜光影叙事",
+  "user": {
+    "userId": "607fa02a0000000001000045",
+    "nickname": "Jennifer（佳妮）",
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo325gnqo7o4c0g5o3vk0l08025ruhakfo",
+    "xsecToken": "ABsEYkGsqlrckp_smdYOWTtjJWy5lrQKXV8r5MmPX44zI="
+  },
+  "tagList": [
+    {
+      "id": "6325a6f1000000000101f038",
+      "name": "ai关键词",
+      "type": "topic"
+    },
+    {
+      "id": "61136acc000000000101f700",
+      "name": "光影氛围插画",
+      "type": "topic"
+    },
+    {
+      "id": "637b3994000000000100975b",
+      "name": "AI绘画有点东西",
+      "type": "topic"
+    },
+    {
+      "id": "622ee4d90000000001008ab2",
+      "name": "AI生成",
+      "type": "topic"
+    },
+    {
+      "id": "626d73460000000001005f4a",
+      "name": "氛围感古风",
+      "type": "topic"
+    },
+    {
+      "id": "61836ae40000000001001b27",
+      "name": "古风氛围感",
+      "type": "topic"
+    },
+    {
+      "id": "5f0462f3000000000100073b",
+      "name": "AI画图",
+      "type": "topic"
+    },
+    {
+      "type": "topic",
+      "id": "66cae081000000002302fe2b",
+      "name": "国风才是顶级浪漫"
+    }
+  ],
+  "atUserList": [],
+  "ipLocation": "日本",
+  "xsecToken": "AB2JB2_yXVY0PwE7QUBfZ_2wqTGpFymTy7QSg0rUq4oNs="
+}

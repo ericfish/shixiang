@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "154-virtuality-retrofuture-10",
+  "title": "圆形线缆核心的设定图",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "科幻与机械",
+    "风景与建筑",
+    "插画与风格"
+  ],
+  "tags": [
+    "圆形基座",
+    "线缆核心",
+    "顶视图",
+    "工业设定"
+  ],
+  "series": "Virtuality复古未来场景",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "圆形机械基座中伸出一束高线缆，四周有环形通道和小人，右侧配立面与顶视小图。"
+    },
+    {
+      "section": "构图",
+      "text": "左侧用斜俯视展现圆形基座主体，右侧竖放立面与俯视线图，小人围着基座形成尺度参照。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "浅青环形结构和暖灰底纸对照墨黑缆束，边缘少量蓝绿反射，细密工程线和绘画阴影兼具。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6ae7e31b0000000026024363",
+    "source_url": "https://www.xiaohongshu.com/explore/6ae7e31b0000000026024363?xsec_token=ABe-gOGR6rz_t4f483WeP0CK1PYuuBsDftGHupTekAxyo=&xsec_source=pc_user",
+    "image_ids": [
+      "6ae7e31b0000000026024363-10"
+    ],
+    "analysis_note": "已实际查看原帖第 10 张图片，核对主体和具体物件、景别构图、配色、光照及材料。圆形机械基座中伸出一束高线缆，四周有环形通道和小人，右侧配立面与顶视小图。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

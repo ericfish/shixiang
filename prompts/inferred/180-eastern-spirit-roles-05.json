@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "id": "180-eastern-spirit-roles-05",
+  "title": "青袍锦鲤小侯爷",
+  "platform": "Midjourney",
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "巨物与奇境",
+    "古风叙事",
+    "摄影与光影"
+  ],
+  "tags": [
+    "锦鲤精怪",
+    "小侯爷",
+    "鱼鳞",
+    "青绿锦袍",
+    "冠饰"
+  ],
+  "series": "东方精怪职业角色",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "红白鳞面的锦鲤精怪头戴小冠，披青绿色锦袍与白红内襟，蹼状手足露在繁复衣摆间。"
+    },
+    {
+      "section": "构图",
+      "text": "正面全身站姿放在居中竖幅，宽袖左右垂下形成稳定三角，鱼头与小冠完整露出，脚下湿地映出衣摆。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "青绿绸缎和红白鱼鳞形成对比，冷暗背景里用柔暖侧光雕出鳞片、细须、湿皮与金线，写实古典奇幻角色设计。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6af530f0000000002b03ffa0",
+    "source_url": "https://www.xiaohongshu.com/explore/6af530f0000000002b03ffa0?xsec_token=AByTlgIflirYKuJLRu8h7R8LqqTypc8BixC95pAg3Da68=&xsec_source=pc_user",
+    "image_ids": [
+      "6af530f0000000002b03ffa0-05"
+    ],
+    "analysis_note": "已实际查看原帖第 5 张图片，核对主体和具体物件、景别构图、配色、光照及材料。红白鳞面的锦鲤精怪头戴小冠，披青绿色锦袍与白红内襟，蹼状手足露在繁复衣摆间。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

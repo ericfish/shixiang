@@ -1,0 +1,155 @@
+{
+  "imageList": [
+    {
+      "livePhoto": false,
+      "height": 1660,
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/7a5be04771566b9ed982f5862060d6fb/spectrum/1040g0k0326mum6uqk4005ni5477g8tn2a8dgq40!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/64ef347cbfa28485b6fc5d9f5f680878/spectrum/1040g0k0326mum6uqk4005ni5477g8tn2a8dgq40!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/64ef347cbfa28485b6fc5d9f5f680878/spectrum/1040g0k0326mum6uqk4005ni5477g8tn2a8dgq40!nd_dft_wlteh_webp_3",
+      "stream": {},
+      "fileId": "spectrum/1040g0k0326mum6uqk4005ni5477g8tn2a8dgq40",
+      "width": 1242,
+      "url": "",
+      "traceId": "",
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/7a5be04771566b9ed982f5862060d6fb/spectrum/1040g0k0326mum6uqk4005ni5477g8tn2a8dgq40!nd_prv_wlteh_webp_3"
+    },
+    {
+      "height": 1792,
+      "width": 2688,
+      "url": "",
+      "traceId": "",
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/39123192cf0ee3d64fae0a6b3d1fb807/spectrum/1040g0k0326mum6uqk40g5ni5477g8tn2lic9o48!nd_prv_wgth_webp_3",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/702bf1d24f94c82dac83055df25f4ae0/spectrum/1040g0k0326mum6uqk40g5ni5477g8tn2lic9o48!nd_dft_wgth_webp_3",
+      "stream": {},
+      "livePhoto": false,
+      "fileId": "spectrum/1040g0k0326mum6uqk40g5ni5477g8tn2lic9o48",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/39123192cf0ee3d64fae0a6b3d1fb807/spectrum/1040g0k0326mum6uqk40g5ni5477g8tn2lic9o48!nd_prv_wgth_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/702bf1d24f94c82dac83055df25f4ae0/spectrum/1040g0k0326mum6uqk40g5ni5477g8tn2lic9o48!nd_dft_wgth_webp_3"
+        }
+      ]
+    },
+    {
+      "width": 2688,
+      "infoList": [
+        {
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/f15ec76af024c16ae1ddad0e55207b2e/spectrum/1040g0k0326mum6uqk4105ni5477g8tn24gn6d38!nd_prv_wgth_webp_3",
+          "imageScene": "WB_PRV"
+        },
+        {
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/4cda156a7542d6b9e24bfbed948033a0/spectrum/1040g0k0326mum6uqk4105ni5477g8tn24gn6d38!nd_dft_wgth_webp_3",
+          "imageScene": "WB_DFT"
+        }
+      ],
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/f15ec76af024c16ae1ddad0e55207b2e/spectrum/1040g0k0326mum6uqk4105ni5477g8tn24gn6d38!nd_prv_wgth_webp_3",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/4cda156a7542d6b9e24bfbed948033a0/spectrum/1040g0k0326mum6uqk4105ni5477g8tn24gn6d38!nd_dft_wgth_webp_3",
+      "stream": {},
+      "height": 1792,
+      "url": "",
+      "traceId": "",
+      "livePhoto": false,
+      "fileId": "spectrum/1040g0k0326mum6uqk4105ni5477g8tn24gn6d38"
+    }
+  ],
+  "time": 1792832240000,
+  "ipLocation": "四川",
+  "shareInfo": {
+    "unShare": false
+  },
+  "noteId": "6adc6efc000000002c025666",
+  "type": "normal",
+  "user": {
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo30vq82pmm5o005ni5477g8tn264gbs40",
+    "xsecToken": "ABkKDMasOFcOLA6aVE-deFE49HjoO_eZcTuJXTXaGtSGs=",
+    "userId": "5e4521cf00000000010076e2",
+    "nickname": "AI灵感工坊-小羊🐑"
+  },
+  "interactInfo": {
+    "followed": false,
+    "relation": "none",
+    "niceCount": "",
+    "likedCount": "20",
+    "commentCount": "",
+    "shareCount": "1",
+    "liked": false,
+    "collected": true,
+    "collectedCount": "21"
+  },
+  "tagList": [
+    {
+      "id": "6a7ab9b2000000002d008485",
+      "name": "howto找AI学审美",
+      "type": "topic"
+    },
+    {
+      "id": "6325a6f1000000000101f038",
+      "name": "ai关键词",
+      "type": "topic"
+    },
+    {
+      "id": "5c1c3c9a000000000a030af3",
+      "name": "ai",
+      "type": "topic"
+    },
+    {
+      "id": "62736364000000000101d750",
+      "name": "我和AI有话说",
+      "type": "topic"
+    },
+    {
+      "id": "6280df950000000001005ee7",
+      "name": "midjourney",
+      "type": "topic"
+    },
+    {
+      "id": "630ee428000000000101e054",
+      "name": "midjourney学习",
+      "type": "topic"
+    },
+    {
+      "type": "topic",
+      "id": "641bce2a000000000a006c2b",
+      "name": "ai提示词"
+    },
+    {
+      "name": "提示词",
+      "type": "topic",
+      "id": "634e919a0000000001006646"
+    },
+    {
+      "id": "68260b9d000000001800b96e",
+      "name": "aha这也是艺术",
+      "type": "topic"
+    },
+    {
+      "id": "6a2fbc940000000001033bd9",
+      "name": "howto用好AI",
+      "type": "topic"
+    }
+  ],
+  "relatedFile": {
+    "bizExtra": "{\"download_num\":1,\"page_num\":1,\"view_num\":13}",
+    "icon": "https://fe-platform.xhscdn.com/platform/104101l031r1ptp647g06ftel2030k000000000ehiit10",
+    "docId": "7700151209896855919",
+    "name": "44.doc"
+  },
+  "title": "ai提示词 | 光影美学 AIGC 影视质感",
+  "desc": "📐构图：偏左立像，护盾居右\n眼平膝上景别，人物居中偏左、右侧让位给弧形极光护盾，护盾完整入画\n右手前臂投影器、指尖与护盾构成一条 \"张盾\" 动线，左手持追踪器近身平衡重心\n背景冰海、损毁天线与远极地山脉铺陈环境\n白色厚重派克大衣配橙技术织带，是冰原上的高识别色块\n面部无遮挡、举起的整只手完整入画\n-\n☀️光影：站灯塑形，极光示能\n暖站台灯光塑形面部，冷绿蓝极光勾勒护盾与雪面，双光源分工明确\n霜花与编织保暖层纹理真实，光线追踪让反射分层\n发光氛围克制收敛，极光只贴效果不漫溢全画面\n暖光叙事、冷光示能，功能分职清晰\n-\n🎥镜头：眼平膝上，角色定帧\n负空间构图：人物偏左、护盾偏右\nCG 写实语法：皮肤、霜、织物、光能四类材质各自真实\n视线沿右臂上行至护盾，掌控感由动作线承担\n-\n📌落地口诀\n构图：人物偏左、护盾偏右，手脸完整不裁切\n光线：站灯塑脸＋极光勾盾，发光克制不漫溢\n材质：皮肤、霜花、保暖织物、光能四类分开做\n-\n✅完整提示词附后，需要可自取。\n-\n#howto找AI学审美[话题]# #ai关键词[话题]# #ai[话题]# #我和AI有话说[话题]# #midjourney[话题]# #midjourney学习[话题]# #ai提示词[话题]# #提示词[话题]# #aha这也是艺术[话题]# #howto用好AI[话题]#",
+  "atUserList": [],
+  "lastUpdateTime": 1792832238000,
+  "noteStatement": "作者声明：含ai生成内容",
+  "xsecToken": "ABOJrUzGh5qEcA-rgWUAuVRgbHl0fBH6X4GbQTovcodog="
+}

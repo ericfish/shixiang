@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "id": "178-eastern-spirit-roles-03",
+  "title": "端药碗的白兔药师",
+  "platform": "Midjourney",
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "巨物与奇境",
+    "古风叙事",
+    "摄影与光影"
+  ],
+  "tags": [
+    "白兔药师",
+    "长耳",
+    "药碗",
+    "木勺",
+    "药葫芦"
+  ],
+  "series": "东方精怪职业角色",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "长耳白兔身着青白旧袍和浅色头巾，持深绿小碗与木勺，腰边悬着几只药葫芦。"
+    },
+    {
+      "section": "构图",
+      "text": "略低机位的中全身角色肖像，长耳伸向画面顶部，双手药碗靠胸口，青白袍层叠向下，暗处药柜作浅景深背景。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "暖侧光描亮白色长绒和粉色耳内，旧麻布、青瓷碗、木勺与干药瓶有真实触感，克制的写实奇幻电影角色灯光。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6af530f0000000002b03ffa0",
+    "source_url": "https://www.xiaohongshu.com/explore/6af530f0000000002b03ffa0?xsec_token=AByTlgIflirYKuJLRu8h7R8LqqTypc8BixC95pAg3Da68=&xsec_source=pc_user",
+    "image_ids": [
+      "6af530f0000000002b03ffa0-03"
+    ],
+    "analysis_note": "已实际查看原帖第 3 张图片，核对主体和具体物件、景别构图、配色、光照及材料。长耳白兔身着青白旧袍和浅色头巾，持深绿小碗与木勺，腰边悬着几只药葫芦。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "id": "114-fengyi-wallpaper-07",
+  "title": "疾风中的青衣骑士",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "古风叙事",
+    "巨物与奇境"
+  ],
+  "tags": [
+    "白马",
+    "青斗篷",
+    "飞发",
+    "横向动势"
+  ],
+  "series": "风仪桌面壁纸",
+  "positive_prompt": [
+    {
+      "section": "主体与画面",
+      "text": "披青斗篷的长发骑士伏在灰白马背上，黑发向左飞扬，马首与缰绳指向右方。"
+    },
+    {
+      "section": "构图",
+      "text": "横幅从侧面近拍疾驰骑士，人物向前伏低，缰绳和马首在右侧，长发及斗篷往左拉出流线，天空留下简洁大块面。"
+    },
+    {
+      "section": "色彩、光影与质感",
+      "text": "冷灰蓝与深墨绿低饱和为底，青披风上加暖橙圆纹，毛发、马鬃、旧织物和皮革缰绳用碎笔表现，淡雾压低远处反差。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6acec600000000000a0256a0",
+    "source_url": "https://www.xiaohongshu.com/explore/6acec600000000000a0256a0?xsec_token=ABV8cDqXw5HwZRdW8JbAwBjzGY21tm6hfKvnNham4k4W4=&xsec_source=pc_user",
+    "image_ids": [
+      "6acec600000000000a0256a0-07"
+    ],
+    "analysis_note": "已查看第 7 张原图。披青斗篷的长发骑士伏在灰白马背上，黑发向左飞扬，马首与缰绳指向右方。原帖将横幅内容转置为竖向上传，按横向阅读画面。据可见的构图、光照、色彩和材质编写。"
+  }
+}

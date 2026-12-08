@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "id": "175-historical-model-sheets-06",
+  "title": "宗祠会客堂的空间设定",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "平面与设计",
+    "古风叙事"
+  ],
+  "tags": [
+    "宗祠",
+    "空间平面",
+    "祭台",
+    "红柱金纹",
+    "道具拆解"
+  ],
+  "series": "古装动画美术设定",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "红柱、金纹、屏风与祭台组成对称宗祠，上方大效果图下排平面、祭台多视图、机位、器物和纹样。"
+    },
+    {
+      "section": "构图",
+      "text": "竖幅制作设定页，顶部宽幅正面透视图最大，中部左右并排房间平面和祭台三视图，下方依次排四种机位、九件道具与纹样色卡。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "朱砂红、暗木褐、鎏金与石青形成庄重低饱和配色，精细线描加水彩阴影表现木雕、漆器、绣毯和铜香炉，古装动画背景设定。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6af42f4c000000002b036e33",
+    "source_url": "https://www.xiaohongshu.com/explore/6af42f4c000000002b036e33?xsec_token=ABeIZyNtHbMTMn2WgQdCMR5llybhGO9J4aPYhKj22-aJM=&xsec_source=pc_user",
+    "image_ids": [
+      "6af42f4c000000002b036e33-06"
+    ],
+    "analysis_note": "已实际查看原帖第 6 张图片，核对主体和具体物件、景别构图、配色、光照及材料。红柱、金纹、屏风与祭台组成对称宗祠，上方大效果图下排平面、祭台多视图、机位、器物和纹样。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

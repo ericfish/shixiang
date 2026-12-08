@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "id": "6ae459970000000025008b33",
+  "platform": "xiaohongshu",
+  "source_url": "https://www.xiaohongshu.com/explore/6ae459970000000025008b33?xsec_token=ABEg_wdeuacLYp3PMjoaXfKCd0UeSEC5s1vSJq8SQaoRU=&xsec_source=pc_user",
+  "fetched_at": "2026-11-10T07:10:28.040Z",
+  "status": "downloaded",
+  "images": [
+    {
+      "id": "6ae459970000000025008b33-01",
+      "order": 1,
+      "source_file_id": "spectrum/1040g0k0326um4qmh6e1g5qafmlsto2bj40s6qj0",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202611101510/4a47d13652b2cf73d76557a5a646d69b/spectrum/1040g0k0326um4qmh6e1g5qafmlsto2bj40s6qj0!nd_dft_wlteh_webp_3",
+      "source_width": 1904,
+      "source_height": 2544,
+      "status": "downloaded",
+      "path": "assets/images/6ae459970000000025008b33/01.webp",
+      "content_type": "image/webp",
+      "bytes": 151070,
+      "sha256": "cc984b068a58a1782828a441d40eabb2799b63cc6e065bf75242f8486d70a7cc",
+      "thumbnail": "assets/thumbnails/6ae459970000000025008b33/01.jpg",
+      "width": 1080,
+      "height": 1443
+    },
+    {
+      "id": "6ae459970000000025008b33-02",
+      "order": 2,
+      "source_file_id": "spectrum/1040g0k0326um4qmh6e105qafmlsto2bjkrdcpag",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202611101510/339b9e5e8de98d1175b84f7930d7ada7/spectrum/1040g0k0326um4qmh6e105qafmlsto2bjkrdcpag!nd_dft_wlteh_webp_3",
+      "source_width": 1904,
+      "source_height": 2544,
+      "status": "downloaded",
+      "path": "assets/images/6ae459970000000025008b33/02.webp",
+      "content_type": "image/webp",
+      "bytes": 71080,
+      "sha256": "1229fc9844ee3363c5f55d55d35ab6c8b9f38fb6f79e5a3184ad69f1deab944c",
+      "thumbnail": "assets/thumbnails/6ae459970000000025008b33/02.jpg",
+      "width": 1080,
+      "height": 1443
+    },
+    {
+      "id": "6ae459970000000025008b33-03",
+      "order": 3,
+      "source_file_id": "spectrum/1040g0k0326um4qmh6e0g5qafmlsto2bjvk7qgj0",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202611101510/d299f4be12499d4244536f58db177bcf/spectrum/1040g0k0326um4qmh6e0g5qafmlsto2bjvk7qgj0!nd_dft_wlteh_webp_3",
+      "source_width": 1904,
+      "source_height": 2544,
+      "status": "downloaded",
+      "path": "assets/images/6ae459970000000025008b33/03.webp",
+      "content_type": "image/webp",
+      "bytes": 144626,
+      "sha256": "8b1b230ac314deeb7af19e61d3de00bfd06955e2276ca4a53ef2d4797a562e6e",
+      "thumbnail": "assets/thumbnails/6ae459970000000025008b33/03.jpg",
+      "width": 1080,
+      "height": 1443
+    },
+    {
+      "id": "6ae459970000000025008b33-04",
+      "order": 4,
+      "source_file_id": "spectrum/1040g0k0326um4qmh6e005qafmlsto2bjhdu11ho",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202611101510/fc2a91a14b0857e8531bfafeac37c6e8/spectrum/1040g0k0326um4qmh6e005qafmlsto2bjhdu11ho!nd_dft_wlteh_webp_3",
+      "source_width": 1904,
+      "source_height": 2544,
+      "status": "downloaded",
+      "path": "assets/images/6ae459970000000025008b33/04.webp",
+      "content_type": "image/webp",
+      "bytes": 65390,
+      "sha256": "aff3e43a5f4c9ddf6811c3bce2afefbb3cfd76e94473303ccfdc615a1ea52ae8",
+      "thumbnail": "assets/thumbnails/6ae459970000000025008b33/04.jpg",
+      "width": 1080,
+      "height": 1443
+    }
+  ],
+  "prompt_ids": [
+    "079-paper-study-author"
+  ],
+  "title": "Midjourney练习 | 提示词解析",
+  "description": "✨AI 生图提示词保姆级拆解｜案头理纸的东方女子 很多宝子写提示词只会堆砌单词，出图却一言难尽！AI 提示词有固定结构，拆开每一部分、按需替换就能出高质量图👇\n\t\n【主体】一位清丽的年轻东亚女子坐在深色打磨木案前，正仔细整理案上的墨锭、砚台与空白宣纸，头微微侧倾、分拣着文房用具，神情安静专注、身姿端雅克制；状态自然沉静，不做刻意摆拍\n【妆造服饰】黑发挽成优雅低髻，簪一朵白玉兰发饰、缀细白璧耳坠；穿素净象牙白无袖中式挂脖裙，肌肤自然真实\n【场景环境】前景木案与墨锭、砚台、宣纸；中景女子伏案理具；身后隐约窗格与竹影；环境约五六成、人物四五成\n【光影】柔和的窗格日光透入，肤色自然、对比柔和、饱和克制；竹绿间透出微暖高光\n【构图 & 镜头】对称构图、东方电影美学，50mm 电影镜头、中浅景深、细腻胶片颗粒\n【风格质感】写实电影感，木纹、墨锭、宣纸纹理细节真实，静雅书斋\n【负面提示词】本段未写负面词，建议补上 no 现代物件，塑料皮肤，浓妆，CG 感，畸形手，水印\n\t\n💡提示词干货小 Tips\n1️⃣ 关键词顺序有优先级！书斋理具 + 文房四宝定调放最前\n2️⃣ 关键动作写 \"头微侧倾、分拣墨锭砚纸\"，整理文房的静态最出书卷气\n3️⃣ 调色写竹绿 / 苔绿 / 暖象牙 / 米白 / 深胡桃五色统一，冷暖衬托自然\n4️⃣ 镜头写 50mm + 中浅景深，案头文房细节最出电影感；负面词记得后补\n\t\n附件中包含完整提示词哦~\n#howto用好AI[话题]##AI工具[话题]#   #aha这也是艺术[话题]# #ai关键词[话题]# #AI生图[话题]# #AI插画[话题]# #ai[话题]# #AI生成[话题]# #AI绘画有点东西[话题]# #midjourney[话题]#",
+  "author": {
+    "id": "694fb5790000000037000973",
+    "name": "AI创作不烧心"
+  },
+  "source_tags": [
+    "howto用好AI",
+    "AI工具",
+    "aha这也是艺术",
+    "ai关键词",
+    "AI生图",
+    "AI插画",
+    "ai",
+    "AI生成",
+    "AI绘画有点东西",
+    "midjourney"
+  ],
+  "published_at": "2026-11-01T01:08:01.000Z",
+  "type": "normal",
+  "resolved_url": "https://www.xiaohongshu.com/explore/6ae459970000000025008b33?xsec_token=ABEg_wdeuacLYp3PMjoaXfKCd0UeSEC5s1vSJq8SQaoRU%3D&xsec_source=pc_feed",
+  "curation_status": "reviewed",
+  "attachment": {
+    "id": "7702379696397875154",
+    "name": "提示词.docx",
+    "url": "https://www.xiaohongshu.com/file/7702379696397875154?noteId=6ae459970000000025008b33&fileName=%E6%8F%90%E7%A4%BA%E8%AF%8D.docx&xsec_token=ABEg_wdeuacLYp3PMjoaXfKCd0UeSEC5s1vSJq8SQaoRU=&xsec_source=note_detail_file&preRoute=Explore&source=NoteCard",
+    "status": "downloaded",
+    "access_checks": [
+      {
+        "mode": "download",
+        "http_status": 200,
+        "content_type": "application/java",
+        "bytes": 16080
+      }
+    ],
+    "path": "sources/attachments/6ae459970000000025008b33.docx",
+    "sha256": "ec65fbcfd6a7f941bb0feebae686f7c97b8c8f6a810af2f649b7c73a5cd06cd6"
+  }
+}

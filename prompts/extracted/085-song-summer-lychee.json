@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "id": "085-song-summer-lychee",
+  "title": "竹帘边剥荔枝",
+  "platform": "Midjourney",
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "古风叙事",
+    "摄影与光影"
+  ],
+  "tags": [
+    "荔枝",
+    "冰盆",
+    "竹帘",
+    "三角构图"
+  ],
+  "series": "宋韵夏日",
+  "positive_prompt": [
+    {
+      "section": "人物与动作",
+      "text": "电影质感照片，一位年轻美丽的成年中国宋代贵族女子，身着素淡青瓷色与象牙色丝质层叠襦裙，外搭轻薄透明的纱质褙子，头发挽成低雅发髻，仅插一支温润玉簪。她在私家园林水榭内的竹席上侧身跪坐，身体自然转向矮案，微微垂眸，正在用纤细的双手剥开一颗鲜红荔枝，神情安静专注，面容清晰自然。一柄圆形丝绸团扇松松搁在膝上。"
+    },
+    {
+      "section": "构图与道具",
+      "text": "斜上方俯拍的中远景构图，完整呈现人物上半身、裙摆、竹席与矮案。黑漆托盘上散落着鲜红荔枝、剥开的果壳与几片绿叶，旁侧浅口青铜冰盆内的碎冰正在融化，凝结的水珠沿盆壁滑落；白瓷茶盏与小巧银匙作为克制点缀。人物、黑漆托盘和冰盆形成稳定的不规则三角构图，画面右上方保留适量竹席留白。"
+    },
+    {
+      "section": "光影与质感",
+      "text": "半卷竹帘投下疏密变化的条状光影，夏日午后柔光穿过花格窗与梧桐叶，在薄纱衣袖、丝绸裙褶和湿润荔枝表面形成细腻高光。象牙白、青瓷绿与荔枝朱红形成克制的小面积撞色。宋代绘画美学，写实真人电影剧照，真实皮肤、丝绸、薄纱、竹席与融冰质感，柔和漫射光，安静精致的贵族夏日生活，细腻电影颗粒"
+    }
+  ],
+  "negative_prompt": "text, logo, watermark, extra people, modern objects, excessive jewelry, heavy makeup, illustration, painting",
+  "parameters": {
+    "chaos": 5,
+    "aspect_ratio": "3:4",
+    "no": [
+      "text",
+      "logo",
+      "watermark",
+      "extra people",
+      "modern objects",
+      "excessive jewelry",
+      "heavy makeup",
+      "illustration",
+      "painting"
+    ]
+  },
+  "parameters_raw": "--no text, logo, watermark, extra people, modern objects, excessive jewelry, heavy makeup, illustration, painting --chaos 5 --ar 3:4",
+  "provenance": {
+    "type": "post_text",
+    "post_id": "6ae78965000000001b01e4de",
+    "source_url": "https://www.xiaohongshu.com/explore/6ae78965000000001b01e4de?xsec_token=ABe-gOGR6rz_t4f483WeP0CArPRw57LJbbpgE1PTi4cvQ=&xsec_source=pc_user",
+    "image_ids": [
+      "6ae78965000000001b01e4de-02"
+    ],
+    "analysis_note": "作者在帖子正文中列出的第 2 条提示词，动作和道具与第 2 张示例一致。"
+  },
+  "original_prompt": "电影质感照片，一位年轻美丽的成年中国宋代贵族女子，身着素淡青瓷色与象牙色丝质层叠襦裙，外搭轻薄透明的纱质褙子，头发挽成低雅发髻，仅插一支温润玉簪。她在私家园林水榭内的竹席上侧身跪坐，身体自然转向矮案，微微垂眸，正在用纤细的双手剥开一颗鲜红荔枝，神情安静专注，面容清晰自然。一柄圆形丝绸团扇松松搁在膝上。 斜上方俯拍的中远景构图，完整呈现人物上半身、裙摆、竹席与矮案。黑漆托盘上散落着鲜红荔枝、剥开的果壳与几片绿叶，旁侧浅口青铜冰盆内的碎冰正在融化，凝结的水珠沿盆壁滑落；白瓷茶盏与小巧银匙作为克制点缀。人物、黑漆托盘和冰盆形成稳定的不规则三角构图，画面右上方保留适量竹席留白。 半卷竹帘投下疏密变化的条状光影，夏日午后柔光穿过花格窗与梧桐叶，在薄纱衣袖、丝绸裙褶和湿润荔枝表面形成细腻高光。象牙白、青瓷绿与荔枝朱红形成克制的小面积撞色。宋代绘画美学，写实真人电影剧照，真实皮肤、丝绸、薄纱、竹席与融冰质感，柔和漫射光，安静精致的贵族夏日生活，细腻电影颗粒 --no text, logo, watermark, extra people, modern objects, excessive jewelry, heavy makeup, illustration, painting --chaos 5 --ar 3:4"
+}

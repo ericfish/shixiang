@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "131-mechanical-fishing-06",
+  "title": "白发钓客与随行机械",
+  "platform": "Midjourney",
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "科幻与机械",
+    "古风叙事"
+  ],
+  "tags": [
+    "长白发",
+    "红色椅子",
+    "随行机械",
+    "青绿披衣"
+  ],
+  "series": "机械仙人垂钓",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "长白发人物披青绿长衣坐于红色椅上，白裙铺在水边，身侧厚重机关与帐篷、芦苇相接。"
+    },
+    {
+      "section": "构图",
+      "text": "竖幅侧坐全身，人物靠画面右侧，帐篷与高芦苇从后方形成垂直框景，水面在左侧留出安静空白。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "淡蓝湖色与青绿披衣统一，奶白裙和少量朱红形成层次，铅笔式细线刻画机械管件与飘散发丝，温和的幻想旅行插画。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6b0430a60000000023011706",
+    "source_url": "https://www.xiaohongshu.com/explore/6b0430a60000000023011706?xsec_token=ABf76_LRg3WtoiFnNVo4pszSHQnV8gt8vyXDAR1hEwIyQ=&xsec_source=pc_user",
+    "image_ids": [
+      "6b0430a60000000023011706-06"
+    ],
+    "analysis_note": "已实际查看原帖第 6 张图片，核对主体和具体物件、景别构图、配色、光照及材料。长白发人物披青绿长衣坐于红色椅上，白裙铺在水边，身侧厚重机关与帐篷、芦苇相接。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

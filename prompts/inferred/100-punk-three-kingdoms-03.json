@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "100-punk-three-kingdoms-03",
+  "title": "红底羽氅军师",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "平面与设计"
+  ],
+  "tags": [
+    "诸葛亮",
+    "高冠",
+    "羽氅",
+    "青红撞色"
+  ],
+  "series": "朋克三国",
+  "positive_prompt": [
+    {
+      "section": "主体与画面",
+      "text": "戴高冠的黑须军师正面端坐，双肩浅色羽饰展开，青绿披风上布满金色几何纹。"
+    },
+    {
+      "section": "构图",
+      "text": "竖幅正面半身，近乎对称地铺开双肩羽饰，冠沿和胡须向中心聚拢，下方披风成大三角，背景为平涂朱红。"
+    },
+    {
+      "section": "色彩、光影与质感",
+      "text": "黑描线与高饱和青绿、金黄和朱红做丝网印刷式套色，羽毛用浅粉与冷白交错，披风保留民俗几何装饰。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6ae344c400000000350309e1",
+    "source_url": "https://www.xiaohongshu.com/explore/6ae344c400000000350309e1?xsec_token=AB5p7wtgGgt0EpJZoh-pMFRF3LUcCfxSS-K6K2GJC5rw0=&xsec_source=pc_user",
+    "image_ids": [
+      "6ae344c400000000350309e1-03"
+    ],
+    "analysis_note": "已查看第 3 张原图。戴高冠的黑须军师正面端坐，双肩浅色羽饰展开，青绿披风上布满金色几何纹。据可见的构图、光照、色彩和材质编写。"
+  }
+}

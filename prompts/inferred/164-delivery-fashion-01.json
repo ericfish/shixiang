@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "164-delivery-fashion-01",
+  "title": "红色快餐骑手海报",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "平面与设计",
+    "科幻与机械"
+  ],
+  "tags": [
+    "红色机能服",
+    "外卖箱",
+    "粗胎电车",
+    "汉堡王字样"
+  ],
+  "series": "机能配送少女",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "黑发骑手穿宽大红色机能外套，骑在粗胎小电车上，背后和车头都装着红色外卖箱。"
+    },
+    {
+      "section": "构图",
+      "text": "竖幅低视点全身海报，车轮贴近下沿并显得很大，骑手略侧身，箱体和白色边框切出几何结构。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "大面积猩红外套与墨绿夜景对照，奶白字标和冷亮面部作焦点，用清晰硬边和局部笔触呈现尼龙、橡胶与金属街头时装插画。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6af471590000000025009253",
+    "source_url": "https://www.xiaohongshu.com/explore/6af471590000000025009253?xsec_token=ABeIZyNtHbMTMn2WgQdCMR5jr8ogPoGjSxywK9Z2h5m68=&xsec_source=pc_user",
+    "image_ids": [
+      "6af471590000000025009253-01"
+    ],
+    "analysis_note": "已实际查看原帖第 1 张图片，核对主体和具体物件、景别构图、配色、光照及材料。黑发骑手穿宽大红色机能外套，骑在粗胎小电车上，背后和车头都装着红色外卖箱。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

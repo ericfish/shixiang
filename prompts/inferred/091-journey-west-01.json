@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "091-journey-west-01",
+  "title": "取经队伍齐步列阵",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "巨物与奇境"
+  ],
+  "tags": [
+    "西游记",
+    "取经群像",
+    "横向列阵",
+    "白底设定"
+  ],
+  "series": "西游记角色设定",
+  "positive_prompt": [
+    {
+      "section": "主体与画面",
+      "text": "蓝肤壮汉、持棍猴将、橙袍僧人、猪头甲士和白马依次并排，留白托出高矮胖瘦的轮廓差。"
+    },
+    {
+      "section": "构图",
+      "text": "竖幅白纸中央以低矮横带容纳五位取经成员，正面稍错落列队，画面上下大留白，脚下接轻薄投影。"
+    },
+    {
+      "section": "色彩、光影与质感",
+      "text": "橙袍做中心亮色，钴蓝、暖灰与米白从两侧平衡；粗旧金属、毛绒和风化织物采用有触感的三维概念设定画法。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6aec765d00000000070024a2",
+    "source_url": "https://www.xiaohongshu.com/explore/6aec765d00000000070024a2?xsec_token=ABkR1xZ2FB-spTxJF6mCnxPKsA12QO2zpzdb0AjnXn1jg=&xsec_source=pc_user",
+    "image_ids": [
+      "6aec765d00000000070024a2-01"
+    ],
+    "analysis_note": "已查看第 1 张原图。蓝肤壮汉、持棍猴将、橙袍僧人、猪头甲士和白马依次并排，留白托出高矮胖瘦的轮廓差。据可见的构图、光照、色彩和材质编写。"
+  }
+}

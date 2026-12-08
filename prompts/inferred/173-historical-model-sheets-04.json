@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "id": "173-historical-model-sheets-04",
+  "title": "褐衣府中管事设定页",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "平面与设计",
+    "古风叙事"
+  ],
+  "tags": [
+    "府中管事",
+    "黄褐外袍",
+    "账本",
+    "钥匙串",
+    "巡夜灯"
+  ],
+  "series": "古装动画美术设定",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "粗眉短须的圆壮管事穿黄褐外袍，示范肩挑、查账、传差与巡夜，另列钥匙和灯笼。"
+    },
+    {
+      "section": "构图",
+      "text": "标准竖幅人物设定板，顶部三视图表现圆厚体型，中段横排五个办事动作，底部用一组面部表情与独立道具留白组合。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "土黄、褐色、玄黑与米白和谐统一，外套布纹、腰绳、木灯和钥匙用墨线及柔和晕染刻画，传统手绘动画美术风格。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6af42f4c000000002b036e33",
+    "source_url": "https://www.xiaohongshu.com/explore/6af42f4c000000002b036e33?xsec_token=ABeIZyNtHbMTMn2WgQdCMR5llybhGO9J4aPYhKj22-aJM=&xsec_source=pc_user",
+    "image_ids": [
+      "6af42f4c000000002b036e33-04"
+    ],
+    "analysis_note": "已实际查看原帖第 4 张图片，核对主体和具体物件、景别构图、配色、光照及材料。粗眉短须的圆壮管事穿黄褐外袍，示范肩挑、查账、传差与巡夜，另列钥匙和灯笼。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

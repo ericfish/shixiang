@@ -1,0 +1,155 @@
+{
+  "desc": "📐构图：偏左立像，效果居右\n眼平膝上景别，人物居中偏左、右侧让位给主效果 —— 磁力环悬于沙丘上方，功能主体完整入画\n右手前伸穿过控制手套，指尖、手臂与悬环构成一条 \"召唤\" 动线\n双手均不裁切，姿态可读性强\n背景半埋巨械与远砂岩脊铺陈废土世界\n靛蓝袍与青铜甲形成冷暖色块，缠头巾收束轮廓\n-\n☀️光影：日光塑脸，电光勾边\n暖沙漠日光塑形面部，冷电磁光勾勒金属边缘，双光系统在角色身上交界\n尘埃留在剪影之后，纵深由尘层给出\n皮肤与织物自然，坑蚀青铜的反光经光线追踪分层\n日光暖、电光冷的对峙强化 \"人驭机器\" 的世界观\n-\n🎥镜头：眼平膝上，角色定帧\n负空间构图：人物偏左、效果偏右，主次由占比给出\nCG 写实语法：皮肤、织物、青铜、尘四类材质各自真实\n视线沿手臂上行至悬环，权力感由动作线承担\n-\n📌落地口诀\n构图：人物偏左、悬环偏右，双手不裁切\n光线：日光塑脸＋电光勾边，尘层做纵深\n材质：皮肤、织物、坑蚀青铜、尘四类分开做\n-\n✅完整提示词附后，需要可自取。\n-\n#howto找AI学审美[话题]# #ai关键词[话题]# #ai[话题]# #我和AI有话说[话题]# #midjourney[话题]# #midjourney学习[话题]# #ai提示词[话题]# #提示词[话题]# #aha这也是艺术[话题]# #howto用好AI[话题]#",
+  "lastUpdateTime": 1792839062000,
+  "relatedFile": {
+    "icon": "https://fe-platform.xhscdn.com/platform/104101l031r1ptp647g06ftel2030k000000000ehiit10",
+    "docId": "7700144703022150207",
+    "name": "40.doc",
+    "bizExtra": "{\"download_num\":8,\"page_num\":1,\"view_num\":30}"
+  },
+  "tagList": [
+    {
+      "id": "6a7ab9b2000000002d008485",
+      "name": "howto找AI学审美",
+      "type": "topic"
+    },
+    {
+      "name": "ai关键词",
+      "type": "topic",
+      "id": "6325a6f1000000000101f038"
+    },
+    {
+      "id": "5c1c3c9a000000000a030af3",
+      "name": "ai",
+      "type": "topic"
+    },
+    {
+      "id": "62736364000000000101d750",
+      "name": "我和AI有话说",
+      "type": "topic"
+    },
+    {
+      "id": "6280df950000000001005ee7",
+      "name": "midjourney",
+      "type": "topic"
+    },
+    {
+      "type": "topic",
+      "id": "630ee428000000000101e054",
+      "name": "midjourney学习"
+    },
+    {
+      "id": "641bce2a000000000a006c2b",
+      "name": "ai提示词",
+      "type": "topic"
+    },
+    {
+      "id": "634e919a0000000001006646",
+      "name": "提示词",
+      "type": "topic"
+    },
+    {
+      "name": "aha这也是艺术",
+      "type": "topic",
+      "id": "68260b9d000000001800b96e"
+    },
+    {
+      "name": "howto用好AI",
+      "type": "topic",
+      "id": "6a2fbc940000000001033bd9"
+    }
+  ],
+  "time": 1792839062000,
+  "shareInfo": {
+    "unShare": false
+  },
+  "noteStatement": "作者声明：含ai生成内容",
+  "title": "ai提示词 | 光影美学 AIGC 影视质感",
+  "user": {
+    "userId": "5e4521cf00000000010076e2",
+    "nickname": "AI灵感工坊-小羊🐑",
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo30vq82pmm5o005ni5477g8tn264gbs40",
+    "xsecToken": "ABkKDMasOFcOLA6aVE-deFE49HjoO_eZcTuJXTXaGtSGs="
+  },
+  "interactInfo": {
+    "collected": true,
+    "collectedCount": "35",
+    "commentCount": "",
+    "shareCount": "",
+    "liked": false,
+    "likedCount": "37",
+    "followed": false,
+    "relation": "none",
+    "niceCount": ""
+  },
+  "noteId": "6adc690e0000000031037e3a",
+  "type": "normal",
+  "imageList": [
+    {
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/92bfdc9b7df2f19695b1d83c17da623f/spectrum/1040g0k0326mtvf3hk6005ni5477g8tn2va9ec1g!nd_dft_wlteh_webp_3",
+      "height": 1660,
+      "width": 1242,
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/44a769e03d6cb11bf05909c6ecc084be/spectrum/1040g0k0326mtvf3hk6005ni5477g8tn2va9ec1g!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/92bfdc9b7df2f19695b1d83c17da623f/spectrum/1040g0k0326mtvf3hk6005ni5477g8tn2va9ec1g!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/44a769e03d6cb11bf05909c6ecc084be/spectrum/1040g0k0326mtvf3hk6005ni5477g8tn2va9ec1g!nd_prv_wlteh_webp_3",
+      "stream": {},
+      "livePhoto": false,
+      "fileId": "spectrum/1040g0k0326mtvf3hk6005ni5477g8tn2va9ec1g",
+      "url": "",
+      "traceId": ""
+    },
+    {
+      "fileId": "spectrum/1040g0k0326mtvf3hk60g5ni5477g8tn2kpl79og",
+      "height": 1792,
+      "width": 2688,
+      "url": "",
+      "traceId": "",
+      "stream": {},
+      "livePhoto": false,
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/f724c69629f97dc294a01d2a503951f8/spectrum/1040g0k0326mtvf3hk60g5ni5477g8tn2kpl79og!nd_prv_wgth_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/4eb323ad43e469b1aadb9e47c9497cc6/spectrum/1040g0k0326mtvf3hk60g5ni5477g8tn2kpl79og!nd_dft_wgth_webp_3"
+        }
+      ],
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/f724c69629f97dc294a01d2a503951f8/spectrum/1040g0k0326mtvf3hk60g5ni5477g8tn2kpl79og!nd_prv_wgth_webp_3",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/4eb323ad43e469b1aadb9e47c9497cc6/spectrum/1040g0k0326mtvf3hk60g5ni5477g8tn2kpl79og!nd_dft_wgth_webp_3"
+    },
+    {
+      "fileId": "spectrum/1040g0k0326mtvf3hk6105ni5477g8tn2ucutklg",
+      "height": 1792,
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/2406453bdf2f2da85eb537bdd897c1ed/spectrum/1040g0k0326mtvf3hk6105ni5477g8tn2ucutklg!nd_prv_wgth_webp_3",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/dd9b6fbe03161c068a46a17d1e9746e5/spectrum/1040g0k0326mtvf3hk6105ni5477g8tn2ucutklg!nd_dft_wgth_webp_3",
+      "livePhoto": false,
+      "width": 2688,
+      "url": "",
+      "traceId": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/2406453bdf2f2da85eb537bdd897c1ed/spectrum/1040g0k0326mtvf3hk6105ni5477g8tn2ucutklg!nd_prv_wgth_webp_3"
+        },
+        {
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/dd9b6fbe03161c068a46a17d1e9746e5/spectrum/1040g0k0326mtvf3hk6105ni5477g8tn2ucutklg!nd_dft_wgth_webp_3",
+          "imageScene": "WB_DFT"
+        }
+      ],
+      "stream": {}
+    }
+  ],
+  "atUserList": [],
+  "ipLocation": "四川",
+  "xsecToken": "ABOJrUzGh5qEcA-rgWUAuVRikXpdwdi7ZnLJqv1KxBUMU="
+}

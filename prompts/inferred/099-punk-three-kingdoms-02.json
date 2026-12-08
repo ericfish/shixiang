@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "099-punk-three-kingdoms-02",
+  "title": "青刃出鞘的盔甲近景",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "平面与设计"
+  ],
+  "tags": [
+    "关羽",
+    "兽面盔",
+    "透视近景",
+    "荧光绿刀"
+  ],
+  "series": "朋克三国",
+  "positive_prompt": [
+    {
+      "section": "主体与画面",
+      "text": "兽形头盔和长须占据画面上半部，前伸的护手与巨大的绿刀从近景划向右下。"
+    },
+    {
+      "section": "构图",
+      "text": "夸张透视中近景，放大前伸手臂和刀身，绿色斜线穿过满版圆月、暗甲与洋红喷溅，外套浅绿边框。"
+    },
+    {
+      "section": "色彩、光影与质感",
+      "text": "使用黑色粗描边、锐利的赛璐璐阴影、荧光绿与艳粉喷绘色块，铆钉和金属刻痕密集但保留清晰剪影。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6ae344c400000000350309e1",
+    "source_url": "https://www.xiaohongshu.com/explore/6ae344c400000000350309e1?xsec_token=AB5p7wtgGgt0EpJZoh-pMFRF3LUcCfxSS-K6K2GJC5rw0=&xsec_source=pc_user",
+    "image_ids": [
+      "6ae344c400000000350309e1-02"
+    ],
+    "analysis_note": "已查看第 2 张原图。兽形头盔和长须占据画面上半部，前伸的护手与巨大的绿刀从近景划向右下。据可见的构图、光照、色彩和材质编写。"
+  }
+}

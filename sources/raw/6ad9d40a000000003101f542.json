@@ -1,0 +1,753 @@
+{
+  "tagList": [
+    {
+      "name": "游戏美术",
+      "type": "topic",
+      "id": "5d6b8a13000000000101ed09"
+    },
+    {
+      "type": "topic",
+      "id": "5c5d4ff2000000001c031449",
+      "name": "概念设计"
+    },
+    {
+      "id": "697491d300000000240325d6",
+      "name": "控制共振",
+      "type": "topic"
+    },
+    {
+      "id": "5be558441109950001da0d86",
+      "name": "灯光",
+      "type": "topic"
+    }
+  ],
+  "ipLocation": "上海",
+  "shareInfo": {
+    "unShare": false
+  },
+  "noteId": "6ad9d40a000000003101f542",
+  "type": "video",
+  "interactInfo": {
+    "likedCount": "459",
+    "collectedCount": "306",
+    "relation": "none",
+    "collected": true,
+    "commentCount": "2",
+    "shareCount": "32",
+    "followed": false,
+    "niceCount": "",
+    "liked": false
+  },
+  "imageList": [
+    {
+      "url": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/cf03ceffeaf1cdc57db79045cb52d24f/notes_pre_post/1040g3k0326kd9ceq4q005nhcvc808uuhn7ivajg!nd_prv_wlteh_webp_3"
+        },
+        {
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/37068b0088a63c7a79454fb1b2a533b0/notes_pre_post/1040g3k0326kd9ceq4q005nhcvc808uuhn7ivajg!nd_dft_wlteh_webp_3",
+          "imageScene": "WB_DFT"
+        }
+      ],
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/cf03ceffeaf1cdc57db79045cb52d24f/notes_pre_post/1040g3k0326kd9ceq4q005nhcvc808uuhn7ivajg!nd_prv_wlteh_webp_3",
+      "livePhoto": false,
+      "width": 1920,
+      "traceId": "",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/37068b0088a63c7a79454fb1b2a533b0/notes_pre_post/1040g3k0326kd9ceq4q005nhcvc808uuhn7ivajg!nd_dft_wlteh_webp_3",
+      "stream": {},
+      "fileId": "notes_pre_post/1040g3k0326kd9ceq4q005nhcvc808uuhn7ivajg",
+      "height": 2560
+    },
+    {
+      "height": 1608,
+      "url": "",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/91b0c24126cdde8561f5087de0d57146/notes_pre_post/1040g3k0326kd9ceq4q0g5nhcvc808uuhtfjddtg!nd_dft_wgth_webp_3",
+      "fileId": "notes_pre_post/1040g3k0326kd9ceq4q0g5nhcvc808uuhtfjddtg",
+      "width": 3840,
+      "traceId": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/b8ecd11dfff6aa78df328b70e64f6a5c/notes_pre_post/1040g3k0326kd9ceq4q0g5nhcvc808uuhtfjddtg!nd_prv_wgth_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/91b0c24126cdde8561f5087de0d57146/notes_pre_post/1040g3k0326kd9ceq4q0g5nhcvc808uuhtfjddtg!nd_dft_wgth_webp_3"
+        }
+      ],
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/b8ecd11dfff6aa78df328b70e64f6a5c/notes_pre_post/1040g3k0326kd9ceq4q0g5nhcvc808uuhtfjddtg!nd_prv_wgth_webp_3",
+      "stream": {},
+      "livePhoto": false
+    },
+    {
+      "traceId": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/fc1575ac3948f803e15613ca089ab3c6/notes_pre_post/1040g3k0326kd9ceq4q105nhcvc808uuh62nusv8!nd_prv_wgth_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/486600db0c720811d0ff7941dfdfea12/notes_pre_post/1040g3k0326kd9ceq4q105nhcvc808uuh62nusv8!nd_dft_wgth_webp_3"
+        }
+      ],
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/486600db0c720811d0ff7941dfdfea12/notes_pre_post/1040g3k0326kd9ceq4q105nhcvc808uuh62nusv8!nd_dft_wgth_webp_3",
+      "livePhoto": false,
+      "fileId": "notes_pre_post/1040g3k0326kd9ceq4q105nhcvc808uuh62nusv8",
+      "height": 1608,
+      "width": 3840,
+      "url": "",
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/fc1575ac3948f803e15613ca089ab3c6/notes_pre_post/1040g3k0326kd9ceq4q105nhcvc808uuh62nusv8!nd_prv_wgth_webp_3",
+      "stream": {}
+    },
+    {
+      "fileId": "notes_pre_post/1040g3k0326kd9ceq4q1g5nhcvc808uuhuatd76o",
+      "height": 1608,
+      "url": "",
+      "traceId": "",
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/c5bfa4e99c1b3116086da3087286ea61/notes_pre_post/1040g3k0326kd9ceq4q1g5nhcvc808uuhuatd76o!nd_prv_wgth_webp_3",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/f6b240131fb33c659e3d820ca9e13f24/notes_pre_post/1040g3k0326kd9ceq4q1g5nhcvc808uuhuatd76o!nd_dft_wgth_webp_3",
+      "stream": {},
+      "width": 3840,
+      "infoList": [
+        {
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/c5bfa4e99c1b3116086da3087286ea61/notes_pre_post/1040g3k0326kd9ceq4q1g5nhcvc808uuhuatd76o!nd_prv_wgth_webp_3",
+          "imageScene": "WB_PRV"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/f6b240131fb33c659e3d820ca9e13f24/notes_pre_post/1040g3k0326kd9ceq4q1g5nhcvc808uuhuatd76o!nd_dft_wgth_webp_3"
+        }
+      ],
+      "livePhoto": false
+    },
+    {
+      "traceId": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/ae59f70e27d30a9ea86ab862128b3863/notes_pre_post/1040g3k0326kd9ceq4q205nhcvc808uuhaka1a18!nd_prv_wgth_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/fba5fafadf634fac5397dfa9ffe6dda5/notes_pre_post/1040g3k0326kd9ceq4q205nhcvc808uuhaka1a18!nd_dft_wgth_webp_3"
+        }
+      ],
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/fba5fafadf634fac5397dfa9ffe6dda5/notes_pre_post/1040g3k0326kd9ceq4q205nhcvc808uuhaka1a18!nd_dft_wgth_webp_3",
+      "stream": {},
+      "livePhoto": false,
+      "width": 3840,
+      "url": "",
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/ae59f70e27d30a9ea86ab862128b3863/notes_pre_post/1040g3k0326kd9ceq4q205nhcvc808uuhaka1a18!nd_prv_wgth_webp_3",
+      "fileId": "notes_pre_post/1040g3k0326kd9ceq4q205nhcvc808uuhaka1a18",
+      "height": 1608
+    },
+    {
+      "url": "",
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/bc81277702455c60e5959570ddec0872/notes_pre_post/1040g3k0326kd9ceq4q2g5nhcvc808uuh52earmg!nd_prv_wgth_webp_3",
+      "stream": {},
+      "livePhoto": false,
+      "fileId": "notes_pre_post/1040g3k0326kd9ceq4q2g5nhcvc808uuh52earmg",
+      "height": 1608,
+      "width": 3840,
+      "traceId": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/bc81277702455c60e5959570ddec0872/notes_pre_post/1040g3k0326kd9ceq4q2g5nhcvc808uuh52earmg!nd_prv_wgth_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/c10e2ce59887c659ad0e7b09822421a9/notes_pre_post/1040g3k0326kd9ceq4q2g5nhcvc808uuh52earmg!nd_dft_wgth_webp_3"
+        }
+      ],
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/c10e2ce59887c659ad0e7b09822421a9/notes_pre_post/1040g3k0326kd9ceq4q2g5nhcvc808uuh52earmg!nd_dft_wgth_webp_3"
+    },
+    {
+      "width": 3840,
+      "url": "",
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/14bc1c5ff638e4eea5dcc362b45a5bbc/notes_pre_post/1040g3k0326kd9ceq4q305nhcvc808uuhltgujko!nd_prv_wgth_webp_3",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/91643d813522645af621e77651c0ea5c/notes_pre_post/1040g3k0326kd9ceq4q305nhcvc808uuhltgujko!nd_dft_wgth_webp_3",
+      "stream": {},
+      "livePhoto": false,
+      "traceId": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/14bc1c5ff638e4eea5dcc362b45a5bbc/notes_pre_post/1040g3k0326kd9ceq4q305nhcvc808uuhltgujko!nd_prv_wgth_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/91643d813522645af621e77651c0ea5c/notes_pre_post/1040g3k0326kd9ceq4q305nhcvc808uuhltgujko!nd_dft_wgth_webp_3"
+        }
+      ],
+      "fileId": "notes_pre_post/1040g3k0326kd9ceq4q305nhcvc808uuhltgujko",
+      "height": 1608
+    },
+    {
+      "width": 3840,
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/f8ed464536314b6ea0d6bc9f620a189a/notes_pre_post/1040g3k0326kd9ceq4q3g5nhcvc808uuhgknf5h0!nd_prv_wgth_webp_3",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/c6a7810b0192bef12b054d1908d64a79/notes_pre_post/1040g3k0326kd9ceq4q3g5nhcvc808uuhgknf5h0!nd_dft_wgth_webp_3",
+      "stream": {},
+      "fileId": "notes_pre_post/1040g3k0326kd9ceq4q3g5nhcvc808uuhgknf5h0",
+      "height": 1608,
+      "url": "",
+      "traceId": "",
+      "infoList": [
+        {
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/f8ed464536314b6ea0d6bc9f620a189a/notes_pre_post/1040g3k0326kd9ceq4q3g5nhcvc808uuhgknf5h0!nd_prv_wgth_webp_3",
+          "imageScene": "WB_PRV"
+        },
+        {
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/c6a7810b0192bef12b054d1908d64a79/notes_pre_post/1040g3k0326kd9ceq4q3g5nhcvc808uuhgknf5h0!nd_dft_wgth_webp_3",
+          "imageScene": "WB_DFT"
+        }
+      ],
+      "livePhoto": false
+    },
+    {
+      "fileId": "notes_pre_post/1040g3k0326kd9ceq4q405nhcvc808uuhnlothko",
+      "height": 1608,
+      "url": "",
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/2d99e8d6feea921b61f724b6892d183c/notes_pre_post/1040g3k0326kd9ceq4q405nhcvc808uuhnlothko!nd_prv_wgth_webp_3",
+      "livePhoto": false,
+      "width": 3840,
+      "traceId": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/2d99e8d6feea921b61f724b6892d183c/notes_pre_post/1040g3k0326kd9ceq4q405nhcvc808uuhnlothko!nd_prv_wgth_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/ac246fee1338dee39e07274a439e7a27/notes_pre_post/1040g3k0326kd9ceq4q405nhcvc808uuhnlothko!nd_dft_wgth_webp_3"
+        }
+      ],
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/ac246fee1338dee39e07274a439e7a27/notes_pre_post/1040g3k0326kd9ceq4q405nhcvc808uuhnlothko!nd_dft_wgth_webp_3",
+      "stream": {}
+    },
+    {
+      "width": 3840,
+      "url": "",
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/b3bee1b8b3d83d440fa951b65f1511e0/notes_pre_post/1040g3k0326kd9ceq4q4g5nhcvc808uuh87i3k98!nd_prv_wgth_webp_3",
+      "stream": {},
+      "fileId": "notes_pre_post/1040g3k0326kd9ceq4q4g5nhcvc808uuh87i3k98",
+      "height": 1608,
+      "traceId": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/b3bee1b8b3d83d440fa951b65f1511e0/notes_pre_post/1040g3k0326kd9ceq4q4g5nhcvc808uuh87i3k98!nd_prv_wgth_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/85e3611982c345a735c0eccb3596bc88/notes_pre_post/1040g3k0326kd9ceq4q4g5nhcvc808uuh87i3k98!nd_dft_wgth_webp_3"
+        }
+      ],
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/85e3611982c345a735c0eccb3596bc88/notes_pre_post/1040g3k0326kd9ceq4q4g5nhcvc808uuh87i3k98!nd_dft_wgth_webp_3",
+      "livePhoto": false
+    },
+    {
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/87009da558606ac50d2d32fb9e8d8ad9/notes_pre_post/1040g3k0326kd9ceq4q505nhcvc808uuhff2ji7g!nd_dft_wgth_webp_3",
+      "livePhoto": false,
+      "fileId": "notes_pre_post/1040g3k0326kd9ceq4q505nhcvc808uuhff2ji7g",
+      "width": 3840,
+      "traceId": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/6994cd0e4fca88056a86ee3d5233062d/notes_pre_post/1040g3k0326kd9ceq4q505nhcvc808uuhff2ji7g!nd_prv_wgth_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/87009da558606ac50d2d32fb9e8d8ad9/notes_pre_post/1040g3k0326kd9ceq4q505nhcvc808uuhff2ji7g!nd_dft_wgth_webp_3"
+        }
+      ],
+      "stream": {},
+      "height": 1608,
+      "url": "",
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/6994cd0e4fca88056a86ee3d5233062d/notes_pre_post/1040g3k0326kd9ceq4q505nhcvc808uuhff2ji7g!nd_prv_wgth_webp_3"
+    },
+    {
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/4c57a864530e91ca55005778f0c906e0/notes_pre_post/1040g3k0326kd9ceq4q5g5nhcvc808uuhce24fjg!nd_prv_wgth_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/c21e64bef80c73f92f62dc85dfb86942/notes_pre_post/1040g3k0326kd9ceq4q5g5nhcvc808uuhce24fjg!nd_dft_wgth_webp_3"
+        }
+      ],
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/c21e64bef80c73f92f62dc85dfb86942/notes_pre_post/1040g3k0326kd9ceq4q5g5nhcvc808uuhce24fjg!nd_dft_wgth_webp_3",
+      "stream": {},
+      "fileId": "notes_pre_post/1040g3k0326kd9ceq4q5g5nhcvc808uuhce24fjg",
+      "height": 1608,
+      "width": 3840,
+      "traceId": "",
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/4c57a864530e91ca55005778f0c906e0/notes_pre_post/1040g3k0326kd9ceq4q5g5nhcvc808uuhce24fjg!nd_prv_wgth_webp_3",
+      "livePhoto": false,
+      "url": ""
+    },
+    {
+      "livePhoto": false,
+      "fileId": "notes_pre_post/1040g3k0326kd9ceq4q605nhcvc808uuhjr3amhg",
+      "width": 3840,
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/3c14c117058d0d51da06e909f877cd1d/notes_pre_post/1040g3k0326kd9ceq4q605nhcvc808uuhjr3amhg!nd_prv_wgth_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/e57af30e161fa76c3f239692239be8f5/notes_pre_post/1040g3k0326kd9ceq4q605nhcvc808uuhjr3amhg!nd_dft_wgth_webp_3"
+        }
+      ],
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/3c14c117058d0d51da06e909f877cd1d/notes_pre_post/1040g3k0326kd9ceq4q605nhcvc808uuhjr3amhg!nd_prv_wgth_webp_3",
+      "stream": {},
+      "height": 1608,
+      "url": "",
+      "traceId": "",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/e57af30e161fa76c3f239692239be8f5/notes_pre_post/1040g3k0326kd9ceq4q605nhcvc808uuhjr3amhg!nd_dft_wgth_webp_3"
+    },
+    {
+      "fileId": "notes_pre_post/1040g3k0326kd9ceq4q6g5nhcvc808uuhte5cq6g",
+      "width": 3840,
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/600d97da4c767ca91204e020873543a4/notes_pre_post/1040g3k0326kd9ceq4q6g5nhcvc808uuhte5cq6g!nd_prv_wgth_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/12532654164ebac92191f527975cd62f/notes_pre_post/1040g3k0326kd9ceq4q6g5nhcvc808uuhte5cq6g!nd_dft_wgth_webp_3"
+        }
+      ],
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/600d97da4c767ca91204e020873543a4/notes_pre_post/1040g3k0326kd9ceq4q6g5nhcvc808uuhte5cq6g!nd_prv_wgth_webp_3",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/12532654164ebac92191f527975cd62f/notes_pre_post/1040g3k0326kd9ceq4q6g5nhcvc808uuhte5cq6g!nd_dft_wgth_webp_3",
+      "livePhoto": false,
+      "height": 1608,
+      "url": "",
+      "traceId": "",
+      "stream": {}
+    },
+    {
+      "height": 1608,
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/1b02026bffb250f6ec555a51ae24c85e/notes_pre_post/1040g3k0326kdbfkvlq005nhcvc808uuhac0gsug!nd_prv_wgth_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/fca12aa3fb84fc3cb9b0ab23f6476496/notes_pre_post/1040g3k0326kdbfkvlq005nhcvc808uuhac0gsug!nd_dft_wgth_webp_3"
+        }
+      ],
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/1b02026bffb250f6ec555a51ae24c85e/notes_pre_post/1040g3k0326kdbfkvlq005nhcvc808uuhac0gsug!nd_prv_wgth_webp_3",
+      "stream": {},
+      "livePhoto": false,
+      "fileId": "notes_pre_post/1040g3k0326kdbfkvlq005nhcvc808uuhac0gsug",
+      "width": 3840,
+      "url": "",
+      "traceId": "",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/fca12aa3fb84fc3cb9b0ab23f6476496/notes_pre_post/1040g3k0326kdbfkvlq005nhcvc808uuhac0gsug!nd_dft_wgth_webp_3"
+    },
+    {
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/29da241be20720e9f4f5cd3ed8e86257/notes_pre_post/1040g3k0326kdbfkvlq0g5nhcvc808uuhse9mhig!nd_dft_wgth_webp_3",
+      "stream": {},
+      "livePhoto": false,
+      "fileId": "notes_pre_post/1040g3k0326kdbfkvlq0g5nhcvc808uuhse9mhig",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/d5141f8c4fa2765c8b4375e279f03e3d/notes_pre_post/1040g3k0326kdbfkvlq0g5nhcvc808uuhse9mhig!nd_prv_wgth_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/29da241be20720e9f4f5cd3ed8e86257/notes_pre_post/1040g3k0326kdbfkvlq0g5nhcvc808uuhse9mhig!nd_dft_wgth_webp_3"
+        }
+      ],
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/d5141f8c4fa2765c8b4375e279f03e3d/notes_pre_post/1040g3k0326kdbfkvlq0g5nhcvc808uuhse9mhig!nd_prv_wgth_webp_3",
+      "height": 1608,
+      "width": 3840,
+      "url": "",
+      "traceId": ""
+    },
+    {
+      "height": 1608,
+      "traceId": "",
+      "infoList": [
+        {
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/b5b32c7aabab55bcdd81b924d68b9eb2/notes_pre_post/1040g3k0326kdbfkvlq105nhcvc808uuh5vebkr8!nd_prv_wgth_webp_3",
+          "imageScene": "WB_PRV"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/c60ad3c6c25f6df177a1713846c594c4/notes_pre_post/1040g3k0326kdbfkvlq105nhcvc808uuh5vebkr8!nd_dft_wgth_webp_3"
+        }
+      ],
+      "stream": {},
+      "width": 3840,
+      "url": "",
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/b5b32c7aabab55bcdd81b924d68b9eb2/notes_pre_post/1040g3k0326kdbfkvlq105nhcvc808uuh5vebkr8!nd_prv_wgth_webp_3",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/c60ad3c6c25f6df177a1713846c594c4/notes_pre_post/1040g3k0326kdbfkvlq105nhcvc808uuh5vebkr8!nd_dft_wgth_webp_3",
+      "livePhoto": false,
+      "fileId": "notes_pre_post/1040g3k0326kdbfkvlq105nhcvc808uuh5vebkr8"
+    },
+    {
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/20285a2bdc1ca833e4d1e56ca0f47db8/notes_pre_post/1040g3k0326kdbfkvlq1g5nhcvc808uuh2lo6ii8!nd_dft_wgth_webp_3",
+      "infoList": [
+        {
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/31d7e0439c82988ea46780d79b30fde6/notes_pre_post/1040g3k0326kdbfkvlq1g5nhcvc808uuh2lo6ii8!nd_prv_wgth_webp_3",
+          "imageScene": "WB_PRV"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/20285a2bdc1ca833e4d1e56ca0f47db8/notes_pre_post/1040g3k0326kdbfkvlq1g5nhcvc808uuh2lo6ii8!nd_dft_wgth_webp_3"
+        }
+      ],
+      "stream": {},
+      "livePhoto": false,
+      "fileId": "notes_pre_post/1040g3k0326kdbfkvlq1g5nhcvc808uuh2lo6ii8",
+      "height": 1608,
+      "width": 3840,
+      "url": "",
+      "traceId": "",
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/31d7e0439c82988ea46780d79b30fde6/notes_pre_post/1040g3k0326kdbfkvlq1g5nhcvc808uuh2lo6ii8!nd_prv_wgth_webp_3"
+    },
+    {
+      "url": "",
+      "traceId": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/ab026a9d3480f85f464941d9fb533007/notes_pre_post/1040g3k0326kdbfkvlq205nhcvc808uuh702ljto!nd_prv_wgth_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/9587368569ee1054a855c33e3e444adc/notes_pre_post/1040g3k0326kdbfkvlq205nhcvc808uuh702ljto!nd_dft_wgth_webp_3"
+        }
+      ],
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/9587368569ee1054a855c33e3e444adc/notes_pre_post/1040g3k0326kdbfkvlq205nhcvc808uuh702ljto!nd_dft_wgth_webp_3",
+      "stream": {},
+      "livePhoto": false,
+      "fileId": "notes_pre_post/1040g3k0326kdbfkvlq205nhcvc808uuh702ljto",
+      "width": 3840,
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/ab026a9d3480f85f464941d9fb533007/notes_pre_post/1040g3k0326kdbfkvlq205nhcvc808uuh702ljto!nd_prv_wgth_webp_3",
+      "height": 1608
+    },
+    {
+      "fileId": "notes_pre_post/1040g3k0326kdbfkvlq2g5nhcvc808uuh7jive4o",
+      "height": 1608,
+      "url": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/ff28ec0a6e67bd89321063c50f04e84f/notes_pre_post/1040g3k0326kdbfkvlq2g5nhcvc808uuh7jive4o!nd_prv_wgth_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/07b3868d1ac59009ddb5cc22c6c983d4/notes_pre_post/1040g3k0326kdbfkvlq2g5nhcvc808uuh7jive4o!nd_dft_wgth_webp_3"
+        }
+      ],
+      "stream": {},
+      "livePhoto": false,
+      "width": 3840,
+      "traceId": "",
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/ff28ec0a6e67bd89321063c50f04e84f/notes_pre_post/1040g3k0326kdbfkvlq2g5nhcvc808uuh7jive4o!nd_prv_wgth_webp_3",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/07b3868d1ac59009ddb5cc22c6c983d4/notes_pre_post/1040g3k0326kdbfkvlq2g5nhcvc808uuh7jive4o!nd_dft_wgth_webp_3"
+    },
+    {
+      "fileId": "notes_pre_post/1040g3k0326kdbfkvlq305nhcvc808uuhe8m78f0",
+      "height": 1608,
+      "traceId": "",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/a27365a5efc77fac9b7c866c3b1e6d1e/notes_pre_post/1040g3k0326kdbfkvlq305nhcvc808uuhe8m78f0!nd_dft_wgth_webp_3",
+      "stream": {},
+      "livePhoto": false,
+      "width": 3840,
+      "url": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/0897c4687b88e59292fdd39e54b4b1b5/notes_pre_post/1040g3k0326kdbfkvlq305nhcvc808uuhe8m78f0!nd_prv_wgth_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/a27365a5efc77fac9b7c866c3b1e6d1e/notes_pre_post/1040g3k0326kdbfkvlq305nhcvc808uuhe8m78f0!nd_dft_wgth_webp_3"
+        }
+      ],
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/0897c4687b88e59292fdd39e54b4b1b5/notes_pre_post/1040g3k0326kdbfkvlq305nhcvc808uuhe8m78f0!nd_prv_wgth_webp_3"
+    },
+    {
+      "livePhoto": false,
+      "fileId": "notes_pre_post/1040g3k0326kdbfkvlq3g5nhcvc808uuh5qcto40",
+      "height": 1608,
+      "url": "",
+      "traceId": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/31488371fe8d7055574db2232d82f3aa/notes_pre_post/1040g3k0326kdbfkvlq3g5nhcvc808uuh5qcto40!nd_prv_wgth_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/3cce96b17ed2814a18d5b44e5cb8ffca/notes_pre_post/1040g3k0326kdbfkvlq3g5nhcvc808uuh5qcto40!nd_dft_wgth_webp_3"
+        }
+      ],
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/3cce96b17ed2814a18d5b44e5cb8ffca/notes_pre_post/1040g3k0326kdbfkvlq3g5nhcvc808uuh5qcto40!nd_dft_wgth_webp_3",
+      "stream": {},
+      "width": 3840,
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/31488371fe8d7055574db2232d82f3aa/notes_pre_post/1040g3k0326kdbfkvlq3g5nhcvc808uuh5qcto40!nd_prv_wgth_webp_3"
+    },
+    {
+      "width": 3840,
+      "infoList": [
+        {
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/6d55933e2fe26480193c8c3a389c1a21/notes_pre_post/1040g3k0326kdbfkvlq405nhcvc808uuhfhcfm2o!nd_prv_wgth_webp_3",
+          "imageScene": "WB_PRV"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/3deb9dd2967f605589a71f6b92dc96bb/notes_pre_post/1040g3k0326kdbfkvlq405nhcvc808uuhfhcfm2o!nd_dft_wgth_webp_3"
+        }
+      ],
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/6d55933e2fe26480193c8c3a389c1a21/notes_pre_post/1040g3k0326kdbfkvlq405nhcvc808uuhfhcfm2o!nd_prv_wgth_webp_3",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/3deb9dd2967f605589a71f6b92dc96bb/notes_pre_post/1040g3k0326kdbfkvlq405nhcvc808uuhfhcfm2o!nd_dft_wgth_webp_3",
+      "livePhoto": false,
+      "height": 1608,
+      "url": "",
+      "traceId": "",
+      "stream": {},
+      "fileId": "notes_pre_post/1040g3k0326kdbfkvlq405nhcvc808uuhfhcfm2o"
+    },
+    {
+      "height": 1608,
+      "width": 3840,
+      "url": "",
+      "traceId": "",
+      "infoList": [
+        {
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/bfcc70857d2be829e9a323ca66b558e3/notes_pre_post/1040g3k0326kdbfkvlq4g5nhcvc808uuh98el25o!nd_prv_wgth_webp_3",
+          "imageScene": "WB_PRV"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202610311530/efb07f0a3c9fff24f3689c331d720e01/notes_pre_post/1040g3k0326kdbfkvlq4g5nhcvc808uuh98el25o!nd_dft_wgth_webp_3"
+        }
+      ],
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202610311530/bfcc70857d2be829e9a323ca66b558e3/notes_pre_post/1040g3k0326kdbfkvlq4g5nhcvc808uuh98el25o!nd_prv_wgth_webp_3",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202610311530/efb07f0a3c9fff24f3689c331d720e01/notes_pre_post/1040g3k0326kdbfkvlq4g5nhcvc808uuh98el25o!nd_dft_wgth_webp_3",
+      "stream": {},
+      "fileId": "notes_pre_post/1040g3k0326kdbfkvlq4g5nhcvc808uuh98el25o",
+      "livePhoto": false
+    }
+  ],
+  "atUserList": [],
+  "time": 1792660490000,
+  "lastUpdateTime": 1792660491000,
+  "title": "《控制共振》场景美术分享",
+  "desc": "一起欣赏《控制共振》的游戏美术#游戏美术[话题]# #概念设计[话题]# #控制共振[话题]# #灯光[话题]#",
+  "user": {
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31is33g081e105nhcvc808uuhe8k4rao",
+    "xsecToken": "ABiHzp8ErIAZxP8AKgh8eZGM52vI3CTUTL-R7XVf-YhFc=",
+    "userId": "5e2cfb100000000001007bd1",
+    "nickname": "耿嘉辉"
+  },
+  "video": {
+    "capa": {
+      "duration": 48
+    },
+    "mediaV2": "{\"video_id\":\"138162242730889684\",\"video\":{\"biz_name\":407,\"biz_id\":\"282277431401116994\",\"duration\":49,\"hdr_type\":0,\"drm_type\":0,\"stream_types\":[258,520,521,268,522],\"width\":1440,\"height\":1920,\"bound\":[{\"x\":0,\"y\":0,\"w\":0,\"h\":0}],\"bbox\":{\"2\":[{\"x\":0,\"y\":2,\"w\":1440,\"h\":1904}],\"ocr_v5\":[{\"x\":0,\"y\":0,\"w\":0,\"h\":0}],\"ocr_v4\":[{\"x\":0,\"y\":0,\"w\":0,\"h\":0}]},\"opaque1\":{\"bottomAvgLuma\":\"22\",\"domestic\":\"0\",\"loudnorm\":\"{\\\"lpf\\\":11000.0,\\\"thrs\\\":-23.63,\\\"htp\\\":-0.78,\\\"hldns\\\":-13.02,\\\"lras\\\":3.0,\\\"version\\\":1.0,\\\"ldns\\\":-13.62,\\\"tps\\\":1.85,\\\"ldn\\\":-9.42,\\\"lra\\\":1.4,\\\"tp\\\":0.18,\\\"hldn\\\":-9.62,\\\"htps\\\":-1.0,\\\"hpf\\\":500.0,\\\"thr\\\":-19.43}\",\"isSupportSubtitle\":\"false\",\"rightAvgLuma\":\"21\",\"hasHumanVoice\":\"false\",\"topAvgLuma\":\"23\"}},\"stream\":{\"EF4\":[{\"stream_type\":258,\"stream_desc\":\"hd_258\",\"default_stream\":0,\"format\":\"mp4\",\"width\":720,\"height\":960,\"duration\":48019,\"size\":1610589,\"volume\":0.0,\"avg_bitrate\":268325,\"fps\":1,\"video_codec\":\"EF4\",\"video_bitrate\":215673,\"video_duration\":47000,\"audio_codec\":\"aac\",\"audio_bitrate\":56000,\"audio_duration\":48018,\"audio_channels\":2,\"rotate\":0,\"master_url\":\"http://sns-video-v14.xhscdn.com/stream/79/407/258/01ead9d3e75891d44f0cb801a162e45843_258.mp4?sign=cada544f5659afdf96ab278f74adf2ce&t=6aea3672\",\"backup_urls\":[\"http://sns-bak-v11.xhscdn.com/stream/79/407/258/01ead9d3e75891d44f0cb801a162e45843_258.mp4\",\"http://sns-bak-v10.xhscdn.com/stream/79/407/258/01ead9d3e75891d44f0cb801a162e45843_258.mp4\"],\"hdr_type\":0,\"vmaf\":-1.0,\"psnr\":0.0,\"ssim\":0.0,\"weight\":59,\"quality_type\":\"HD\",\"sr\":0,\"opaque1\":{\"pcdn_302_flag\":\"false\",\"didLoudnorm\":\"false\",\"pcdn_supplier\":\"\",\"encode_stream\":\"0\"}},{\"stream_type\":268,\"stream_desc\":\"fhd_268\",\"default_stream\":0,\"format\":\"mp4\",\"width\":1080,\"height\":1440,\"duration\":48019,\"size\":1591226,\"volume\":0.0,\"avg_bitrate\":265099,\"fps\":1,\"video_codec\":\"EF4\",\"video_bitrate\":212437,\"video_duration\":47000,\"audio_codec\":\"aac\",\"audio_bitrate\":56000,\"audio_duration\":48018,\"audio_channels\":2,\"rotate\":0,\"master_url\":\"http://sns-video-v14.xhscdn.com/stream/1/407/268/01ead9d3e75891d4010cb801a162e45a1c_268.mp4?sign=b9dd19d940cbd0e36d5064141b04846c&t=6aea3672\",\"backup_urls\":[\"http://sns-bak-v11.xhscdn.com/stream/1/407/268/01ead9d3e75891d4010cb801a162e45a1c_268.mp4\",\"http://sns-bak-v10.xhscdn.com/stream/1/407/268/01ead9d3e75891d4010cb801a162e45a1c_268.mp4\"],\"hdr_type\":0,\"vmaf\":-1.0,\"psnr\":0.0,\"ssim\":0.0,\"weight\":70,\"quality_type\":\"HD\",\"sr\":0,\"opaque1\":{\"pcdn_302_flag\":\"false\",\"didLoudnorm\":\"false\",\"pcdn_supplier\":\"\",\"encode_stream\":\"0\"}}],\"EF6\":[],\"EF5\":[{\"stream_type\":520,\"stream_desc\":\"WEB_520\",\"default_stream\":0,\"format\":\"mp4\",\"width\":720,\"height\":960,\"duration\":48019,\"size\":768951,\"volume\":0.0,\"avg_bitrate\":128107,\"fps\":1,\"video_codec\":\"EF5\",\"video_bitrate\":31583,\"video_duration\":47000,\"audio_codec\":\"aac\",\"audio_bitrate\":96000,\"audio_duration\":48018,\"audio_channels\":2,\"rotate\":0,\"master_url\":\"http://sns-video-v14.xhscdn.com/stream/79/407/520/01ead9d3e75891d44f0cb801a162e4737e_520.mp4?sign=248d5d280183c195dec2dd82ed804cd2&t=6aea3672\",\"backup_urls\":[\"http://sns-bak-v11.xhscdn.com/stream/79/407/520/01ead9d3e75891d44f0cb801a162e4737e_520.mp4\",\"http://sns-bak-v10.xhscdn.com/stream/79/407/520/01ead9d3e75891d44f0cb801a162e4737e_520.mp4\"],\"hdr_type\":0,\"vmaf\":-1.0,\"psnr\":45.53200149536133,\"ssim\":0.0,\"weight\":62,\"quality_type\":\"HD\",\"sr\":0,\"opaque1\":{\"pcdn_302_flag\":\"false\",\"didLoudnorm\":\"false\",\"pcdn_supplier\":\"\",\"encode_stream\":\"0\"}},{\"stream_type\":521,\"stream_desc\":\"WEB_521\",\"default_stream\":0,\"format\":\"mp4\",\"width\":1080,\"height\":1440,\"duration\":48019,\"size\":926962,\"volume\":0.0,\"avg_bitrate\":154432,\"fps\":1,\"video_codec\":\"EF5\",\"video_bitrate\":58478,\"video_duration\":47000,\"audio_codec\":\"aac\",\"audio_bitrate\":96000,\"audio_duration\":48018,\"audio_channels\":2,\"rotate\":0,\"master_url\":\"http://sns-video-v14.xhscdn.com/stream/1/407/521/01ead9d3e75891d4010cb801a162e48a0e_521.mp4?sign=4640061afd3ba136d937da79cce94ec2&t=6aea3672\",\"backup_urls\":[\"http://sns-bak-v11.xhscdn.com/stream/1/407/521/01ead9d3e75891d4010cb801a162e48a0e_521.mp4\",\"http://sns-bak-v10.xhscdn.com/stream/1/407/521/01ead9d3e75891d4010cb801a162e48a0e_521.mp4\"],\"hdr_type\":0,\"vmaf\":-1.0,\"psnr\":46.854000091552734,\"ssim\":0.0,\"weight\":62,\"quality_type\":\"HD\",\"sr\":0,\"opaque1\":{\"pcdn_302_flag\":\"false\",\"didLoudnorm\":\"false\",\"pcdn_supplier\":\"\",\"encode_stream\":\"0\"}},{\"stream_type\":522,\"stream_desc\":\"WEB_522\",\"default_stream\":0,\"format\":\"mp4\",\"width\":1440,\"height\":1920,\"duration\":48019,\"size\":1664849,\"volume\":0.0,\"avg_bitrate\":277365,\"fps\":1,\"video_codec\":\"EF5\",\"video_bitrate\":151385,\"video_duration\":47000,\"audio_codec\":\"aac\",\"audio_bitrate\":128000,\"audio_duration\":48018,\"audio_channels\":2,\"rotate\":0,\"master_url\":\"http://sns-video-v14.xhscdn.com/stream/79/407/522/01ead9d3e75891d44f0cb801a162e460c0_522.mp4?sign=18ed5e01cea9316b38bb20f1a6f6fe18&t=6aea3672\",\"backup_urls\":[\"http://sns-bak-v11.xhscdn.com/stream/79/407/522/01ead9d3e75891d44f0cb801a162e460c0_522.mp4\",\"http://sns-bak-v10.xhscdn.com/stream/79/407/522/01ead9d3e75891d44f0cb801a162e460c0_522.mp4\"],\"hdr_type\":0,\"vmaf\":-1.0,\"psnr\":50.520999908447266,\"ssim\":0.0,\"weight\":70,\"quality_type\":\"HD\",\"sr\":0,\"opaque1\":{\"pcdn_302_flag\":\"false\",\"didLoudnorm\":\"false\",\"pcdn_supplier\":\"\",\"encode_stream\":\"0\"}}],\"EF7\":[]},\"user_level\":0}",
+    "media": {
+      "videoId": 138162242730889680,
+      "video": {
+        "streamTypes": [
+          258,
+          520,
+          521,
+          268,
+          522
+        ],
+        "bizName": 407,
+        "bizId": "282277431401116994",
+        "duration": 49,
+        "hdrType": 0,
+        "drmType": 0
+      },
+      "stream": {
+        "EF6": [],
+        "EF5": [
+          {
+            "masterUrl": "http://sns-video-v14.xhscdn.com/stream/79/407/520/01ead9d3e75891d44f0cb801a162e4737e_520.mp4?sign=248d5d280183c195dec2dd82ed804cd2&t=6aea3672",
+            "weight": 62,
+            "height": 960,
+            "volume": 0,
+            "videoBitrate": 31583,
+            "audioBitrate": 96000,
+            "rotate": 0,
+            "hdrType": 0,
+            "vmaf": -1,
+            "psnr": 45.53200149536133,
+            "format": "mp4",
+            "duration": 48019,
+            "size": 768951,
+            "audioChannels": 2,
+            "backupUrls": [
+              "http://sns-bak-v11.xhscdn.com/stream/79/407/520/01ead9d3e75891d44f0cb801a162e4737e_520.mp4",
+              "http://sns-bak-v10.xhscdn.com/stream/79/407/520/01ead9d3e75891d44f0cb801a162e4737e_520.mp4"
+            ],
+            "streamType": 520,
+            "streamDesc": "WEB_520",
+            "defaultStream": 0,
+            "videoDuration": 47000,
+            "ssim": 0,
+            "qualityType": "HD",
+            "width": 720,
+            "avgBitrate": 128107,
+            "fps": 1,
+            "videoCodec": "EF5",
+            "audioCodec": "aac",
+            "audioDuration": 48018
+          },
+          {
+            "backupUrls": [
+              "http://sns-bak-v11.xhscdn.com/stream/1/407/521/01ead9d3e75891d4010cb801a162e48a0e_521.mp4",
+              "http://sns-bak-v10.xhscdn.com/stream/1/407/521/01ead9d3e75891d4010cb801a162e48a0e_521.mp4"
+            ],
+            "hdrType": 0,
+            "psnr": 46.854000091552734,
+            "volume": 0,
+            "avgBitrate": 154432,
+            "fps": 1,
+            "videoCodec": "EF5",
+            "videoDuration": 47000,
+            "audioCodec": "aac",
+            "masterUrl": "http://sns-video-v14.xhscdn.com/stream/1/407/521/01ead9d3e75891d4010cb801a162e48a0e_521.mp4?sign=4640061afd3ba136d937da79cce94ec2&t=6aea3672",
+            "ssim": 0,
+            "streamDesc": "WEB_521",
+            "defaultStream": 0,
+            "width": 1080,
+            "videoBitrate": 58478,
+            "rotate": 0,
+            "vmaf": -1,
+            "qualityType": "HD",
+            "streamType": 521,
+            "format": "mp4",
+            "size": 926962,
+            "audioDuration": 48018,
+            "audioChannels": 2,
+            "weight": 62,
+            "height": 1440,
+            "duration": 48019,
+            "audioBitrate": 96000
+          },
+          {
+            "videoCodec": "EF5",
+            "audioCodec": "aac",
+            "audioChannels": 2,
+            "hdrType": 0,
+            "vmaf": -1,
+            "weight": 70,
+            "streamDesc": "WEB_522",
+            "volume": 0,
+            "avgBitrate": 277365,
+            "videoDuration": 47000,
+            "masterUrl": "http://sns-video-v14.xhscdn.com/stream/79/407/522/01ead9d3e75891d44f0cb801a162e460c0_522.mp4?sign=18ed5e01cea9316b38bb20f1a6f6fe18&t=6aea3672",
+            "ssim": 0,
+            "defaultStream": 0,
+            "format": "mp4",
+            "width": 1440,
+            "height": 1920,
+            "size": 1664849,
+            "videoBitrate": 151385,
+            "psnr": 50.520999908447266,
+            "qualityType": "HD",
+            "streamType": 522,
+            "fps": 1,
+            "audioBitrate": 128000,
+            "audioDuration": 48018,
+            "rotate": 0,
+            "backupUrls": [
+              "http://sns-bak-v11.xhscdn.com/stream/79/407/522/01ead9d3e75891d44f0cb801a162e460c0_522.mp4",
+              "http://sns-bak-v10.xhscdn.com/stream/79/407/522/01ead9d3e75891d44f0cb801a162e460c0_522.mp4"
+            ],
+            "duration": 48019
+          }
+        ],
+        "EF7": [],
+        "EF4": [
+          {
+            "audioChannels": 2,
+            "psnr": 0,
+            "weight": 59,
+            "qualityType": "HD",
+            "streamDesc": "hd_258",
+            "size": 1610589,
+            "volume": 0,
+            "fps": 1,
+            "videoDuration": 47000,
+            "audioCodec": "aac",
+            "streamType": 258,
+            "defaultStream": 0,
+            "format": "mp4",
+            "duration": 48019,
+            "audioDuration": 48018,
+            "rotate": 0,
+            "height": 960,
+            "videoCodec": "EF4",
+            "audioBitrate": 56000,
+            "masterUrl": "http://sns-video-v14.xhscdn.com/stream/79/407/258/01ead9d3e75891d44f0cb801a162e45843_258.mp4?sign=cada544f5659afdf96ab278f74adf2ce&t=6aea3672",
+            "backupUrls": [
+              "http://sns-bak-v11.xhscdn.com/stream/79/407/258/01ead9d3e75891d44f0cb801a162e45843_258.mp4",
+              "http://sns-bak-v10.xhscdn.com/stream/79/407/258/01ead9d3e75891d44f0cb801a162e45843_258.mp4"
+            ],
+            "hdrType": 0,
+            "vmaf": -1,
+            "ssim": 0,
+            "width": 720,
+            "avgBitrate": 268325,
+            "videoBitrate": 215673
+          },
+          {
+            "ssim": 0,
+            "streamType": 268,
+            "streamDesc": "fhd_268",
+            "size": 1591226,
+            "volume": 0,
+            "fps": 1,
+            "videoCodec": "EF4",
+            "rotate": 0,
+            "masterUrl": "http://sns-video-v14.xhscdn.com/stream/1/407/268/01ead9d3e75891d4010cb801a162e45a1c_268.mp4?sign=b9dd19d940cbd0e36d5064141b04846c&t=6aea3672",
+            "format": "mp4",
+            "height": 1440,
+            "duration": 48019,
+            "videoBitrate": 212437,
+            "audioBitrate": 56000,
+            "audioDuration": 48018,
+            "backupUrls": [
+              "http://sns-bak-v11.xhscdn.com/stream/1/407/268/01ead9d3e75891d4010cb801a162e45a1c_268.mp4",
+              "http://sns-bak-v10.xhscdn.com/stream/1/407/268/01ead9d3e75891d4010cb801a162e45a1c_268.mp4"
+            ],
+            "hdrType": 0,
+            "avgBitrate": 265099,
+            "psnr": 0,
+            "weight": 70,
+            "qualityType": "HD",
+            "defaultStream": 0,
+            "width": 1080,
+            "videoDuration": 47000,
+            "audioCodec": "aac",
+            "audioChannels": 2,
+            "vmaf": -1
+          }
+        ]
+      }
+    },
+    "image": {
+      "thumbnailFileid": "frame/407/0/01ead9d3e75891d4001000000001a162e45996_0.webp"
+    }
+  },
+  "xsecToken": "ABqzZObHBAHbq7YrmyKVyFJZ13C1Ib5JensaWmroXKiu8="
+}

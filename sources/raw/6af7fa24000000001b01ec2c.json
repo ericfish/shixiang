@@ -1,0 +1,166 @@
+{
+  "xsecToken": "ABNULcltiNuZeoDymqG6Xbd8ahhdB3VqX_7ZVXq5dIEtg=",
+  "noteTranslation": {
+    "imageTransList": [
+      {
+        "imageIndex": 0,
+        "needTranslation": false
+      },
+      {
+        "imageIndex": 1,
+        "needTranslation": false
+      }
+    ],
+    "titleLanguage": "zh_cn",
+    "descLanguage": "zh_cn",
+    "titleTrans": "Future City, two pieces ✨",
+    "descTrans": "Maybe it's a Chinese-style city-state? Airships flying around, clouds drifting through the buildings ☁️🚢\n\n      ",
+    "tagsTrans": [
+      {
+        "type": "topic",
+        "id": "5cf6304a000000000f00caa3",
+        "name": "digitalart"
+      },
+      {
+        "id": "68eb6de60000000024002fc1",
+        "name": "flourishingaesthetics",
+        "type": "topic"
+      },
+      {
+        "type": "topic",
+        "id": "5be42d3bf77664000137ac84",
+        "name": "illustration"
+      },
+      {
+        "name": "digitaldreamseason",
+        "type": "topic",
+        "id": "686757010000000012018752"
+      },
+      {
+        "name": "futureartificialintelligenc...",
+        "type": "topic",
+        "id": "5f83535800000000010084ae"
+      },
+      {
+        "id": "6140e2fa000000000101f49a",
+        "name": "scifi",
+        "type": "topic"
+      },
+      {
+        "id": "6113790e0000000001007da4",
+        "name": "futureskycity",
+        "type": "topic"
+      }
+    ]
+  },
+  "title": "未来都市，两幅",
+  "desc": "可能是中式城邦，飞艇飞翔，云朵在城市间飘荡\n\t\n#数字艺术[话题]# #繁荣美学[话题]# #插画[话题]# #数字造梦季[话题]# #未来人工智能城市[话题]# #科学幻想[话题]# #未来天空之城[话题]#",
+  "user": {
+    "userId": "5f442695000000000101fad6",
+    "nickname": "涛声依旧",
+    "avatar": "https://sns-avatar-qc.rednotecdn.com/avatar/1040g2jo31cfn0ag90u005nq44qagbumm448vujo",
+    "xsecToken": "ABUTMYPhueuyqD3LcuFY6rQ6GzyEvrQjP1KZZUO1LLQA0="
+  },
+  "tagList": [
+    {
+      "id": "5cf6304a000000000f00caa3",
+      "name": "数字艺术",
+      "type": "topic"
+    },
+    {
+      "id": "68eb6de60000000024002fc1",
+      "name": "繁荣美学",
+      "type": "topic"
+    },
+    {
+      "id": "5be42d3bf77664000137ac84",
+      "name": "插画",
+      "type": "topic"
+    },
+    {
+      "id": "686757010000000012018752",
+      "name": "数字造梦季",
+      "type": "topic"
+    },
+    {
+      "name": "未来人工智能城市",
+      "type": "topic",
+      "id": "5f83535800000000010084ae"
+    },
+    {
+      "id": "6140e2fa000000000101f49a",
+      "name": "科学幻想",
+      "type": "topic"
+    },
+    {
+      "id": "6113790e0000000001007da4",
+      "name": "未来天空之城",
+      "type": "topic"
+    }
+  ],
+  "time": 1794636324000,
+  "noteStatement": "作者声明：含ai生成内容",
+  "imageList": [
+    {
+      "fileId": "spectrum/1040g0k0327hrfsc46e0g5nq44qagbumm3k1j07o",
+      "url": "",
+      "traceId": "",
+      "urlDefault": "http://sns-web-i10.rednotecdn.com/202611271124/f0d84c1c31a7a734299ea46164c629d4/spectrum/1040g0k0327hrfsc46e0g5nq44qagbumm3k1j07o!nd_dft_wlteh_webp_3",
+      "livePhoto": false,
+      "height": 1232,
+      "width": 928,
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-web-i10.rednotecdn.com/202611271124/3a0a01c7fe72fb004e2d38c71b53f842/spectrum/1040g0k0327hrfsc46e0g5nq44qagbumm3k1j07o!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-web-i10.rednotecdn.com/202611271124/f0d84c1c31a7a734299ea46164c629d4/spectrum/1040g0k0327hrfsc46e0g5nq44qagbumm3k1j07o!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "urlPre": "http://sns-web-i10.rednotecdn.com/202611271124/3a0a01c7fe72fb004e2d38c71b53f842/spectrum/1040g0k0327hrfsc46e0g5nq44qagbumm3k1j07o!nd_prv_wlteh_webp_3",
+      "stream": {}
+    },
+    {
+      "urlPre": "http://sns-web-i10.rednotecdn.com/202611271124/2635160db21c436ceff53853e9eae729/spectrum/1040g0k0327hrfsc46e005nq44qagbumm81hc8mg!nd_prv_wlteh_webp_3",
+      "livePhoto": false,
+      "url": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-web-i10.rednotecdn.com/202611271124/2635160db21c436ceff53853e9eae729/spectrum/1040g0k0327hrfsc46e005nq44qagbumm81hc8mg!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-web-i10.rednotecdn.com/202611271124/b2acd6780c81412c88940b839d51c5fa/spectrum/1040g0k0327hrfsc46e005nq44qagbumm81hc8mg!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "urlDefault": "http://sns-web-i10.rednotecdn.com/202611271124/b2acd6780c81412c88940b839d51c5fa/spectrum/1040g0k0327hrfsc46e005nq44qagbumm81hc8mg!nd_dft_wlteh_webp_3",
+      "stream": {},
+      "fileId": "spectrum/1040g0k0327hrfsc46e005nq44qagbumm81hc8mg",
+      "height": 1232,
+      "width": 928,
+      "traceId": ""
+    }
+  ],
+  "noteId": "6af7fa24000000001b01ec2c",
+  "interactInfo": {
+    "likedCount": "15",
+    "collected": false,
+    "collectedCount": "10",
+    "shareCount": "",
+    "liked": false,
+    "commentCount": "",
+    "followed": false,
+    "relation": "none",
+    "niceCount": ""
+  },
+  "atUserList": [],
+  "lastUpdateTime": 1794636325000,
+  "ipLocation": "美国",
+  "type": "normal",
+  "shareInfo": {
+    "unShare": false
+  }
+}

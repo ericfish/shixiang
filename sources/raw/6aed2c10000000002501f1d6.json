@@ -1,0 +1,140 @@
+{
+  "time": 1793928208000,
+  "lastUpdateTime": 1793928209000,
+  "ipLocation": "江苏",
+  "noteStatement": "作者声明：含ai生成内容",
+  "noteId": "6aed2c10000000002501f1d6",
+  "desc": "在MJ中调试了一个新的风格，后续只需要简单的人物提示词，就可以按照这个风格出图，还是挺方便的，这组图拿神雕侠侣来做个示例。\n直出图中，杨过的手臂问题比较大，最终效果图是经过GPT修正了的\n#AIGC[话题]# #ai[话题]# #AI新手村[话题]# #武侠[话题]#",
+  "user": {
+    "xsecToken": "ABVMOasTdZaKnD2GfwxEtRXw5eatb4i5Ky0_wcw32EmUg=",
+    "userId": "6788759a00000000080184f4",
+    "nickname": "见知造物",
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo3236llpd270005ps8emd2317ka5fvka0"
+  },
+  "imageList": [
+    {
+      "height": 1450,
+      "width": 1085,
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202611101514/031b5002637464cee805a5488cab6487/1040g2sg32779m7j7mi805ps8emd2317kqdtpgu0!nd_dft_wlteh_webp_3",
+      "stream": {},
+      "livePhoto": false,
+      "fileId": "1040g2sg32779m7j7mi805ps8emd2317kqdtpgu0",
+      "url": "",
+      "traceId": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202611101514/8ab4e0e581c17fd6299c065224b5af14/1040g2sg32779m7j7mi805ps8emd2317kqdtpgu0!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202611101514/031b5002637464cee805a5488cab6487/1040g2sg32779m7j7mi805ps8emd2317kqdtpgu0!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202611101514/8ab4e0e581c17fd6299c065224b5af14/1040g2sg32779m7j7mi805ps8emd2317kqdtpgu0!nd_prv_wlteh_webp_3"
+    },
+    {
+      "height": 2544,
+      "url": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202611101514/e6625d89d4d3b5141d3cfec7475f09a3/1040g2sg32779m7j7mi8g5ps8emd2317kr503hso!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202611101514/81f719a2e5b76e29ff2ad8becc757389/1040g2sg32779m7j7mi8g5ps8emd2317kr503hso!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "stream": {},
+      "livePhoto": false,
+      "fileId": "1040g2sg32779m7j7mi8g5ps8emd2317kr503hso",
+      "width": 1904,
+      "traceId": "",
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202611101514/e6625d89d4d3b5141d3cfec7475f09a3/1040g2sg32779m7j7mi8g5ps8emd2317kr503hso!nd_prv_wlteh_webp_3",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202611101514/81f719a2e5b76e29ff2ad8becc757389/1040g2sg32779m7j7mi8g5ps8emd2317kr503hso!nd_dft_wlteh_webp_3"
+    },
+    {
+      "traceId": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202611101514/1587778016929bb26db03e5748363afe/1040g2sg32779m7j7mi905ps8emd2317k2iac7bg!nd_prv_wlteh_webp_3"
+        },
+        {
+          "url": "http://sns-webpic-qc.xhscdn.com/202611101514/4680059df5ab98f3a153a7f0fa5201d6/1040g2sg32779m7j7mi905ps8emd2317k2iac7bg!nd_dft_wlteh_webp_3",
+          "imageScene": "WB_DFT"
+        }
+      ],
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202611101514/1587778016929bb26db03e5748363afe/1040g2sg32779m7j7mi905ps8emd2317k2iac7bg!nd_prv_wlteh_webp_3",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202611101514/4680059df5ab98f3a153a7f0fa5201d6/1040g2sg32779m7j7mi905ps8emd2317k2iac7bg!nd_dft_wlteh_webp_3",
+      "height": 1450,
+      "width": 1085,
+      "stream": {},
+      "livePhoto": false,
+      "fileId": "1040g2sg32779m7j7mi905ps8emd2317k2iac7bg",
+      "url": ""
+    },
+    {
+      "url": "",
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202611101514/8504268108328063fe95ea874714700b/1040g2sg32779m7j7mi9g5ps8emd2317k9564c4g!nd_prv_wlteh_webp_3",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202611101514/eb10cb15ae6de8befd29e241bdf2b23e/1040g2sg32779m7j7mi9g5ps8emd2317k9564c4g!nd_dft_wlteh_webp_3",
+      "fileId": "1040g2sg32779m7j7mi9g5ps8emd2317k9564c4g",
+      "height": 2544,
+      "traceId": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202611101514/8504268108328063fe95ea874714700b/1040g2sg32779m7j7mi9g5ps8emd2317k9564c4g!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202611101514/eb10cb15ae6de8befd29e241bdf2b23e/1040g2sg32779m7j7mi9g5ps8emd2317k9564c4g!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "stream": {},
+      "livePhoto": false,
+      "width": 1904
+    }
+  ],
+  "tagList": [
+    {
+      "name": "AIGC",
+      "type": "topic",
+      "id": "62b20313000000000101f2ce"
+    },
+    {
+      "id": "5c1c3c9a000000000a030af3",
+      "name": "ai",
+      "type": "topic"
+    },
+    {
+      "id": "63ed18c40000000001000a8d",
+      "name": "AI新手村",
+      "type": "topic"
+    },
+    {
+      "id": "5c78ffae000000000d00d32c",
+      "name": "武侠",
+      "type": "topic"
+    }
+  ],
+  "atUserList": [],
+  "shareInfo": {
+    "unShare": false
+  },
+  "type": "normal",
+  "title": "神雕侠侣—MJ中调试的新风格",
+  "interactInfo": {
+    "liked": false,
+    "likedCount": "36",
+    "collected": true,
+    "collectedCount": "15",
+    "shareCount": "",
+    "relation": "none",
+    "commentCount": "1",
+    "followed": false,
+    "niceCount": ""
+  },
+  "xsecToken": "AB2cIFTCcL_oP1zIjxtpf5Vc4lfElAxm-FvTG8xjZX4bA="
+}

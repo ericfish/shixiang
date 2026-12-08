@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "id": "6adc83d5000000003301e27c",
+  "platform": "xiaohongshu",
+  "source_url": "https://www.xiaohongshu.com/board/6ac51900000000000c03511b/6adc83d5000000003301e27c?xsec_token=ABOJrUzGh5qEcA-rgWUAuVRmgPBLMV3tCMEgcqkI06SS8=&xsec_source=",
+  "fetched_at": "2026-10-31T07:30:45.885Z",
+  "status": "downloaded",
+  "images": [
+    {
+      "id": "6adc83d5000000003301e27c-01",
+      "order": 1,
+      "source_file_id": "spectrum/1040g0k0326n181q746005n852d9k1q57vgrq05g",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202610311530/81ec6e9bad2a5755f1302829907db433/spectrum/1040g0k0326n181q746005n852d9k1q57vgrq05g!nd_dft_wlteh_webp_3",
+      "source_width": 1080,
+      "source_height": 1440,
+      "status": "downloaded",
+      "path": "assets/images/6adc83d5000000003301e27c/01.webp",
+      "content_type": "image/webp",
+      "bytes": 179750,
+      "sha256": "81c0bc875a865d4eb600fe323c0ccd2a736798a6be252acf359f00da9fbc33d9",
+      "thumbnail": "assets/thumbnails/6adc83d5000000003301e27c/01.jpg",
+      "width": 1080,
+      "height": 1440
+    }
+  ],
+  "prompt_ids": [
+    "012-colossal-lotus-lakeside-woman"
+  ],
+  "title": "极致的中式巨物美学Skill",
+  "description": "好看吗你们觉得？\n\t\nMinimalist wide photographic composition across a still pale-blue lake. A colossal lotus leaf enters from the upper right, its curved edge sweeping diagonally across the frame, leaving the left half open as uninterrupted water and sky. An adult Chinese woman with half-up black hair, wearing ivory hanfu with a sage sash, stands in profile on a low shoreline rock beneath the leaf's lowest point. Her upright figure echoes its hanging stem. The leaf extends beyond the frame, its veins thicker than her arm. Soft morning sidelight, waxy green texture, delicate fabric and restrained reflections. Photoreal fine-art photograph, quiet visual tension. --ar 16:9 --v 8.2 --raw --s 100 --no buildings, text, watermark, logo, anime, cartoon\n\t\nSkill放在下面↓\n\t\n#ai[话题]# #人工智能[话题]# #干货[话题]# #中国式审美[话题]# #意境[话题]##东方美学[话题]# #ai绘画[话题]# #skill[话题]# #东方艺术之美[话题]# #古人的审美有多绝[话题]#",
+  "author": {
+    "id": "5d051353000000001000e8a7",
+    "name": "惊云同学"
+  },
+  "source_tags": [
+    "ai",
+    "人工智能",
+    "干货",
+    "中国式审美",
+    "意境",
+    "东方美学",
+    "ai绘画",
+    "skill",
+    "东方艺术之美",
+    "古人的审美有多绝"
+  ],
+  "published_at": "2026-10-24T10:09:25.000Z",
+  "type": "video",
+  "resolved_url": "https://www.xiaohongshu.com/explore/6adc83d5000000003301e27c?xsec_token=ABOJrUzGh5qEcA-rgWUAuVRmgPBLMV3tCMEgcqkI06SS8%3D&xsec_source=pc_feed",
+  "curation_status": "reviewed"
+}

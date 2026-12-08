@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "6b030038000000002b03896b",
+  "platform": "xiaohongshu",
+  "source_url": "https://www.xiaohongshu.com/explore/6b030038000000002b03896b?xsec_token=ABeRmMFOmiEjZXpaA4nfEkavqGqtE1byumVHuC3_FnebA=&xsec_source=pc_user",
+  "fetched_at": "2026-11-27T03:23:41.022Z",
+  "status": "downloaded",
+  "images": [
+    {
+      "id": "6b030038000000002b03896b-01",
+      "order": 1,
+      "source_file_id": "spectrum/1040g34o327sjtgkvmg405p7dene09mhc0vd59ao",
+      "source_url": "http://sns-web-i10.rednotecdn.com/202611271123/ee1cc5d714d184b778bfe9f067d72d68/spectrum/1040g34o327sjtgkvmg405p7dene09mhc0vd59ao!nd_dft_wgth_webp_3",
+      "source_width": 1680,
+      "source_height": 720,
+      "status": "downloaded",
+      "path": "assets/images/6b030038000000002b03896b/01.webp",
+      "content_type": "image/webp",
+      "bytes": 72398,
+      "sha256": "8e97b60b57ab9156fe4c2f50b1b05bddc17ca1f743db797994a129c81e10c315",
+      "thumbnail": "assets/thumbnails/6b030038000000002b03896b/01.jpg",
+      "width": 1680,
+      "height": 720
+    },
+    {
+      "id": "6b030038000000002b03896b-02",
+      "order": 2,
+      "source_file_id": "spectrum/1040g34o327sjtgkvmg4g5p7dene09mhcac0acmg",
+      "source_url": "http://sns-web-i10.rednotecdn.com/202611271123/5dcdab5059e5e75e5b8098bb263513c6/spectrum/1040g34o327sjtgkvmg4g5p7dene09mhcac0acmg!nd_dft_wgth_webp_3",
+      "source_width": 1680,
+      "source_height": 720,
+      "status": "downloaded",
+      "path": "assets/images/6b030038000000002b03896b/02.webp",
+      "content_type": "image/webp",
+      "bytes": 131996,
+      "sha256": "8b7ea3d17c9ae43bccfbeb19aff0c821814a1c97f04c49779384fd5e018780a2",
+      "thumbnail": "assets/thumbnails/6b030038000000002b03896b/02.jpg",
+      "width": 1680,
+      "height": 720
+    },
+    {
+      "id": "6b030038000000002b03896b-03",
+      "order": 3,
+      "source_file_id": "spectrum/1040g34o327sjtgkvmg505p7dene09mhcnq187f0",
+      "source_url": "http://sns-web-i10.rednotecdn.com/202611271123/046e2d371b3b28afab53442bdb3c56d4/spectrum/1040g34o327sjtgkvmg505p7dene09mhcnq187f0!nd_dft_wgth_webp_3",
+      "source_width": 1680,
+      "source_height": 720,
+      "status": "downloaded",
+      "path": "assets/images/6b030038000000002b03896b/03.webp",
+      "content_type": "image/webp",
+      "bytes": 91052,
+      "sha256": "d341ff8e089afa7cdc053f0b919e4251b1e31fd1f38f21d9c4952c3f696abf1f",
+      "thumbnail": "assets/thumbnails/6b030038000000002b03896b/03.jpg",
+      "width": 1680,
+      "height": 720
+    },
+    {
+      "id": "6b030038000000002b03896b-04",
+      "order": 4,
+      "source_file_id": "spectrum/1040g34o327sjtgkvmg5g5p7dene09mhcavkhqqo",
+      "source_url": "http://sns-web-i10.rednotecdn.com/202611271123/ecbe95319dbec081393e5aed2370debd/spectrum/1040g34o327sjtgkvmg5g5p7dene09mhcavkhqqo!nd_dft_wgth_webp_3",
+      "source_width": 1680,
+      "source_height": 720,
+      "status": "downloaded",
+      "path": "assets/images/6b030038000000002b03896b/04.webp",
+      "content_type": "image/webp",
+      "bytes": 77298,
+      "sha256": "1092b6f9801f13e591580e156301e288e46375a635c630e975a8917069512ae8",
+      "thumbnail": "assets/thumbnails/6b030038000000002b03896b/04.jpg",
+      "width": 1680,
+      "height": 720
+    }
+  ],
+  "prompt_ids": [
+    "141-pastoral-megastructure-01",
+    "142-pastoral-megastructure-02",
+    "143-pastoral-megastructure-03",
+    "144-pastoral-megastructure-04"
+  ],
+  "title": "不做废土做田园｜当巨物建筑遇上吉卜力夏天",
+  "description": "同一组prompt跑了四张，想看看AI对\"巨物+自然\"这个命题能给出多少种解法。\n\t\n四张的共性很明确：白+红+蓝的配色、海岸线远景、前景草地人物比例尺。差异在建筑形态和视角——正面仰视最有压迫感，侧面悬浮那张最\"不合理\"但最有趣。\n​​#AI新生[话题]# ​​#Midjourney[话题]# ​​#概念设计[话题]# ​​  ​​#AI概念设计​[话题]#  #城市里的几何美学[话题]# #未来主义建筑[话题]#  #吉卜力[话题]# #一秒进入宫崎骏的童话世界[话题]#  #RED11月精选作者评选[话题]#",
+  "author": {
+    "id": "64ed75dc000000000100da2c",
+    "name": "LD_Lab"
+  },
+  "source_tags": [
+    "AI新生",
+    "Midjourney",
+    "概念设计",
+    "AI概念设计​",
+    "城市里的几何美学",
+    "未来主义建筑",
+    "吉卜力",
+    "一秒进入宫崎骏的童话世界",
+    "RED11月精选作者评选"
+  ],
+  "published_at": "2026-11-22T14:46:16.000Z",
+  "type": "normal",
+  "resolved_url": "https://www.rednote.com/discovery/item/6b030038000000002b03896b?xsec_token=ABeRmMFOmiEjZXpaA4nfEkavqGqtE1byumVHuC3_FnebA%3D&xsec_source=pc_feed",
+  "curation_status": "reviewed"
+}

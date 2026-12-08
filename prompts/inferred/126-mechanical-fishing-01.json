@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "126-mechanical-fishing-01",
+  "title": "罗盘鱼竿旁的短发钓客",
+  "platform": "Midjourney",
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "科幻与机械",
+    "古风叙事"
+  ],
+  "tags": [
+    "垂钓",
+    "圆形罗盘",
+    "青白长袍",
+    "芦苇"
+  ],
+  "series": "机械仙人垂钓",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "短黑发钓客穿青白宽袍坐在湖边，身后巨大圆盘、细杆和小太阳状装置交织在蓝天下。"
+    },
+    {
+      "section": "构图",
+      "text": "竖幅全身插画，人物斜坐于石沿，芦苇在近处交错，巨大圆盘位于头后上方，纤细鱼竿从右上穿过画面。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "天蓝与米白为主，青绿色机械与少量朱红内袖点色，细线描绘齿轮、竹竿和布褶，平涂水彩感东方机械幻想。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6b0430a60000000023011706",
+    "source_url": "https://www.xiaohongshu.com/explore/6b0430a60000000023011706?xsec_token=ABf76_LRg3WtoiFnNVo4pszSHQnV8gt8vyXDAR1hEwIyQ=&xsec_source=pc_user",
+    "image_ids": [
+      "6b0430a60000000023011706-01"
+    ],
+    "analysis_note": "已实际查看原帖第 1 张图片，核对主体和具体物件、景别构图、配色、光照及材料。短黑发钓客穿青白宽袍坐在湖边，身后巨大圆盘、细杆和小太阳状装置交织在蓝天下。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

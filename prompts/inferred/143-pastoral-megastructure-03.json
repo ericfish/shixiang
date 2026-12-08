@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "id": "143-pastoral-megastructure-03",
+  "title": "红圆标记的支脚高楼",
+  "platform": "Midjourney",
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "风景与建筑",
+    "科幻与机械",
+    "巨物与奇境",
+    "插画与风格"
+  ],
+  "tags": [
+    "外扩支脚",
+    "红色圆标",
+    "立方高楼",
+    "开阔天空"
+  ],
+  "series": "田园巨物建筑",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "白色立方楼被数条外扩的粗支脚托起，墙上有大红圆点、蓝色侧条和黑色细小窗口。"
+    },
+    {
+      "section": "构图",
+      "text": "宽银幕三分之二天空，主体偏中央，外扩斜脚在底部撑出稳定三角，右缘极小人物衬托高度。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "中蓝天空配粉白云与草绿前景，白墙用淡紫阴影分面，红色大圆与少量橘色结构作视觉焦点，明净的二维未来建筑画。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6b030038000000002b03896b",
+    "source_url": "https://www.xiaohongshu.com/explore/6b030038000000002b03896b?xsec_token=ABeRmMFOmiEjZXpaA4nfEkavqGqtE1byumVHuC3_FnebA=&xsec_source=pc_user",
+    "image_ids": [
+      "6b030038000000002b03896b-03"
+    ],
+    "analysis_note": "已实际查看原帖第 3 张图片，核对主体和具体物件、景别构图、配色、光照及材料。白色立方楼被数条外扩的粗支脚托起，墙上有大红圆点、蓝色侧条和黑色细小窗口。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

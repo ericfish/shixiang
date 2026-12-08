@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "id": "077-1c00fe97-scene-03",
+  "title": "像素小镇｜橘色日落",
+  "platform": null,
+  "language": "en",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "风景与建筑"
+  ],
+  "tags": [
+    "像素风",
+    "海边小镇",
+    "治愈游戏",
+    "骑行",
+    "水面倒影",
+    "日落",
+    "暖窗",
+    "橘粉天空"
+  ],
+  "positive_prompt": [
+    {
+      "section": "构图、主体与环境",
+      "text": "A quiet waterfront street at sunset, viewed across a dark reflective canal. The orange sun sits low over the sea at left, while stacked flower-covered houses and warm shop windows rise along the right. A tiny cyclist travels along the promenade. Frame the scene with dark tree leaves above and wooden dock silhouettes below; peach and lavender clouds reflect in the water."
+    },
+    {
+      "section": "媒介、色彩与光影",
+      "text": "Highly detailed 2D pixel-art environment with crisp small pixel clusters and layered side-view staging. Dense flowers, ivy, tiled roofs, shopfronts and everyday objects, clear water reflections and soft cloud shapes. Cozy life-simulation game concept art, peaceful lived-in atmosphere, no action combat. Vertical framing, with the waterside town in the middle and leafy foreground silhouettes."
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6ad0f902000000001c00fe97",
+    "source_url": "https://www.xiaohongshu.com/board/65a8aff20000000034024c67/6ad0f902000000001c00fe97?xsec_token=ABc2lQred1JoL7PhMcbMWW3T5vMlH7z_s9uLf5Gp35fFk=&xsec_source=pc_user",
+    "image_ids": [
+      "6ad0f902000000001c00fe97-03"
+    ],
+    "analysis_note": "基于已查看的源图分析主体、构图、配色、光照与材质；不是作者原词，未推断模型、seed 或隐藏参数。"
+  },
+  "editorial_notes": [
+    "图片反推提示词仅作为复用参考，不代表原图的实际生成过程。"
+  ],
+  "assembly": {
+    "full_prompt": "依次用换行连接 positive_prompt 中的 text；按需添加反向提示词与 parameters_raw。"
+  },
+  "series": "像素小镇｜骑车到日落"
+}

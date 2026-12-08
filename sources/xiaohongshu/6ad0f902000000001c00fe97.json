@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "id": "6ad0f902000000001c00fe97",
+  "platform": "xiaohongshu",
+  "source_url": "https://www.xiaohongshu.com/board/65a8aff20000000034024c67/6ad0f902000000001c00fe97?xsec_token=ABc2lQred1JoL7PhMcbMWW3T5vMlH7z_s9uLf5Gp35fFk=&xsec_source=pc_user",
+  "fetched_at": "2026-10-31T07:31:36.157Z",
+  "status": "downloaded",
+  "images": [
+    {
+      "id": "6ad0f902000000001c00fe97-01",
+      "order": 1,
+      "source_file_id": "notes_pre_post/1040g3k0326bmmq744a005nlbt9t08tri0vf54k0",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202610311531/32711cb7866398f76b5ae4674fe86190/notes_pre_post/1040g3k0326bmmq744a005nlbt9t08tri0vf54k0!nd_dft_wlteh_webp_3",
+      "source_width": 941,
+      "source_height": 1672,
+      "status": "downloaded",
+      "path": "assets/images/6ad0f902000000001c00fe97/01.webp",
+      "content_type": "image/webp",
+      "bytes": 340164,
+      "sha256": "4de93749a96a9a1bf58a02ac52a366af15a2ce51e3160c16a50a89dc9a75e2df",
+      "thumbnail": "assets/thumbnails/6ad0f902000000001c00fe97/01.jpg",
+      "width": 941,
+      "height": 1672
+    },
+    {
+      "id": "6ad0f902000000001c00fe97-02",
+      "order": 2,
+      "source_file_id": "notes_pre_post/1040g3k0326bmmq744a0g5nlbt9t08tri6mqssgo",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202610311531/22ef194566d11e56042f9989744dba5d/notes_pre_post/1040g3k0326bmmq744a0g5nlbt9t08tri6mqssgo!nd_dft_wlteh_webp_3",
+      "source_width": 941,
+      "source_height": 1672,
+      "status": "downloaded",
+      "path": "assets/images/6ad0f902000000001c00fe97/02.webp",
+      "content_type": "image/webp",
+      "bytes": 365416,
+      "sha256": "a203b3c689b1c2f2ec07c48cb4946fcb01b61b76c94861695d8aa7eaea5dcae8",
+      "thumbnail": "assets/thumbnails/6ad0f902000000001c00fe97/02.jpg",
+      "width": 941,
+      "height": 1672
+    },
+    {
+      "id": "6ad0f902000000001c00fe97-03",
+      "order": 3,
+      "source_file_id": "notes_pre_post/1040g3k0326bmmq744a105nlbt9t08trifnhsvqo",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202610311531/febfd649b2aecdef6159368fc677bcdf/notes_pre_post/1040g3k0326bmmq744a105nlbt9t08trifnhsvqo!nd_dft_wlteh_webp_3",
+      "source_width": 941,
+      "source_height": 1672,
+      "status": "downloaded",
+      "path": "assets/images/6ad0f902000000001c00fe97/03.webp",
+      "content_type": "image/webp",
+      "bytes": 303614,
+      "sha256": "dbf50cc767645b33f5e95b24f69beedf599ac23fbebd8d56c037e97415bc1950",
+      "thumbnail": "assets/thumbnails/6ad0f902000000001c00fe97/03.jpg",
+      "width": 941,
+      "height": 1672
+    },
+    {
+      "id": "6ad0f902000000001c00fe97-04",
+      "order": 4,
+      "source_file_id": "notes_pre_post/1040g3k0326bmmq744a1g5nlbt9t08triesg0o60",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202610311531/f88f4061ee95448a1fef1d6ecfb9e8b9/notes_pre_post/1040g3k0326bmmq744a1g5nlbt9t08triesg0o60!nd_dft_wlteh_webp_3",
+      "source_width": 941,
+      "source_height": 1672,
+      "status": "downloaded",
+      "path": "assets/images/6ad0f902000000001c00fe97/04.webp",
+      "content_type": "image/webp",
+      "bytes": 322580,
+      "sha256": "cbb44648474de8cae989428be3d98edf1bf3874c909c3dd42b3f60960f6ab3ee",
+      "thumbnail": "assets/thumbnails/6ad0f902000000001c00fe97/04.jpg",
+      "width": 941,
+      "height": 1672
+    }
+  ],
+  "prompt_ids": [
+    "075-1c00fe97-scene-01",
+    "076-1c00fe97-scene-02",
+    "077-1c00fe97-scene-03",
+    "078-1c00fe97-scene-04"
+  ],
+  "title": "想住进这个像素小镇，骑车到日落🚲",
+  "description": "不用打怪，不用赶任务，今天的安排就是骑着自行车，慢悠悠地逛到天黑。\n\t\n路过海边的咖啡店、爬满绿植的阳台，看火车从远处的桥上经过。骑累了就停下来，等海面一点点变成橘色。🌅\n\t\n把《王国：80年代》的骑行视角，和《SUMMERHOUSE》的悠闲街景放在一起，用 AI 做了这组像素小镇概念图。\n\t\n现在还只是图片，但已经想让小人骑起来了。\n没有目的地也没关系，下一段街景好看就行。\n\t\n#像素风[话题]# #像素小镇[话题]# #治愈系风景[话题]# #AI绘画[话题]# #游戏概念设计[话题]# #SUMMERHOUSE[话题]#",
+  "author": {
+    "id": "5eabea7a0000000001007772",
+    "name": "CoCo Wong"
+  },
+  "source_tags": [
+    "像素风",
+    "像素小镇",
+    "治愈系风景",
+    "AI绘画",
+    "游戏概念设计",
+    "SUMMERHOUSE"
+  ],
+  "published_at": "2026-10-15T16:02:10.000Z",
+  "type": "normal",
+  "resolved_url": "https://www.xiaohongshu.com/explore/6ad0f902000000001c00fe97?xsec_token=ABc2lQred1JoL7PhMcbMWW3T5vMlH7z_s9uLf5Gp35fFk%3D&xsec_source=pc_feed",
+  "curation_status": "reviewed"
+}

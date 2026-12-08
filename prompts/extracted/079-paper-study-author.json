@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "id": "079-paper-study-author",
+  "title": "案头理纸的东方女子",
+  "platform": "Midjourney",
+  "language": "en",
+  "category": "图像生成",
+  "categories": [
+    "古风叙事",
+    "摄影与光影"
+  ],
+  "tags": [
+    "宣纸",
+    "文房四宝",
+    "白玉兰",
+    "书斋"
+  ],
+  "series": "案头理纸",
+  "positive_prompt": [
+    {
+      "section": "主体与妆造",
+      "text": "a beautiful young East Asian woman, soft refined face, natural realistic skin, black hair tied into an elegant low bun, white magnolia hair ornament, delicate white jade earrings, wearing a simple ivory-white sleeveless Chinese halter dress"
+    },
+    {
+      "section": "动作与场景",
+      "text": "sitting at dark polished wooden desk, carefully arranging ink sticks, ink stone and blank rice paper before her, head slightly tilted as she sorts stationery, quiet focused expression, elegant restrained posture"
+    },
+    {
+      "section": "构图与配色",
+      "text": "symmetrical composition, refined oriental cinematic aesthetics, muted bamboo green, moss green, warm ivory, rice white, dark walnut, green-black shadows, soft natural skin tones, restrained saturation, soft contrast"
+    },
+    {
+      "section": "光线",
+      "text": "gentle window light, filtered daylight, subtle warm highlights against cool green surroundings"
+    },
+    {
+      "section": "材质与镜头",
+      "text": "realistic ink and paper texture, 50mm cinematic lens, moderate shallow depth of field, subtle film grain, photorealistic"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "post_attachment",
+    "post_id": "6ae459970000000025008b33",
+    "source_url": "https://www.xiaohongshu.com/explore/6ae459970000000025008b33?xsec_token=ABEg_wdeuacLYp3PMjoaXfKCd0UeSEC5s1vSJq8SQaoRU=&xsec_source=pc_user",
+    "image_ids": [
+      "6ae459970000000025008b33-01",
+      "6ae459970000000025008b33-02",
+      "6ae459970000000025008b33-03",
+      "6ae459970000000025008b33-04"
+    ],
+    "analysis_note": "逐字提取作者在帖子中公开附带的提示词文档。帖子未指定每张图的独立原词，标记为通用参考。",
+    "attachment_id": "7702379696397875154",
+    "attachment_url": "https://www.xiaohongshu.com/file/7702379696397875154?noteId=6ae459970000000025008b33&fileName=%E6%8F%90%E7%A4%BA%E8%AF%8D.docx&xsec_token=ABEg_wdeuacLYp3PMjoaXfKCd0UeSEC5s1vSJq8SQaoRU=&xsec_source=note_detail_file&preRoute=Explore&source=NoteCard",
+    "attachment_path": "sources/attachments/6ae459970000000025008b33.docx"
+  },
+  "original_prompt": "a beautiful young East Asian woman, soft refined face, natural realistic skin, black hair tied into an elegant low bun, white magnolia hair ornament, delicate white jade earrings, wearing a simple ivory-white sleeveless Chinese halter dress, sitting at dark polished wooden desk, carefully arranging ink sticks, ink stone and blank rice paper before her, head slightly tilted as she sorts stationery, quiet focused expression, elegant restrained posture, symmetrical composition, refined oriental cinematic aesthetics, muted bamboo green, moss green, warm ivory, rice white, dark walnut, green-black shadows, soft natural skin tones, restrained saturation, soft contrast, gentle window light, filtered daylight, subtle warm highlights against cool green surroundings, realistic ink and paper texture, 50mm cinematic lens, moderate shallow depth of field, subtle film grain, photorealistic"
+}

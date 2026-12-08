@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "008-desert-ruler-magnetic-assembly",
+  "title": "沙漠统治者｜磁力聚械",
+  "platform": null,
+  "language": "en",
+  "category": "图像生成",
+  "tags": ["AAA游戏角色肖像", "超写实CG", "北非沙漠统治者", "磁力操控", "机械装甲", "膝上构图", "光线追踪"],
+  "positive_prompt": [
+    {
+      "section": "风格、视角与构图",
+      "text": "Top-tier AAA game cinematic character portrait, hyper-realistic clean CG, eye-level knee-up composition, center-left figure and dominant effect on the right."
+    },
+    {
+      "section": "人物外貌与服装",
+      "text": "A middle-aged North African desert ruler with dark sun-weathered skin, a close beard and a wrapped sand-colored headcloth wears indigo robes beneath bronze mechanical armor."
+    },
+    {
+      "section": "手部动作与磁力特效",
+      "text": "His right hand reaches forward through a magnetic control gauntlet, assembling rusted machine fragments into one suspended ring above the dunes; his left hand rests at his side."
+    },
+    {
+      "section": "背景环境",
+      "text": "Background: half-buried colossal machinery and distant sandstone ridges."
+    },
+    {
+      "section": "光照与尘埃位置",
+      "text": "Warm desert sunlight shapes his face, cool electromagnetic light defines metal edges, dust remains behind the silhouette."
+    },
+    {
+      "section": "材质、渲染与姿态约束",
+      "text": "Natural skin, woven fabric, pitted bronze, ray-traced reflections, strong readable posture, all hands uncropped."
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "original_prompt": "Top-tier AAA game cinematic character portrait, hyper-realistic clean CG, eye-level knee-up\ncomposition, center-left figure and dominant effect on the right. A middle-aged North African\ndesert ruler with dark sun-weathered skin, a close beard and a wrapped sand-colored headcloth\nwears indigo robes beneath bronze mechanical armor. His right hand reaches forward through a\nmagnetic control gauntlet, assembling rusted machine fragments into one suspended ring above\nthe dunes; his left hand rests at his side. Background: half-buried colossal machinery and distant\nsandstone ridges. Warm desert sunlight shapes his face, cool electromagnetic light defines metal\nedges, dust remains behind the silhouette. Natural skin, woven fabric, pitted bronze, ray-traced\nreflections, strong readable posture, all hands uncropped.",
+  "editorial_notes": [
+    "用户未提供标题，中文标题为归档时添加的场景标签。",
+    "用户未指定生成平台，platform 记为 null，归入通用提示词目录。",
+    "original_prompt 保留英文原文与换行；结构化段落仅将原文换行合并为空格，未改写措辞。",
+    "用户未提供独立反向提示词或生成参数，分别记为 null、空对象与空字符串；正文中的 all hands uncropped 保留在原段落中。"
+  ],
+  "assembly": {
+    "full_prompt": "直接使用 original_prompt 可复制含原始换行的完整提示词；或按顺序以一个空格连接 positive_prompt 中的 text，得到合并换行后的版本。"
+  }
+}

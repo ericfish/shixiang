@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "id": "029-wuxia-10",
+  "title": "留白武侠｜碧崖石桥",
+  "platform": "Midjourney",
+  "language": "en",
+  "category": "图像生成",
+  "categories": [
+    "古风叙事",
+    "摄影与光影"
+  ],
+  "tags": [
+    "武侠",
+    "留白",
+    "胶片",
+    "青灰紫色调",
+    "碧崖石桥"
+  ],
+  "positive_prompt": [
+    {
+      "section": "图片中的英文提示词",
+      "text": "Wuxia film still, extreme wide shot of an ancient arched stone bridge over a deep misty gorge on a Taoist mountain, the young woman in pale green silk stands at the edge of the bridge looking down into the clouds, wind lifting her sleeves and hair, temple roofs and pines behind her, soft dawn light, palette of jade green, pale grey and white, 35mm film, the moment before the leap"
+    }
+  ],
+  "negative_prompt": "armor, saturated colors, cartoon, 3D render, text, watermark",
+  "parameters": {
+    "chaos": 3,
+    "aspect_ratio": "16:9",
+    "raw": true,
+    "profile": [
+      "ieuavlc"
+    ],
+    "stylize": 150,
+    "hd": true,
+    "version": "8.2",
+    "no": [
+      "armor",
+      "saturated colors",
+      "cartoon",
+      "3D render",
+      "text",
+      "watermark"
+    ]
+  },
+  "parameters_raw": "--no armor, saturated colors, cartoon, 3D render, text, watermark --chaos 3 --ar 16:9 --raw --profile ieuavlc --stylize 150 --hd --v 8.2",
+  "provenance": {
+    "type": "image_ocr",
+    "post_id": "6adb4e2d000000002c013999",
+    "source_url": "https://www.xiaohongshu.com/board/6ac51900000000000c03511b/6adb4e2d000000002c013999?xsec_token=AB2T_SFg-azmicIwdFdQWf71A9tcEHyhZYZWJx769pJ_k=&xsec_source=",
+    "image_ids": [
+      "6adb4e2d000000002c013999-11"
+    ],
+    "analysis_note": "从源图右栏英文提示词转录，合并换行并结合放大图校正 OCR 误识别；profile 经源图核对为 ieuavlc。原始 OCR 文本保存在 sources/ocr/。"
+  },
+  "editorial_notes": [
+    "作者原文与帖子快照保存在 sources/ 中，原始图片保存在 assets/images/ 中。"
+  ],
+  "assembly": {
+    "full_prompt": "依次用换行连接 positive_prompt 中的 text；按需添加反向提示词与 parameters_raw。"
+  },
+  "series": "留白武侠",
+  "original_prompt": "Wuxia film still, extreme wide shot of an ancient arched stone bridge over a deep misty gorge on a Taoist mountain, the young woman in pale green silk stands at the edge of the bridge looking down into the clouds, wind lifting her sleeves and hair, temple roofs and pines behind her, soft dawn light, palette of jade green, pale grey and white, 35mm film, the moment before the leap --no armor, saturated colors, cartoon, 3D render, text, watermark --chaos 3 --ar 16:9 --raw --profile ieuavlc --stylize 150 --hd --v 8.2"
+}

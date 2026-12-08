@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "121-eastern-epic-05",
+  "title": "洞中老虎的近景凝视",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "巨物与奇境",
+    "风景与建筑"
+  ],
+  "tags": [
+    "虎首特写",
+    "洞穴光束",
+    "巨兽",
+    "暖边光"
+  ],
+  "series": "东方史诗概念",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "虎首和宽阔肩背占据画面中央，受光毛缘与洞中暗岩相接，下沿保留原图字幕。"
+    },
+    {
+      "section": "构图",
+      "text": "横幅中近景，以虎首为中心，左右洞岩半遮身体，低处岩台压住画面底缘，让肩部与背景形成清楚剪影。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "暖黄顶光描亮额头和毛边，深褐、苔绿和石灰色分层，毛发以短而概括的笔触带出厚重感，二维动画电影静帧。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6b07d52a000000002501da7e",
+    "source_url": "https://www.xiaohongshu.com/explore/6b07d52a000000002501da7e?xsec_token=ABeCi87LFkQQ69oFY9zwUwUv_QMRTE8137QNxQDhfr4Sk=&xsec_source=pc_user",
+    "image_ids": [
+      "6b07d52a000000002501da7e-05"
+    ],
+    "analysis_note": "已实际查看原帖第 5 张图片，核对主体和具体物件、景别构图、配色、光照及材料。虎首和宽阔肩背占据画面中央，受光毛缘与洞中暗岩相接，下沿保留原图字幕。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

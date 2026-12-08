@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "158-cloud-cities-02",
+  "title": "瀑布环绕的高层空中城",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "风景与建筑",
+    "巨物与奇境",
+    "插画与风格"
+  ],
+  "tags": [
+    "空中都市",
+    "多层露台",
+    "高瀑",
+    "云雾"
+  ],
+  "series": "云上未来城邦",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "灰蓝高塔沿画面右侧密集上升，细桥和露台跨过深谷，多道白瀑从建筑边垂下。"
+    },
+    {
+      "section": "构图",
+      "text": "竖幅从高处侧看立体城市，右侧塔群近大远小地推向左上，拱桥在下方斜穿，雾气吞没谷底留下深度。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "冷银蓝建筑被少量暖橙窗灯和红色檐线点亮，日光在瀑布、栏杆和玻璃上形成细碎高光，极细致的科幻幻想城市画。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6af7fa24000000001b01ec2c",
+    "source_url": "https://www.xiaohongshu.com/explore/6af7fa24000000001b01ec2c?xsec_token=ABNULcltiNuZeoDymqG6Xbd8ahhdB3VqX_7ZVXq5dIEtg=&xsec_source=pc_user",
+    "image_ids": [
+      "6af7fa24000000001b01ec2c-02"
+    ],
+    "analysis_note": "已实际查看原帖第 2 张图片，核对主体和具体物件、景别构图、配色、光照及材料。灰蓝高塔沿画面右侧密集上升，细桥和露台跨过深谷，多道白瀑从建筑边垂下。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

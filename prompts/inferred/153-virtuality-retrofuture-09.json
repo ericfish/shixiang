@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "153-virtuality-retrofuture-09",
+  "title": "橘色舱门的结构拆解",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "科幻与机械",
+    "风景与建筑",
+    "插画与风格"
+  ],
+  "tags": [
+    "舱门模块",
+    "橘色门板",
+    "结构线稿",
+    "立梯"
+  ],
+  "series": "Virtuality复古未来场景",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "上半部三扇写有编号的橘色舱门配立梯和悬线，下半部画同一模块的平直线稿。"
+    },
+    {
+      "section": "构图",
+      "text": "米褐纸面上把三维正视模块置于上部，下方留出对应正投影线稿，末端以小人标示高度。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "橙黄门板、红褐外壳与蓝灰管线分材质，细线清楚表现锁扣、梯档和面板厚度，工业科幻美术设计拆解页。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6ae7e31b0000000026024363",
+    "source_url": "https://www.xiaohongshu.com/explore/6ae7e31b0000000026024363?xsec_token=ABe-gOGR6rz_t4f483WeP0CK1PYuuBsDftGHupTekAxyo=&xsec_source=pc_user",
+    "image_ids": [
+      "6ae7e31b0000000026024363-09"
+    ],
+    "analysis_note": "已实际查看原帖第 9 张图片，核对主体和具体物件、景别构图、配色、光照及材料。上半部三扇写有编号的橘色舱门配立梯和悬线，下半部画同一模块的平直线稿。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

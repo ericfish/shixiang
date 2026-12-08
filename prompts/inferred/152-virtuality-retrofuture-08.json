@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "152-virtuality-retrofuture-08",
+  "title": "暗红大厅里的悬线前台",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "科幻与机械",
+    "风景与建筑",
+    "插画与风格"
+  ],
+  "tags": [
+    "暗红大厅",
+    "垂落线缆",
+    "中央小人",
+    "空旷体量"
+  ],
+  "series": "Virtuality复古未来场景",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "巨大深红大厅中，中央远处的桌台与小人物几乎被空间吞没，多条线缆从天顶垂向桌面。"
+    },
+    {
+      "section": "构图",
+      "text": "宽幅完全对称的单点透视，把小桌台压在中心极远处，天花线缆和地上透视缝汇向同一点。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "深红壁面与黑色高顶呈低明度层次，少量冷白灯只照中央台面，地面微弱反射强化距离，压迫性的复古科幻建筑场景。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6ae7e31b0000000026024363",
+    "source_url": "https://www.xiaohongshu.com/explore/6ae7e31b0000000026024363?xsec_token=ABe-gOGR6rz_t4f483WeP0CK1PYuuBsDftGHupTekAxyo=&xsec_source=pc_user",
+    "image_ids": [
+      "6ae7e31b0000000026024363-08"
+    ],
+    "analysis_note": "已实际查看原帖第 8 张图片，核对主体和具体物件、景别构图、配色、光照及材料。巨大深红大厅中，中央远处的桌台与小人物几乎被空间吞没，多条线缆从天顶垂向桌面。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

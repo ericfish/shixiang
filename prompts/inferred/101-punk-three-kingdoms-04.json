@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "101-punk-three-kingdoms-04",
+  "title": "长翎骷髅重甲",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "平面与设计"
+  ],
+  "tags": [
+    "吕布",
+    "长翎",
+    "骷髅纹",
+    "全身海报"
+  ],
+  "series": "朋克三国",
+  "positive_prompt": [
+    {
+      "section": "主体与画面",
+      "text": "双长翎武将身披深色战甲，裙片上的白色骷髅和花纹在粉蓝背景中格外醒目。"
+    },
+    {
+      "section": "构图",
+      "text": "狭长海报中置全身武将，以弧形黑翎占住上部，裙甲和武器在画面下方散开，荧光粉大色块从背后切入。"
+    },
+    {
+      "section": "色彩、光影与质感",
+      "text": "钴蓝、艳粉、橙金与墨黑套印，粗线、细密花纹和骷髅贴饰营造街头朋克角色质感。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6ae344c400000000350309e1",
+    "source_url": "https://www.xiaohongshu.com/explore/6ae344c400000000350309e1?xsec_token=AB5p7wtgGgt0EpJZoh-pMFRF3LUcCfxSS-K6K2GJC5rw0=&xsec_source=pc_user",
+    "image_ids": [
+      "6ae344c400000000350309e1-04"
+    ],
+    "analysis_note": "已查看第 4 张原图。双长翎武将身披深色战甲，裙片上的白色骷髅和花纹在粉蓝背景中格外醒目。据可见的构图、光照、色彩和材质编写。"
+  }
+}

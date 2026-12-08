@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "159-cyber-wuxia-city-01",
+  "title": "空中宗门与霓虹街巷",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "风景与建筑",
+    "科幻与机械",
+    "古风叙事"
+  ],
+  "tags": [
+    "三景封面",
+    "空中宗门",
+    "霓虹街巷",
+    "钢架古殿"
+  ],
+  "series": "澄垓中州赛博武侠",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "三段宽幅拼图展示夜色高楼街区、钢架托起的古殿枢纽、湿地倒映灯牌的窄巷。"
+    },
+    {
+      "section": "构图",
+      "text": "竖向排三幅横画，夜景采用向高楼内收的透视，中段从远处看高架殿宇，末段让巷道引向青白亮处。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "铁灰与青蓝夜色衬橙黄店灯、红色招牌和湿路反光，中式屋檐、工业轮架与密集线缆清楚，写实电影感赛博武侠场景概念图。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6af51bce000000002b031f38",
+    "source_url": "https://www.xiaohongshu.com/explore/6af51bce000000002b031f38?xsec_token=AByTlgIflirYKuJLRu8h7R8NZKTn4mpAcyFS5ZzA3MdG4=&xsec_source=pc_user",
+    "image_ids": [
+      "6af51bce000000002b031f38-01"
+    ],
+    "analysis_note": "已实际查看原帖第 1 张图片，核对主体和具体物件、景别构图、配色、光照及材料。三段宽幅拼图展示夜色高楼街区、钢架托起的古殿枢纽、湿地倒映灯牌的窄巷。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

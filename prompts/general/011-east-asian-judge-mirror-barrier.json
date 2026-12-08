@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "011-east-asian-judge-mirror-barrier",
+  "title": "东亚审判官｜镜片屏障",
+  "platform": null,
+  "language": "en",
+  "category": "图像生成",
+  "tags": ["AAA游戏角色肖像", "超写实CG", "东亚审判官", "中性气质", "镜片屏障", "审判大厅", "膝上构图", "光线追踪"],
+  "positive_prompt": [
+    {
+      "section": "风格、视角与构图",
+      "text": "Top-tier AAA game cinematic character portrait, hyper-realistic clean CG, eye-level knee-up shot, center-left placement."
+    },
+    {
+      "section": "人物外貌、神态与服装",
+      "text": "A mature androgynous East Asian judge with slicked-back dark hair, sharp cheekbones and a restrained expression wears a structured black-and-ivory ceremonial coat."
+    },
+    {
+      "section": "手部动作与镜片屏障",
+      "text": "Their raised right hand rotates a small silver control ring, arranging mirror shards into one tall reflective barrier on the right; the left hand hangs naturally."
+    },
+    {
+      "section": "背景环境",
+      "text": "Background: a monumental tribunal hall with dark stone floors and fractured glass columns."
+    },
+    {
+      "section": "光照与倒影约束",
+      "text": "Warm overhead light models the face, cool reflected light separates the coat, no repeated faces in the shards."
+    },
+    {
+      "section": "材质、渲染与形态约束",
+      "text": "Realistic skin, tailored fabric and coherent mirror reflections, ray tracing, clean silhouette, one controlled formation rather than chaotic debris."
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "original_prompt": "Top-tier AAA game cinematic character portrait, hyper-realistic clean CG, eye-level knee-up shot,\ncenter-left placement. A mature androgynous East Asian judge with slicked-back dark hair, sharp\ncheekbones and a restrained expression wears a structured black-and-ivory ceremonial coat.\nTheir raised right hand rotates a small silver control ring, arranging mirror shards into one tall\nreflective barrier on the right; the left hand hangs naturally. Background: a monumental tribunal\nhall with dark stone floors and fractured glass columns. Warm overhead light models the face,\ncool reflected light separates the coat, no repeated faces in the shards. Realistic skin, tailored\nfabric and coherent mirror reflections, ray tracing, clean silhouette, one controlled formation\nrather than chaotic debris.",
+  "editorial_notes": [
+    "用户未提供标题，中文标题为归档时添加的场景标签。",
+    "用户未指定生成平台，platform 记为 null，归入通用提示词目录。",
+    "original_prompt 保留英文原文与换行；结构化段落仅将原文换行合并为空格，未改写措辞。",
+    "保留原文 androgynous 与 Their 表述，未补充人物性别设定。",
+    "用户未提供独立反向提示词或生成参数，分别记为 null、空对象与空字符串；镜片中不重复出现面孔及单一受控构型的要求保留在正文中。"
+  ],
+  "assembly": {
+    "full_prompt": "直接使用 original_prompt 可复制含原始换行的完整提示词；或按顺序以一个空格连接 positive_prompt 中的 text，得到合并换行后的版本。"
+  }
+}

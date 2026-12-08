@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "150-virtuality-retrofuture-06",
+  "title": "厚壳绿屏电脑特写",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "科幻与机械",
+    "风景与建筑",
+    "插画与风格"
+  ],
+  "tags": [
+    "CRT电脑",
+    "一体键盘",
+    "双球台灯",
+    "黄百叶"
+  ],
+  "series": "Virtuality复古未来场景",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "老式厚显示器连着一体式键盘，绿屏照着桌沿，旁边双球台灯与黄色百叶透出暖光。"
+    },
+    {
+      "section": "构图",
+      "text": "横幅桌面近景，显示器在左侧占主导，右后灯与百叶形成较细背景，桌面水平线在下部托住设备。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "绿色自发屏幕和暖黄色台灯相互映照，米灰旧塑料、键帽、木台纹与线缆保留磨损，细腻手绘写实的怀旧科幻静物。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6ae7e31b0000000026024363",
+    "source_url": "https://www.xiaohongshu.com/explore/6ae7e31b0000000026024363?xsec_token=ABe-gOGR6rz_t4f483WeP0CK1PYuuBsDftGHupTekAxyo=&xsec_source=pc_user",
+    "image_ids": [
+      "6ae7e31b0000000026024363-06"
+    ],
+    "analysis_note": "已实际查看原帖第 6 张图片，核对主体和具体物件、景别构图、配色、光照及材料。老式厚显示器连着一体式键盘，绿屏照着桌沿，旁边双球台灯与黄色百叶透出暖光。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "id": "012-colossal-lotus-lakeside-woman",
+  "title": "巨荷之下｜湖畔汉服女子",
+  "series": "中式巨物美学",
+  "source_heading": "# 中式巨物美学",
+  "platform": "Midjourney",
+  "language": "en",
+  "category": "图像生成",
+  "tags": ["中式巨物美学", "巨型荷叶", "湖畔汉服女子", "极简构图", "横向留白", "尺度对比", "艺术摄影"],
+  "positive_prompt": [
+    {
+      "section": "场景与构图风格",
+      "text": "Minimalist wide photographic composition across a still pale-blue lake."
+    },
+    {
+      "section": "巨型荷叶、画面动线与留白",
+      "text": "A colossal lotus leaf enters from the upper right, its curved edge sweeping diagonally across the frame, leaving the left half open as uninterrupted water and sky."
+    },
+    {
+      "section": "人物外貌、服装与位置",
+      "text": "An adult Chinese woman with half-up black hair, wearing ivory hanfu with a sage sash, stands in profile on a low shoreline rock beneath the leaf's lowest point."
+    },
+    {
+      "section": "形态呼应与尺度对比",
+      "text": "Her upright figure echoes its hanging stem. The leaf extends beyond the frame, its veins thicker than her arm."
+    },
+    {
+      "section": "光照、材质与倒影",
+      "text": "Soft morning sidelight, waxy green texture, delicate fabric and restrained reflections."
+    },
+    {
+      "section": "写实风格与氛围",
+      "text": "Photoreal fine-art photograph, quiet visual tension."
+    }
+  ],
+  "negative_prompt": "buildings, text, watermark, logo, anime, cartoon",
+  "parameters": {
+    "aspect_ratio": "16:9",
+    "version": "8.2",
+    "raw": true,
+    "stylize": 100,
+    "no": ["buildings", "text", "watermark", "logo", "anime", "cartoon"]
+  },
+  "parameters_raw": "--ar 16:9 --v 8.2 --raw --s 100 --no buildings, text, watermark, logo, anime, cartoon",
+  "original_prompt": "Minimalist wide photographic composition across a still pale-blue lake. A colossal lotus leaf enters from the upper right, its curved edge sweeping diagonally across the frame, leaving the left half open as uninterrupted water and sky. An adult Chinese woman with half-up black hair, wearing ivory hanfu with a sage sash, stands in profile on a low shoreline rock beneath the leaf's lowest point. Her upright figure echoes its hanging stem. The leaf extends beyond the frame, its veins thicker than her arm. Soft morning sidelight, waxy green texture, delicate fabric and restrained reflections. Photoreal fine-art photograph, quiet visual tension. --ar 16:9 --v 8.2 --raw --s 100 --no buildings, text, watermark, logo, anime, cartoon",
+  "editorial_notes": [
+    "系列名称与 source_heading 来自用户提供的标题，条目标题为归档时添加的场景标签。",
+    "根据提示词末尾的参数格式归入 Midjourney 类别。",
+    "正文按画面要素拆分，完整保留英文原文与参数写法。",
+    "negative_prompt 提取自原文 --no 参数，同时以列表形式记录在 parameters.no 中。",
+    "原文 --s 在结构化参数中记为 stylize，parameters_raw 保留 --s 写法。",
+    "模型版本与参数按原文记录，未验证其对具体平台版本的适用性。"
+  ],
+  "assembly": {
+    "full_prompt": "直接使用 original_prompt 可复制完整原始提示词；或按顺序以一个空格连接 positive_prompt 中的 text，再添加一个空格与 parameters_raw。parameters_raw 已包含 --no，不重复追加 negative_prompt。"
+  }
+}

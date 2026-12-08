@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "160-cyber-wuxia-city-02",
+  "title": "巨轮钢架上的城阙枢纽",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "风景与建筑",
+    "科幻与机械",
+    "古风叙事"
+  ],
+  "tags": [
+    "古殿枢纽",
+    "巨型轮架",
+    "空桥",
+    "垂直城邦"
+  ],
+  "series": "澄垓中州赛博武侠",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "巨大轮形支架和立柱托住古代殿宇，轨道与空桥连向两边，密集楼群缩在下方。"
+    },
+    {
+      "section": "构图",
+      "text": "超宽全景稍仰视，主建筑偏右且横跨中上部，高架交通线向两端延伸，底下以密集小楼和人群指示尺度。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "蓝灰暮光中点亮青色屏幕和暖黄檐灯，旧铜、钢梁、瓦顶和玻璃分材质表现，细密的东方未来城市设定画。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6af51bce000000002b031f38",
+    "source_url": "https://www.xiaohongshu.com/explore/6af51bce000000002b031f38?xsec_token=AByTlgIflirYKuJLRu8h7R8NZKTn4mpAcyFS5ZzA3MdG4=&xsec_source=pc_user",
+    "image_ids": [
+      "6af51bce000000002b031f38-02"
+    ],
+    "analysis_note": "已实际查看原帖第 2 张图片，核对主体和具体物件、景别构图、配色、光照及材料。巨大轮形支架和立柱托住古代殿宇，轨道与空桥连向两边，密集楼群缩在下方。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

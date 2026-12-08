@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "015-garden-study-ink-mishap",
+  "title": "书斋逸趣｜落墨相嗔",
+  "platform": null,
+  "language": "en",
+  "category": "图像生成",
+  "tags": ["真人电影摄影", "园林书斋", "文人双人像", "落墨趣事", "日常互动", "春日侧光", "50mm镜头"],
+  "positive_prompt": [
+    {
+      "section": "风格、场景与人物",
+      "text": "Live-action cinematic photography, two adult Chinese scholars at a broad wooden desk in a garden study."
+    },
+    {
+      "section": "服饰、动作与情节",
+      "text": "A woman in pale gray-green with a jade pin holds her brush above a fresh ink drop outside the intended line; a man in muted blue leans closer, trying unsuccessfully to suppress a smile."
+    },
+    {
+      "section": "神态与互动",
+      "text": "She looks at him with mock reproach, both relaxed rather than posed."
+    },
+    {
+      "section": "纸面内容要求",
+      "text": "The paper contains incidental brush marks, no readable text required."
+    },
+    {
+      "section": "前中后景层次",
+      "text": "Foreground inkstone, middle-ground faces and hands, bamboo shadows beyond a window."
+    },
+    {
+      "section": "光照、材质、色调与镜头",
+      "text": "Soft spring side light, realistic skin, paper and ink, low-saturation ivory and green-blue tones, cinematic medium-wide two-shot, 50mm lens."
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "original_prompt": "Live-action cinematic photography, two adult Chinese scholars at a broad wooden desk in a\ngarden study. A woman in pale gray-green with a jade pin holds her brush above a fresh ink drop\noutside the intended line; a man in muted blue leans closer, trying unsuccessfully to suppress a\nsmile. She looks at him with mock reproach, both relaxed rather than posed. The paper contains\nincidental brush marks, no readable text required. Foreground inkstone, middle-ground faces and\nhands, bamboo shadows beyond a window. Soft spring side light, realistic skin, paper and ink,\nlow-saturation ivory and green-blue tones, cinematic medium-wide two-shot, 50mm lens.",
+  "editorial_notes": [
+    "用户未提供标题，中文标题为归档时添加的场景标签。",
+    "用户未指定生成平台，platform 记为 null，归入通用提示词目录。",
+    "original_prompt 保留英文原文与换行；结构化段落仅将原文换行合并为空格，未改写措辞。",
+    "用户未提供独立反向提示词或生成参数，分别记为 null、空对象与空字符串；纸面无需可读文字的要求保留在正文中。"
+  ],
+  "assembly": {
+    "full_prompt": "直接使用 original_prompt 可复制含原始换行的完整提示词；或按顺序以一个空格连接 positive_prompt 中的 text，得到合并换行后的版本。"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "id": "174-historical-model-sheets-05",
+  "title": "青裙管家女子设定板",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "平面与设计",
+    "古风叙事"
+  ],
+  "tags": [
+    "管家女子",
+    "围裙",
+    "菜篮",
+    "缝补",
+    "家务账本"
+  ],
+  "series": "古装动画美术设定",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "丰满中年女子穿青绿裙和米白围裙，展示家务、采买、端膳、缝补动作，附篮子与家务账本。"
+    },
+    {
+      "section": "构图",
+      "text": "竖版上部三视图保持同一人物体型，中部五种日常动作，下部多种表情靠左，菜篮、扇子、账本、布料和收纳箱靠右。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "青绿与暖米白为主，少量赭红和灰褐配旧纸背景，圆润线条与细腻淡彩表现棉布、竹篮、皮肤和发髻。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6af42f4c000000002b036e33",
+    "source_url": "https://www.xiaohongshu.com/explore/6af42f4c000000002b036e33?xsec_token=ABeIZyNtHbMTMn2WgQdCMR5llybhGO9J4aPYhKj22-aJM=&xsec_source=pc_user",
+    "image_ids": [
+      "6af42f4c000000002b036e33-05"
+    ],
+    "analysis_note": "已实际查看原帖第 5 张图片，核对主体和具体物件、景别构图、配色、光照及材料。丰满中年女子穿青绿裙和米白围裙，展示家务、采买、端膳、缝补动作，附篮子与家务账本。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

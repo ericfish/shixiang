@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "151-virtuality-retrofuture-07",
+  "title": "红地毯上的极简企业前台",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "科幻与机械",
+    "风景与建筑",
+    "插画与风格"
+  ],
+  "tags": [
+    "企业前台",
+    "红色地面",
+    "对称大厅",
+    "浅色墙面"
+  ],
+  "series": "Virtuality复古未来场景",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "大片红色地面上，一条长接待台靠浅色后墙，红衣接待者、植物和深色座椅以对称位置排开。"
+    },
+    {
+      "section": "构图",
+      "text": "超宽正面构图，前台是远处细窄水平线，空旷红地占下半幅，左右植物和两端座椅严格呼应。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "高亮奶白墙与饱和深红地板形成大面积对比，细少银色家具和小人物点明尺度，规整企业空间概念图。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6ae7e31b0000000026024363",
+    "source_url": "https://www.xiaohongshu.com/explore/6ae7e31b0000000026024363?xsec_token=ABe-gOGR6rz_t4f483WeP0CK1PYuuBsDftGHupTekAxyo=&xsec_source=pc_user",
+    "image_ids": [
+      "6ae7e31b0000000026024363-07"
+    ],
+    "analysis_note": "已实际查看原帖第 7 张图片，核对主体和具体物件、景别构图、配色、光照及材料。大片红色地面上，一条长接待台靠浅色后墙，红衣接待者、植物和深色座椅以对称位置排开。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

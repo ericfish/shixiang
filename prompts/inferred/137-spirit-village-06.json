@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "137-spirit-village-06",
+  "title": "日光榻榻米与银面老人",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "巨物与奇境",
+    "古风叙事"
+  ],
+  "tags": [
+    "榻榻米",
+    "格窗投影",
+    "水景祭台",
+    "银白面孔"
+  ],
+  "series": "神去村场景拼图",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "上格少年站在阳光条影中的空屋，中格为漂浮水景和对称巨型装饰，末格呈现帽檐下银白长脸。"
+    },
+    {
+      "section": "构图",
+      "text": "三格由宽松室内全景逐步切入水景，再以极近面部占满下格，视觉中心分别落在人、祭台和瞳孔上。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "草绿日光、青蓝水光与灰白脸部形成冷暖转折，木格细节、金属装饰和沟壑面纹清晰，保持动画戏剧光照。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6b045b14000000002500bc2b",
+    "source_url": "https://www.xiaohongshu.com/explore/6b045b14000000002500bc2b?xsec_token=ABf76_LRg3WtoiFnNVo4pszYvnJqk8ePfQBToC9W45TOo=&xsec_source=pc_user",
+    "image_ids": [
+      "6b045b14000000002500bc2b-06"
+    ],
+    "analysis_note": "已实际查看原帖第 6 张图片，核对主体和具体物件、景别构图、配色、光照及材料。上格少年站在阳光条影中的空屋，中格为漂浮水景和对称巨型装饰，末格呈现帽檐下银白长脸。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

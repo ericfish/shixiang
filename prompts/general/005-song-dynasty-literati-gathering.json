@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "id": "005-song-dynasty-literati-gathering",
+  "title": "宋代文人雅集群像",
+  "platform": null,
+  "language": "en",
+  "category": "图像生成",
+  "tags": ["宋代", "文人雅集", "八人群像", "园林庭院", "横向手卷构图", "艺术摄影", "中画幅", "45mm镜头"],
+  "positive_prompt": [
+    {
+      "section": "主体与场景",
+      "text": "A group portrait of eight Song Dynasty scholars and ladies at an elegant literati gathering in a garden courtyard,"
+    },
+    {
+      "section": "群像构图、活动与视线",
+      "text": "arranged in loose clusters like a horizontal handscroll, some pouring tea, some viewing a hanging scroll, one playing guqin, none looking at the camera,"
+    },
+    {
+      "section": "服饰、面料与配色",
+      "text": "wearing Song-style beizi and zhiduo robes in muted celadon, moon-white, pale ochre and tea-brown silk,"
+    },
+    {
+      "section": "陈设、景物与留白",
+      "text": "low wooden tables with Ru ware celadon cups, a single pine and Taihu rock, generous negative space,"
+    },
+    {
+      "section": "光照与色调",
+      "text": "soft overcast diffused light, low contrast, desaturated palette,"
+    },
+    {
+      "section": "镜头、视角与景深",
+      "text": "shot on medium format, 45mm lens, eye-level, shallow layered depth,"
+    },
+    {
+      "section": "氛围与风格",
+      "text": "quiet and restrained atmosphere, fine art photography"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "original_prompt": "A group portrait of eight Song Dynasty scholars and ladies at an elegant literati gathering in a garden courtyard, arranged in loose clusters like a horizontal handscroll, some pouring tea, some viewing a hanging scroll, one playing guqin, none looking at the camera, wearing Song-style beizi and zhiduo robes in muted celadon, moon-white, pale ochre and tea-brown silk, low wooden tables with Ru ware celadon cups, a single pine and Taihu rock, generous negative space, soft overcast diffused light, low contrast, desaturated palette, shot on medium format, 45mm lens, eye-level, shallow layered depth, quiet and restrained atmosphere, fine art photography",
+  "editorial_notes": [
+    "用户未提供标题，中文标题为归档时添加的场景标签。",
+    "用户未指定生成平台，platform 记为 null，归入通用提示词目录。",
+    "正文按画面要素拆分，保留英文原文、大小写与标点。",
+    "用户未提供反向提示词或独立生成参数，分别记为 null、空对象与空字符串；镜头和构图描述保留在正文中。"
+  ],
+  "assembly": {
+    "full_prompt": "直接使用 original_prompt 可复制完整原始提示词；或按顺序以一个空格连接 positive_prompt 中的 text。"
+  }
+}

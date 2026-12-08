@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "id": "6aed2c10000000002501f1d6",
+  "platform": "xiaohongshu",
+  "source_url": "https://www.xiaohongshu.com/explore/6aed2c10000000002501f1d6?xsec_token=AB2cIFTCcL_oP1zIjxtpf5Vc4lfElAxm-FvTG8xjZX4bA=&xsec_source=pc_user",
+  "fetched_at": "2026-11-10T07:14:06.653Z",
+  "status": "downloaded",
+  "images": [
+    {
+      "id": "6aed2c10000000002501f1d6-01",
+      "order": 1,
+      "source_file_id": "1040g2sg32779m7j7mi805ps8emd2317kqdtpgu0",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202611101514/031b5002637464cee805a5488cab6487/1040g2sg32779m7j7mi805ps8emd2317kqdtpgu0!nd_dft_wlteh_webp_3",
+      "source_width": 1085,
+      "source_height": 1450,
+      "status": "downloaded",
+      "path": "assets/images/6aed2c10000000002501f1d6/01.webp",
+      "content_type": "image/webp",
+      "bytes": 109274,
+      "sha256": "3c02b427b15ebae252970c7f856a5c1c29327bcd294fce90d774b14a5f2b7745",
+      "thumbnail": "assets/thumbnails/6aed2c10000000002501f1d6/01.jpg",
+      "width": 1080,
+      "height": 1443
+    },
+    {
+      "id": "6aed2c10000000002501f1d6-02",
+      "order": 2,
+      "source_file_id": "1040g2sg32779m7j7mi8g5ps8emd2317kr503hso",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202611101514/81f719a2e5b76e29ff2ad8becc757389/1040g2sg32779m7j7mi8g5ps8emd2317kr503hso!nd_dft_wlteh_webp_3",
+      "source_width": 1904,
+      "source_height": 2544,
+      "status": "downloaded",
+      "path": "assets/images/6aed2c10000000002501f1d6/02.webp",
+      "content_type": "image/webp",
+      "bytes": 109940,
+      "sha256": "fa6759c25244187faeec0e2be38629ca00145ef5ec9f2e0fc51cbb47209f45a5",
+      "thumbnail": "assets/thumbnails/6aed2c10000000002501f1d6/02.jpg",
+      "width": 1080,
+      "height": 1443
+    },
+    {
+      "id": "6aed2c10000000002501f1d6-03",
+      "order": 3,
+      "source_file_id": "1040g2sg32779m7j7mi905ps8emd2317k2iac7bg",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202611101514/4680059df5ab98f3a153a7f0fa5201d6/1040g2sg32779m7j7mi905ps8emd2317k2iac7bg!nd_dft_wlteh_webp_3",
+      "source_width": 1085,
+      "source_height": 1450,
+      "status": "downloaded",
+      "path": "assets/images/6aed2c10000000002501f1d6/03.webp",
+      "content_type": "image/webp",
+      "bytes": 131610,
+      "sha256": "ce64279e8f306f62d737622cef194d5cc3fe20574f5616709b903d714b53a233",
+      "thumbnail": "assets/thumbnails/6aed2c10000000002501f1d6/03.jpg",
+      "width": 1080,
+      "height": 1443
+    },
+    {
+      "id": "6aed2c10000000002501f1d6-04",
+      "order": 4,
+      "source_file_id": "1040g2sg32779m7j7mi9g5ps8emd2317k9564c4g",
+      "source_url": "http://sns-webpic-qc.xhscdn.com/202611101514/eb10cb15ae6de8befd29e241bdf2b23e/1040g2sg32779m7j7mi9g5ps8emd2317k9564c4g!nd_dft_wlteh_webp_3",
+      "source_width": 1904,
+      "source_height": 2544,
+      "status": "downloaded",
+      "path": "assets/images/6aed2c10000000002501f1d6/04.webp",
+      "content_type": "image/webp",
+      "bytes": 45250,
+      "sha256": "5a438b22be7e2b6168b42b8d5dfcae2bba14755d44f38aab300880bc1d105702",
+      "thumbnail": "assets/thumbnails/6aed2c10000000002501f1d6/04.jpg",
+      "width": 1080,
+      "height": 1443
+    }
+  ],
+  "prompt_ids": [
+    "104-condor-heroes-01",
+    "105-condor-heroes-02",
+    "106-condor-heroes-03",
+    "107-condor-heroes-04"
+  ],
+  "title": "神雕侠侣—MJ中调试的新风格",
+  "description": "在MJ中调试了一个新的风格，后续只需要简单的人物提示词，就可以按照这个风格出图，还是挺方便的，这组图拿神雕侠侣来做个示例。\n直出图中，杨过的手臂问题比较大，最终效果图是经过GPT修正了的\n#AIGC[话题]# #ai[话题]# #AI新手村[话题]# #武侠[话题]#",
+  "author": {
+    "id": "6788759a00000000080184f4",
+    "name": "见知造物"
+  },
+  "source_tags": [
+    "AIGC",
+    "ai",
+    "AI新手村",
+    "武侠"
+  ],
+  "published_at": "2026-11-06T01:23:28.000Z",
+  "type": "normal",
+  "resolved_url": "https://www.xiaohongshu.com/explore/6aed2c10000000002501f1d6?xsec_token=AB2cIFTCcL_oP1zIjxtpf5Vc4lfElAxm-FvTG8xjZX4bA%3D&xsec_source=pc_feed",
+  "curation_status": "reviewed"
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "id": "113-fengyi-wallpaper-06",
+  "title": "雾崖上独立朱衣人",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "古风叙事",
+    "巨物与奇境"
+  ],
+  "tags": [
+    "雾崖",
+    "朱衣",
+    "崖上庙宇",
+    "远近人物"
+  ],
+  "series": "风仪桌面壁纸",
+  "positive_prompt": [
+    {
+      "section": "主体与画面",
+      "text": "红衣人站在右侧高台上，左下有微小黑影，远处庙宇藏在陡壁与翻起的白雾之间。"
+    },
+    {
+      "section": "构图",
+      "text": "横幅把重岩压在右侧，左部腾出大量蓝灰雾海，以岩台上的朱衣人和更低处小剪影指示高度，远山楼阁隐没在云雾后。"
+    },
+    {
+      "section": "色彩、光影与质感",
+      "text": "使用蓝灰天光、苔绿岩面与单点朱红，以背光的冷白水汽衬粗糙岩壁、湿润苔藓和飘直的衣角。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6acec600000000000a0256a0",
+    "source_url": "https://www.xiaohongshu.com/explore/6acec600000000000a0256a0?xsec_token=ABV8cDqXw5HwZRdW8JbAwBjzGY21tm6hfKvnNham4k4W4=&xsec_source=pc_user",
+    "image_ids": [
+      "6acec600000000000a0256a0-06"
+    ],
+    "analysis_note": "已查看第 6 张原图。红衣人站在右侧高台上，左下有微小黑影，远处庙宇藏在陡壁与翻起的白雾之间。原帖将横幅内容转置为竖向上传，按横向阅读画面。据可见的构图、光照、色彩和材质编写。"
+  }
+}

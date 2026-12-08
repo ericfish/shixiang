@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "147-virtuality-retrofuture-03",
+  "title": "蓝光客房里的橙色床舱",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "科幻与机械",
+    "风景与建筑",
+    "插画与风格"
+  ],
+  "tags": [
+    "胶囊床",
+    "圆角墙柜",
+    "绿光门口",
+    "蓝橙对照"
+  ],
+  "series": "Virtuality复古未来场景",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "狭长客房左侧嵌橙色胶囊床，右侧是圆角墙柜和灯带，后方门边发出绿色小光。"
+    },
+    {
+      "section": "构图",
+      "text": "宽幅从低处望入狭窄房间，床舱和右墙对角围合，地上杂物及线材推向中心，后墙门框形成终点。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "床内暖橙柔光对比深蓝环境和一点绿色设备光，绒布、橡胶线、厚塑料与金属接缝可见，生活化复古科幻场景。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6ae7e31b0000000026024363",
+    "source_url": "https://www.xiaohongshu.com/explore/6ae7e31b0000000026024363?xsec_token=ABe-gOGR6rz_t4f483WeP0CK1PYuuBsDftGHupTekAxyo=&xsec_source=pc_user",
+    "image_ids": [
+      "6ae7e31b0000000026024363-03"
+    ],
+    "analysis_note": "已实际查看原帖第 3 张图片，核对主体和具体物件、景别构图、配色、光照及材料。狭长客房左侧嵌橙色胶囊床，右侧是圆角墙柜和灯带，后方门边发出绿色小光。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

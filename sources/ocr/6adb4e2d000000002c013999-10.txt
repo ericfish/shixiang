@@ -1,0 +1,10 @@
+ENGLISH PROMPT - MIDJOURNEY
+
+Wuxia film still, close quiet shot of a long sword lying ona dark
+wooden table beside a small celadon teacup, thin steam rising
+from the tea, the shadows of bamboo leaves from the window
+drifting slowly across the blade, no people, soft morning light,
+palette of jade green, dark wood and pale grey, 35mm film,
+stillness before departure --no people, saturated colors,
+floating props, text, watermark --chaos 3 --ar 16:9 --raw
+--profile ileuavie --stylize 150 --hd --v 8.2

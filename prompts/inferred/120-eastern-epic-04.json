@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "120-eastern-epic-04",
+  "title": "晴空下的草木高塔",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "巨物与奇境",
+    "风景与建筑"
+  ],
+  "tags": [
+    "废墟高塔",
+    "晴空白云",
+    "草木侵蚀",
+    "远景小人"
+  ],
+  "series": "东方史诗概念",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "废弃高塔被草木覆盖，立在绿色旷野与大团白云之间，右侧石阶通向入口。"
+    },
+    {
+      "section": "构图",
+      "text": "超宽横幅，把厚重的塔放在右侧三分点，左部留宽阔绿地和极小行者，外露石阶向建筑内部上升。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "深蓝天空、明亮白云和青绿植被形成清爽色块，塔身用冷灰石壁和斑驳绿苔区分，平涂加粗笔的东方场景概念画。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6b07d52a000000002501da7e",
+    "source_url": "https://www.xiaohongshu.com/explore/6b07d52a000000002501da7e?xsec_token=ABeCi87LFkQQ69oFY9zwUwUv_QMRTE8137QNxQDhfr4Sk=&xsec_source=pc_user",
+    "image_ids": [
+      "6b07d52a000000002501da7e-04"
+    ],
+    "analysis_note": "已实际查看原帖第 4 张图片，核对主体和具体物件、景别构图、配色、光照及材料。废弃高塔被草木覆盖，立在绿色旷野与大团白云之间，右侧石阶通向入口。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

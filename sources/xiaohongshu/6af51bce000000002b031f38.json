@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0",
+  "id": "6af51bce000000002b031f38",
+  "platform": "xiaohongshu",
+  "source_url": "https://www.xiaohongshu.com/explore/6af51bce000000002b031f38?xsec_token=AByTlgIflirYKuJLRu8h7R8NZKTn4mpAcyFS5ZzA3MdG4=&xsec_source=pc_user",
+  "fetched_at": "2026-11-27T03:25:11.557Z",
+  "status": "downloaded",
+  "images": [
+    {
+      "id": "6af51bce000000002b031f38-01",
+      "order": 1,
+      "source_file_id": "1040g008327f1q63r70005q1o06cmsfo5frp0l8g",
+      "source_url": "http://sns-web-i10.rednotecdn.com/202611271125/1c15661f3849094bf0183da5281bf3d5/1040g008327f1q63r70005q1o06cmsfo5frp0l8g!nd_dft_wlteh_webp_3",
+      "source_width": 1810,
+      "source_height": 2560,
+      "status": "downloaded",
+      "path": "assets/images/6af51bce000000002b031f38/01.webp",
+      "content_type": "image/webp",
+      "bytes": 356576,
+      "sha256": "8a0ba07a0af8696c737a8d05504ab6128103ea7f94a8366aea04c5abb37dce98",
+      "thumbnail": "assets/thumbnails/6af51bce000000002b031f38/01.jpg",
+      "width": 1080,
+      "height": 1528
+    },
+    {
+      "id": "6af51bce000000002b031f38-02",
+      "order": 2,
+      "source_file_id": "1040g008327f1q63r700g5q1o06cmsfo56tdj9i8",
+      "source_url": "http://sns-web-i10.rednotecdn.com/202611271125/a089b6008e117c7a1c777c81e1485418/1040g008327f1q63r700g5q1o06cmsfo56tdj9i8!nd_dft_wgth_webp_3",
+      "source_width": 2480,
+      "source_height": 1225,
+      "status": "downloaded",
+      "path": "assets/images/6af51bce000000002b031f38/02.webp",
+      "content_type": "image/webp",
+      "bytes": 422112,
+      "sha256": "fb0c471dfa3975755845d0c1b7194e83e8620e550b7012fe206febf1701f38e8",
+      "thumbnail": "assets/thumbnails/6af51bce000000002b031f38/02.jpg",
+      "width": 2186,
+      "height": 1080
+    },
+    {
+      "id": "6af51bce000000002b031f38-03",
+      "order": 3,
+      "source_file_id": "1040g008327f1q63r70105q1o06cmsfo5311e41o",
+      "source_url": "http://sns-web-i10.rednotecdn.com/202611271125/6ed37393523ffd8c81827cd7ccb898f9/1040g008327f1q63r70105q1o06cmsfo5311e41o!nd_dft_wgth_webp_3",
+      "source_width": 2480,
+      "source_height": 1225,
+      "status": "downloaded",
+      "path": "assets/images/6af51bce000000002b031f38/03.webp",
+      "content_type": "image/webp",
+      "bytes": 330036,
+      "sha256": "7b3be03ad7835bac974b42a8cff9774f3367a4d9b511bf349747996fe472ac91",
+      "thumbnail": "assets/thumbnails/6af51bce000000002b031f38/03.jpg",
+      "width": 2186,
+      "height": 1080
+    },
+    {
+      "id": "6af51bce000000002b031f38-04",
+      "order": 4,
+      "source_file_id": "1040g008327f1q63r701g5q1o06cmsfo5ufrjdho",
+      "source_url": "http://sns-web-i10.rednotecdn.com/202611271125/a390c25818b6a97645034f47192403c8/1040g008327f1q63r701g5q1o06cmsfo5ufrjdho!nd_dft_wgth_webp_3",
+      "source_width": 2480,
+      "source_height": 1225,
+      "status": "downloaded",
+      "path": "assets/images/6af51bce000000002b031f38/04.webp",
+      "content_type": "image/webp",
+      "bytes": 320096,
+      "sha256": "6b0236111ae08f35dc6d65f3561edf5d00047d970fca64cf9412a4acf39da884",
+      "thumbnail": "assets/thumbnails/6af51bce000000002b031f38/04.jpg",
+      "width": 2186,
+      "height": 1080
+    }
+  ],
+  "prompt_ids": [
+    "159-cyber-wuxia-city-01",
+    "160-cyber-wuxia-city-02",
+    "161-cyber-wuxia-city-03",
+    "162-cyber-wuxia-city-04"
+  ],
+  "title": "澄垓中州｜赛博武侠",
+  "description": "这里是中州腹地的核心城阙，古宗门的殿宇没有被时代推倒，而是被巨型钢架托举升空。\n无数宗门、义体商、江湖客沿着空中商道汇聚于此，高楼群之间，无数古殿据点星罗密布。\n古武传承与神经义体在此交易碰撞。\n飞檐之下不再只有侠客佩剑，还有义体管线与霓虹流光。\n#概念设计[话题]# #世界观设定[话题]# #赛博朋克[话题]# #澄垓[话题]# #我这行的AI路[话题]# #HOWTO[话题]##AICG[话题]# #赛博武侠[话题]##概念场景[话题]# #隅录概念设计[话题]#",
+  "author": {
+    "id": "68380199000000001b023f05",
+    "name": "隅录 | EdgeScribe"
+  },
+  "source_tags": [
+    "概念设计",
+    "世界观设定",
+    "赛博朋克",
+    "澄垓",
+    "我这行的AI路",
+    "HOWTO",
+    "AICG",
+    "赛博武侠",
+    "概念场景",
+    "隅录概念设计"
+  ],
+  "published_at": "2026-11-12T01:52:14.000Z",
+  "type": "normal",
+  "resolved_url": "https://www.rednote.com/discovery/item/6af51bce000000002b031f38?xsec_token=AByTlgIflirYKuJLRu8h7R8NZKTn4mpAcyFS5ZzA3MdG4%3D&xsec_source=pc_feed",
+  "curation_status": "reviewed"
+}

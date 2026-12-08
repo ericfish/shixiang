@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "139-spirit-village-08",
+  "title": "龙庭竹影与白狐",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "巨物与奇境",
+    "古风叙事"
+  ],
+  "tags": [
+    "白龙庭院",
+    "叶间眼睛",
+    "白狐",
+    "夜园"
+  ],
+  "series": "神去村场景拼图",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "上格白色龙首和林中亭台相连，中格一只大眼从绿叶间望出，下格白狐探入五彩夜园。"
+    },
+    {
+      "section": "构图",
+      "text": "竖向三格，上下格均用复杂庭院围合异兽，中格只截取眼睛与叶片造成偷窥视角，远近景形成强反差。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "以墨绿植被贯穿三格，银白龙狐、紫蓝夜光、朱红亭檐点亮细部，细腻发光边缘与浓密装饰纹理并置。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6b045b14000000002500bc2b",
+    "source_url": "https://www.xiaohongshu.com/explore/6b045b14000000002500bc2b?xsec_token=ABf76_LRg3WtoiFnNVo4pszYvnJqk8ePfQBToC9W45TOo=&xsec_source=pc_user",
+    "image_ids": [
+      "6b045b14000000002500bc2b-08"
+    ],
+    "analysis_note": "已实际查看原帖第 8 张图片，核对主体和具体物件、景别构图、配色、光照及材料。上格白色龙首和林中亭台相连，中格一只大眼从绿叶间望出，下格白狐探入五彩夜园。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

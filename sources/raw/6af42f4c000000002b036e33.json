@@ -1,0 +1,264 @@
+{
+  "xsecToken": "ABeIZyNtHbMTMn2WgQdCMR5llybhGO9J4aPYhKj22-aJM=",
+  "lastUpdateTime": 1794387789000,
+  "ipLocation": "日本",
+  "shareInfo": {
+    "unShare": false
+  },
+  "noteTranslation": {
+    "tagsTrans": [
+      {
+        "id": "61c81132000000000101fd0c",
+        "name": "aianimation",
+        "type": "topic"
+      },
+      {
+        "id": "67f07fad00000000130135da",
+        "name": "animationartdesign",
+        "type": "topic"
+      },
+      {
+        "id": "62b20313000000000101f2ce",
+        "name": "AIGC",
+        "type": "topic"
+      },
+      {
+        "name": "prompt",
+        "type": "topic",
+        "id": "634e919a0000000001006646"
+      }
+    ],
+    "imageTransList": [
+      {
+        "imageIndex": 0,
+        "needTranslation": true,
+        "translatedUrl": "https://sns-translate-i10.rednotecdn.com/image/translate/v4/en/result/spectrum_1040g34o327e4pid5mg705qn2usf18m016k943i0_5d61ed7c.jpg!1080jpg?ap=25&sc=H5_DTL&sign=877c805e7eb49ecac3b043742f655a38&t=6b08f84d"
+      },
+      {
+        "imageIndex": 1,
+        "needTranslation": false
+      },
+      {
+        "imageIndex": 2,
+        "needTranslation": false
+      },
+      {
+        "imageIndex": 3,
+        "needTranslation": true,
+        "translatedUrl": "https://sns-translate-i10.rednotecdn.com/cloudrender-translate/018a8ef6-d950-481b-8e58-b994bdb0ac87.jpg!1080jpg?ap=25&sc=H5_DTL&sign=352a11159c1b3e1f4c46d7e7c4601bf6&t=6b08f84d"
+      },
+      {
+        "needTranslation": true,
+        "translatedUrl": "https://sns-translate-i10.rednotecdn.com/cloudrender-translate/6368d597-5ccb-47a2-9d7a-300e899d261e.jpg!1080jpg?ap=25&sc=H5_DTL&sign=af8f28de1944d4b47ec5739bc37c4ff8&t=6b08f84d",
+        "imageIndex": 4
+      },
+      {
+        "imageIndex": 5,
+        "needTranslation": false
+      },
+      {
+        "imageIndex": 6,
+        "needTranslation": true,
+        "translatedUrl": "https://sns-translate-i10.rednotecdn.com/cloudrender-translate/f0e60fbd-f4ed-4bc8-ac46-24edd4df8d4d.jpg!1080jpg?ap=25&sc=H5_DTL&sign=3702fa79acee923e69f616591498f9fe&t=6b08f84d"
+      }
+    ],
+    "titleLanguage": "zh_cn",
+    "descLanguage": "zh_cn",
+    "titleTrans": "Ancient Costume Animation Character Designs ✨",
+    "descTrans": "     "
+  },
+  "noteId": "6af42f4c000000002b036e33",
+  "type": "normal",
+  "title": "古装动画人物设定图",
+  "user": {
+    "userId": "6ae2f71e0000000005005801",
+    "nickname": "BoBo",
+    "avatar": "https://sns-avatar-qc.rednotecdn.com/avatar/645b7e78731e07eb8ca3d81b.jpg",
+    "xsecToken": "ABd2FybsSyAkYG7T8Yk1YNr1Eff6jy2Wg6WlKIFOR4MHU="
+  },
+  "imageList": [
+    {
+      "height": 1448,
+      "width": 1086,
+      "url": "",
+      "traceId": "",
+      "livePhoto": false,
+      "fileId": "spectrum/1040g34o327e4pid5mg705qn2usf18m016k943i0",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-web-i10.rednotecdn.com/202611271126/726512b134956d78a07cefa7ca8a1f2d/spectrum/1040g34o327e4pid5mg705qn2usf18m016k943i0!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-web-i10.rednotecdn.com/202611271126/4103c5490bbc250b6be42b6b76fe32de/spectrum/1040g34o327e4pid5mg705qn2usf18m016k943i0!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "urlPre": "http://sns-web-i10.rednotecdn.com/202611271126/726512b134956d78a07cefa7ca8a1f2d/spectrum/1040g34o327e4pid5mg705qn2usf18m016k943i0!nd_prv_wlteh_webp_3",
+      "urlDefault": "http://sns-web-i10.rednotecdn.com/202611271126/4103c5490bbc250b6be42b6b76fe32de/spectrum/1040g34o327e4pid5mg705qn2usf18m016k943i0!nd_dft_wlteh_webp_3",
+      "stream": {}
+    },
+    {
+      "urlPre": "http://sns-web-i10.rednotecdn.com/202611271126/16a32bf1528dfca49a442244b6618ef4/spectrum/1040g34o327e4pid5mg7g5qn2usf18m01ret5amg!nd_prv_wlteh_webp_3",
+      "livePhoto": false,
+      "fileId": "spectrum/1040g34o327e4pid5mg7g5qn2usf18m01ret5amg",
+      "height": 1448,
+      "urlDefault": "http://sns-web-i10.rednotecdn.com/202611271126/4f271a87016fcbc45320ebd826ce531e/spectrum/1040g34o327e4pid5mg7g5qn2usf18m01ret5amg!nd_dft_wlteh_webp_3",
+      "stream": {},
+      "width": 1086,
+      "url": "",
+      "traceId": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-web-i10.rednotecdn.com/202611271126/16a32bf1528dfca49a442244b6618ef4/spectrum/1040g34o327e4pid5mg7g5qn2usf18m01ret5amg!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-web-i10.rednotecdn.com/202611271126/4f271a87016fcbc45320ebd826ce531e/spectrum/1040g34o327e4pid5mg7g5qn2usf18m01ret5amg!nd_dft_wlteh_webp_3"
+        }
+      ]
+    },
+    {
+      "fileId": "spectrum/1040g34o327e4pid5mg805qn2usf18m01vtqpteg",
+      "height": 1448,
+      "url": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-web-i10.rednotecdn.com/202611271126/fda09e1dd6ff9891255d9c07f57f675a/spectrum/1040g34o327e4pid5mg805qn2usf18m01vtqpteg!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-web-i10.rednotecdn.com/202611271126/9b3e86c9db0bcdf1170082eb3833236c/spectrum/1040g34o327e4pid5mg805qn2usf18m01vtqpteg!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "urlPre": "http://sns-web-i10.rednotecdn.com/202611271126/fda09e1dd6ff9891255d9c07f57f675a/spectrum/1040g34o327e4pid5mg805qn2usf18m01vtqpteg!nd_prv_wlteh_webp_3",
+      "stream": {},
+      "width": 1086,
+      "traceId": "",
+      "urlDefault": "http://sns-web-i10.rednotecdn.com/202611271126/9b3e86c9db0bcdf1170082eb3833236c/spectrum/1040g34o327e4pid5mg805qn2usf18m01vtqpteg!nd_dft_wlteh_webp_3",
+      "livePhoto": false
+    },
+    {
+      "height": 1448,
+      "width": 1086,
+      "traceId": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-web-i10.rednotecdn.com/202611271126/e8b2281b3b1e2b749ad8c6130fa27d1f/spectrum/1040g34o327e4pid5mg8g5qn2usf18m01eurjj6o!nd_prv_wlteh_webp_3"
+        },
+        {
+          "url": "http://sns-web-i10.rednotecdn.com/202611271126/0891885c09e5eb32a107e5af88348775/spectrum/1040g34o327e4pid5mg8g5qn2usf18m01eurjj6o!nd_dft_wlteh_webp_3",
+          "imageScene": "WB_DFT"
+        }
+      ],
+      "urlDefault": "http://sns-web-i10.rednotecdn.com/202611271126/0891885c09e5eb32a107e5af88348775/spectrum/1040g34o327e4pid5mg8g5qn2usf18m01eurjj6o!nd_dft_wlteh_webp_3",
+      "livePhoto": false,
+      "fileId": "spectrum/1040g34o327e4pid5mg8g5qn2usf18m01eurjj6o",
+      "url": "",
+      "urlPre": "http://sns-web-i10.rednotecdn.com/202611271126/e8b2281b3b1e2b749ad8c6130fa27d1f/spectrum/1040g34o327e4pid5mg8g5qn2usf18m01eurjj6o!nd_prv_wlteh_webp_3",
+      "stream": {}
+    },
+    {
+      "fileId": "spectrum/1040g34o327e4pid5mg905qn2usf18m013eemeng",
+      "height": 1448,
+      "width": 1086,
+      "traceId": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-web-i10.rednotecdn.com/202611271126/093506fe2d3e4fac7bbc0e74bb3fddca/spectrum/1040g34o327e4pid5mg905qn2usf18m013eemeng!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-web-i10.rednotecdn.com/202611271126/e91d826b063bea5a7af1394030119e61/spectrum/1040g34o327e4pid5mg905qn2usf18m013eemeng!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "urlPre": "http://sns-web-i10.rednotecdn.com/202611271126/093506fe2d3e4fac7bbc0e74bb3fddca/spectrum/1040g34o327e4pid5mg905qn2usf18m013eemeng!nd_prv_wlteh_webp_3",
+      "urlDefault": "http://sns-web-i10.rednotecdn.com/202611271126/e91d826b063bea5a7af1394030119e61/spectrum/1040g34o327e4pid5mg905qn2usf18m013eemeng!nd_dft_wlteh_webp_3",
+      "url": "",
+      "stream": {},
+      "livePhoto": false
+    },
+    {
+      "traceId": "",
+      "stream": {},
+      "fileId": "spectrum/1040g34o327e4pid5mg9g5qn2usf18m01781e9s0",
+      "height": 1448,
+      "width": 1086,
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-web-i10.rednotecdn.com/202611271126/a91c0a422ac6ca034c2bf0e325a7fe23/spectrum/1040g34o327e4pid5mg9g5qn2usf18m01781e9s0!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-web-i10.rednotecdn.com/202611271126/e7f565e2630d036714cc8440415d8b57/spectrum/1040g34o327e4pid5mg9g5qn2usf18m01781e9s0!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "urlPre": "http://sns-web-i10.rednotecdn.com/202611271126/a91c0a422ac6ca034c2bf0e325a7fe23/spectrum/1040g34o327e4pid5mg9g5qn2usf18m01781e9s0!nd_prv_wlteh_webp_3",
+      "urlDefault": "http://sns-web-i10.rednotecdn.com/202611271126/e7f565e2630d036714cc8440415d8b57/spectrum/1040g34o327e4pid5mg9g5qn2usf18m01781e9s0!nd_dft_wlteh_webp_3",
+      "livePhoto": false,
+      "url": ""
+    },
+    {
+      "width": 1086,
+      "url": "",
+      "traceId": "",
+      "urlPre": "http://sns-web-i10.rednotecdn.com/202611271126/bf904ca91e21352695f6b82b09a65b51/spectrum/1040g34o327e4pid5mga05qn2usf18m01m2qlca8!nd_prv_wlteh_webp_3",
+      "stream": {},
+      "livePhoto": false,
+      "fileId": "spectrum/1040g34o327e4pid5mga05qn2usf18m01m2qlca8",
+      "height": 1448,
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-web-i10.rednotecdn.com/202611271126/bf904ca91e21352695f6b82b09a65b51/spectrum/1040g34o327e4pid5mga05qn2usf18m01m2qlca8!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-web-i10.rednotecdn.com/202611271126/b65b31a35fba2480d9fef5520535402b/spectrum/1040g34o327e4pid5mga05qn2usf18m01m2qlca8!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "urlDefault": "http://sns-web-i10.rednotecdn.com/202611271126/b65b31a35fba2480d9fef5520535402b/spectrum/1040g34o327e4pid5mga05qn2usf18m01m2qlca8!nd_dft_wlteh_webp_3"
+    }
+  ],
+  "atUserList": [],
+  "desc": "#AI动画[话题]#  #动画美术设定[话题]# #AIGC[话题]#  #提示词[话题]#",
+  "interactInfo": {
+    "followed": false,
+    "collectedCount": "32",
+    "commentCount": "",
+    "relation": "none",
+    "niceCount": "",
+    "liked": false,
+    "likedCount": "32",
+    "collected": false,
+    "shareCount": "2"
+  },
+  "tagList": [
+    {
+      "id": "61c81132000000000101fd0c",
+      "name": "AI动画",
+      "type": "topic"
+    },
+    {
+      "id": "67f07fad00000000130135da",
+      "name": "动画美术设定",
+      "type": "topic"
+    },
+    {
+      "id": "62b20313000000000101f2ce",
+      "name": "AIGC",
+      "type": "topic"
+    },
+    {
+      "id": "634e919a0000000001006646",
+      "name": "提示词",
+      "type": "topic"
+    }
+  ],
+  "time": 1794428700000
+}

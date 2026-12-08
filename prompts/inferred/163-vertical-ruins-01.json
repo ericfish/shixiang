@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "id": "163-vertical-ruins-01",
+  "title": "垂直废城的生活剖面",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "风景与建筑",
+    "科幻与机械",
+    "插画与风格"
+  ],
+  "tags": [
+    "建筑剖面",
+    "垂直城市",
+    "密集房间",
+    "屋顶住宅",
+    "空桥"
+  ],
+  "series": "星际废墟纪元",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "高楼立面被剖成密集房间和工坊，旧楼墙、跨空钢桥、屋顶小楼与管线挤在同一竖幅。"
+    },
+    {
+      "section": "构图",
+      "text": "竖幅近正投影，把粗大楼柱与空中钢桥组成骨架，右半部密布大小房间，下方微小住户延伸到云层边缘，上方新住宅紧贴旧楼缝隙。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "米白纸感底色衬赭黄、暗绿、砖红和冷灰建筑，精细墨线勾出窗格、管道、花盆与室内陈设，拼贴式微缩废土城市插画。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6af3d628000000002a01e7eb",
+    "source_url": "https://www.xiaohongshu.com/explore/6af3d628000000002a01e7eb?xsec_token=ABeOMoHVgSord8mGfWVjAagvEUDQLnb6ze2nk_xzBofJM=&xsec_source=pc_user",
+    "image_ids": [
+      "6af3d628000000002a01e7eb-01"
+    ],
+    "analysis_note": "已实际查看原帖第 1 张图片，核对主体和具体物件、景别构图、配色、光照及材料。高楼立面被剖成密集房间和工坊，旧楼墙、跨空钢桥、屋顶小楼与管线挤在同一竖幅。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

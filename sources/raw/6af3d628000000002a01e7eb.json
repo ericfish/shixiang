@@ -1,0 +1,132 @@
+{
+  "xsecToken": "ABeOMoHVgSord8mGfWVjAagvEUDQLnb6ze2nk_xzBofJM=",
+  "noteId": "6af3d628000000002a01e7eb",
+  "type": "video",
+  "title": "星际废墟纪元",
+  "desc": "公元2800年，地球文明进入后末日时代。\n曾经繁华的超级都市沦为钢铁废墟，摩天巨塔直插云霄，破碎的玻璃幕墙、锈蚀的机械骨架与纵横交错的空中廊桥，构成一座座悬浮于云海之上的垂直城市。\n人类并未消失，而是在旧世界的残骸中重建文明。\n废弃楼层被改造成温室农场、空中集市、机械工坊与微型住宅。飞行器穿梭于高楼之间，悬空列车连接孤立的建筑群。巨型管道沿着城市外墙延伸，数以千计的微小生命在钢铁迷宫中延续日常。\n荒芜与繁华交织，机械与自然共生。\n每一座废墟，都是一座正在苏醒的未来之城。\n\t\n#星际废墟纪元 #未来城市 #末日废土 #科幻世界 #极繁主义 #建筑剖面 #AI艺术创作 #赛博朋克 #微缩世界 #概念艺术",
+  "imageList": [
+    {
+      "width": 2526,
+      "urlPre": "http://sns-web-i10.rednotecdn.com/202611271125/9c8192a7dc15f90982ac2ec46623147d/spectrum/1040g0k0327dq3hkp6i005n51lvqkeco2dcvhkt8!nd_prv_wlteh_webp_3",
+      "stream": {},
+      "livePhoto": false,
+      "height": 3368,
+      "url": "",
+      "traceId": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-web-i10.rednotecdn.com/202611271125/9c8192a7dc15f90982ac2ec46623147d/spectrum/1040g0k0327dq3hkp6i005n51lvqkeco2dcvhkt8!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-web-i10.rednotecdn.com/202611271125/fa59c3183418f247599970438f20a599/spectrum/1040g0k0327dq3hkp6i005n51lvqkeco2dcvhkt8!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "urlDefault": "http://sns-web-i10.rednotecdn.com/202611271125/fa59c3183418f247599970438f20a599/spectrum/1040g0k0327dq3hkp6i005n51lvqkeco2dcvhkt8!nd_dft_wlteh_webp_3",
+      "fileId": "spectrum/1040g0k0327dq3hkp6i005n51lvqkeco2dcvhkt8"
+    }
+  ],
+  "atUserList": [],
+  "ipLocation": "日本",
+  "noteTranslation": {
+    "titleTrans": "Stardust Ruins Era ✨",
+    "descTrans": "It's 2800 AD, and Earth has entered its post-apocalyptic era. 🌍\nThose once-bustling supercities? They're basically steel ruins now. Skyscrapers still pierce the clouds, but with shattered glass walls and rusted mechanical skeletons everywhere... plus those crisscrossing sky bridges. It’s like these vertical cities are just floating above the sea of clouds. ☁️\nBut humans didn't disappear! We rebuilt civilization right in the wreckage of the old world. 🔨\nEmpty floors got turned into greenhouse farms, sky markets, workshops, and tiny homes. You'll see aircrafts weaving through the high-rises and suspended trains connecting isolated clusters of buildings. Giant pipes run along the outside walls, and thousands of lives go on inside this steel maze. 🚇\nIt’s a mix of desolation and prosperity, where machines and nature actually coexist. 🌿🤖\nEvery ruin feels like a future city that's slowly waking up.\n\n#StardustRuinsEra #FutureCity #ApocalypticWasteland #SciFiWorld #Maximalism #ArchitecturalSection #AIArtCreation #Cyberpunk #MiniatureWorld #ConceptArt",
+    "imageTransList": [
+      {
+        "imageIndex": 0,
+        "needTranslation": false
+      }
+    ],
+    "titleLanguage": "zh_cn",
+    "descLanguage": "zh_cn"
+  },
+  "interactInfo": {
+    "shareCount": "7",
+    "likedCount": "149",
+    "collected": false,
+    "commentCount": "",
+    "followed": false,
+    "relation": "none",
+    "niceCount": "",
+    "liked": false,
+    "collectedCount": "90"
+  },
+  "lastUpdateTime": 1794364969000,
+  "user": {
+    "userId": "5ca1aff50000000011033302",
+    "nickname": "CubeTale",
+    "avatar": "https://sns-avatar-qc.rednotecdn.com/avatar/1040g2jo3281ekjel6q005n51lvqkeco287gs97o",
+    "xsecToken": "AB9N_omX6VvuRruUGOVw0fGU8nusvQX40dkfKXZ1nf28I="
+  },
+  "video": {
+    "media": {
+      "videoId": 138190835935337800,
+      "video": {
+        "md5": "05e14ab89e5787eb06b2fa12c843807f",
+        "hdrType": 0,
+        "drmType": 0,
+        "streamTypes": [
+          258
+        ],
+        "bizName": 110,
+        "bizId": "282306027794851819",
+        "duration": 24
+      },
+      "stream": {
+        "EF6": [],
+        "EF5": [],
+        "EF7": [],
+        "EF4": [
+          {
+            "audioChannels": 2,
+            "rotate": 0,
+            "hdrType": 0,
+            "vmaf": -1,
+            "defaultStream": 0,
+            "height": 1440,
+            "duration": 24008,
+            "videoCodec": "EF4",
+            "psnr": 0,
+            "ssim": 0,
+            "weight": 59,
+            "streamType": 258,
+            "width": 720,
+            "videoBitrate": 1139159,
+            "audioCodec": "aac",
+            "audioDuration": 24007,
+            "masterUrl": "http://sns-v11.rednotecdn.com/stream/1/110/258/01eaf3d54723dd3801037001a1c87cc730_258.mp4",
+            "qualityType": "HD",
+            "streamDesc": "WEB_258_skip",
+            "format": "mp4",
+            "avgBitrate": 1202087,
+            "audioBitrate": 56063,
+            "backupUrls": [
+              "http://sns-v27.rednotecdn.com/stream/1/110/258/01eaf3d54723dd3801037001a1c87cc730_258.mp4"
+            ],
+            "size": 3607464,
+            "volume": 0,
+            "fps": 30,
+            "videoDuration": 24000
+          }
+        ]
+      }
+    },
+    "image": {
+      "thumbnailFileid": "frame/110/0/01eaf3d54723dd38001000000001a1c87d35bb_0.webp"
+    },
+    "capa": {
+      "duration": 24
+    },
+    "consumer": {
+      "originVideoKey": "spectrum/1040g0jg327dq0m36mc005n51lvqkeco2jmo4jl8"
+    },
+    "mediaV2": "{\"video_id\":\"138190835935337784\",\"video\":{\"biz_name\":110,\"biz_id\":\"282306027794851819\",\"duration\":24,\"md5\":\"05e14ab89e5787eb06b2fa12c843807f\",\"hdr_type\":0,\"drm_type\":0,\"stream_types\":[258],\"width\":2168,\"height\":4336,\"bound\":[{\"x\":0,\"y\":0,\"w\":0,\"h\":0}],\"bbox\":{\"ocr_v5\":[{\"x\":0,\"y\":0,\"w\":0,\"h\":0}],\"ocr_v3\":[{\"x\":0,\"y\":0,\"w\":0,\"h\":0}],\"ocr_v4\":[{\"x\":0,\"y\":0,\"w\":0,\"h\":0}],\"ocr_v2\":[{\"x\":0,\"y\":0,\"w\":0,\"h\":0}]},\"opaque1\":{\"bottomAvgLuma\":\"123\",\"loudnorm\":\"{\\\"lpf\\\":11000.0,\\\"thrs\\\":-33.67,\\\"htp\\\":-2.95,\\\"hldns\\\":-24.06,\\\"lras\\\":4.8,\\\"version\\\":1.0,\\\"ldns\\\":-23.64,\\\"tps\\\":-2.79,\\\"ldn\\\":-16.28,\\\"lra\\\":7.2,\\\"tp\\\":-2.91,\\\"hldn\\\":-16.53,\\\"htps\\\":-8.92,\\\"hpf\\\":500.0,\\\"thr\\\":-26.37}\",\"domestic\":\"0\",\"isSupportSubtitle\":\"false\",\"rightAvgLuma\":\"135\",\"hasHumanVoice\":\"false\",\"audioLevInfo\":\"{\\\"audio_quality_level\\\":\\\"E\\\",\\\"mos_overall\\\":4.0231,\\\"version\\\":\\\"3.0\\\"}\",\"topAvgLuma\":\"155\",\"audioClsInfo\":\"{\\\"music_ratio\\\":0.9987499583854184,\\\"freesound_ratio\\\":0.0,\\\"speech_ratio\\\":0.0}\"}},\"stream\":{\"EF4\":[{\"stream_type\":258,\"stream_desc\":\"WEB_258_skip\",\"default_stream\":0,\"format\":\"mp4\",\"width\":720,\"height\":1440,\"duration\":24008,\"size\":3607464,\"volume\":0.0,\"avg_bitrate\":1202087,\"fps\":30,\"video_codec\":\"EF4\",\"video_bitrate\":1139159,\"video_duration\":24000,\"audio_codec\":\"aac\",\"audio_bitrate\":56063,\"audio_duration\":24007,\"audio_channels\":2,\"rotate\":0,\"master_url\":\"http://sns-v11.rednotecdn.com/stream/1/110/258/01eaf3d54723dd3801037001a1c87cc730_258.mp4\",\"backup_urls\":[\"http://sns-v27.rednotecdn.com/stream/1/110/258/01eaf3d54723dd3801037001a1c87cc730_258.mp4\"],\"hdr_type\":0,\"vmaf\":-1.0,\"psnr\":0.0,\"ssim\":0.0,\"weight\":59,\"quality_type\":\"HD\",\"sr\":0,\"opaque1\":{\"pcdn_302_flag\":\"false\",\"didLoudnorm\":\"false\",\"pcdn_supplier\":\"\",\"encode_stream\":\"0\"}}],\"EF6\":[],\"EF5\":[],\"EF7\":[]},\"user_level\":0}"
+  },
+  "time": 1794370509000,
+  "noteStatement": "作者声明：含ai生成内容",
+  "tagList": [],
+  "shareInfo": {
+    "unShare": false
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "089-song-summer-04",
+  "title": "荷塘岸边戏水",
+  "platform": "Midjourney",
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "古风叙事",
+    "摄影与光影"
+  ],
+  "tags": [
+    "石沿",
+    "水面倒影",
+    "团扇",
+    "探手"
+  ],
+  "series": "宋韵夏日",
+  "positive_prompt": [
+    {
+      "section": "主体与画面",
+      "text": "素衣女子坐于水榭石沿，侧身探手接近池水，另一侧石上放一柄团扇。"
+    },
+    {
+      "section": "构图",
+      "text": "低视点由荷叶之间向内取景，前景以大叶和柔焦花瓣引入，右上安放坐姿人物，下半幅展开池水和方格窗倒影。"
+    },
+    {
+      "section": "色彩、光影与质感",
+      "text": "日光从右上洒进阴凉水榭，青绿与象牙白为主，捕捉丝纱、潮润石面和水波细碎反光，写实古风电影画面。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6ae78965000000001b01e4de",
+    "source_url": "https://www.xiaohongshu.com/explore/6ae78965000000001b01e4de?xsec_token=ABe-gOGR6rz_t4f483WeP0CArPRw57LJbbpgE1PTi4cvQ=&xsec_source=pc_user",
+    "image_ids": [
+      "6ae78965000000001b01e4de-04"
+    ],
+    "analysis_note": "已查看第 4 张原图。素衣女子坐于水榭石沿，侧身探手接近池水，另一侧石上放一柄团扇。据可见的构图、光照、色彩和材质编写。"
+  }
+}

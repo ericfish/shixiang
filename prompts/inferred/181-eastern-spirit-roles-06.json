@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "id": "181-eastern-spirit-roles-06",
+  "title": "长夜提灯的黄鼬使者",
+  "platform": "Midjourney",
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "巨物与奇境",
+    "古风叙事",
+    "摄影与光影"
+  ],
+  "tags": [
+    "黄鼬",
+    "提灯使",
+    "宽檐帽",
+    "镂空灯笼",
+    "夜巷"
+  ],
+  "series": "东方精怪职业角色",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "黄褐毛色的细长精怪戴宽帽、披旧褐袍，提着镂空暖灯立在湿亮的夜巷中。"
+    },
+    {
+      "section": "构图",
+      "text": "竖幅中近景，精怪侧身居左，方灯在右前方形成最大亮块，后方灯串沿窄街渐次虚化。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "琥珀灯光穿过镂空花纹照亮毛脸与长须，深褐皮衣、金属扣、湿石板和雨夜散景细腻，写实奇幻电影夜景。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6af530f0000000002b03ffa0",
+    "source_url": "https://www.xiaohongshu.com/explore/6af530f0000000002b03ffa0?xsec_token=AByTlgIflirYKuJLRu8h7R8LqqTypc8BixC95pAg3Da68=&xsec_source=pc_user",
+    "image_ids": [
+      "6af530f0000000002b03ffa0-06"
+    ],
+    "analysis_note": "已实际查看原帖第 6 张图片，核对主体和具体物件、景别构图、配色、光照及材料。黄褐毛色的细长精怪戴宽帽、披旧褐袍，提着镂空暖灯立在湿亮的夜巷中。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

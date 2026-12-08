@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "095-journey-west-05",
+  "title": "橙袍法师持杖",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "巨物与奇境"
+  ],
+  "tags": [
+    "唐僧",
+    "宽檐笠",
+    "橙袍",
+    "念珠法杖"
+  ],
+  "series": "西游记角色设定",
+  "positive_prompt": [
+    {
+      "section": "主体与画面",
+      "text": "高瘦僧人戴宽檐笠，垂地橙袍与米白里衣拉长身形，手持有环与念珠的法杖。"
+    },
+    {
+      "section": "构图",
+      "text": "白底全身立像，把帽、细长躯干、垂落衣袍和长杖排成竖向节奏，长衣带拖向边角。"
+    },
+    {
+      "section": "色彩、光影与质感",
+      "text": "赭橙布面配米白里衣和温润的旧铜金属，柔和正侧光强调折痕与悬垂，低饱和概念角色建模感。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6aec765d00000000070024a2",
+    "source_url": "https://www.xiaohongshu.com/explore/6aec765d00000000070024a2?xsec_token=ABkR1xZ2FB-spTxJF6mCnxPKsA12QO2zpzdb0AjnXn1jg=&xsec_source=pc_user",
+    "image_ids": [
+      "6aec765d00000000070024a2-05"
+    ],
+    "analysis_note": "已查看第 5 张原图。高瘦僧人戴宽檐笠，垂地橙袍与米白里衣拉长身形，手持有环与念珠的法杖。据可见的构图、光照、色彩和材质编写。"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "id": "071-2902d7ba-scene-05",
+  "title": "湖兽秘境｜小舟与绿岛",
+  "platform": null,
+  "language": "en",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "巨物与奇境"
+  ],
+  "tags": [
+    "水下秘境",
+    "森林湖泊",
+    "温柔巨兽",
+    "上下分层",
+    "治愈插画",
+    "小舟",
+    "绿色岛兽",
+    "尺度对照"
+  ],
+  "positive_prompt": [
+    {
+      "section": "构图、主体与环境",
+      "text": "A tiny wooden boat carrying two small figures rests on a still lake beneath a forest canopy. The waterline sits near the upper third, revealing a huge plant-draped gentle creature below, its round face visible through trailing green tendrils. A much smaller rider and swimming companion occupy the lower right among sunlit aquatic plants. Emphasize the immense scale difference without menace."
+    },
+    {
+      "section": "媒介、色彩与光影",
+      "text": "Lush painterly storybook illustration with detailed moss, ferns, water plants and layered forest foliage. Deep emerald and dark teal water, soft sunlit yellow-green vegetation and gentle atmospheric haze. Quiet compassionate fantasy, enormous but friendly creatures, tiny human figures, no aggression. Vertical composition with a readable waterline and subtle underwater light rays."
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6aa67333000000002902d7ba",
+    "source_url": "https://www.xiaohongshu.com/board/65a8aff20000000034024c67/6aa67333000000002902d7ba?xsec_token=ABWDWPmjRAn9h2ckBvz6DvvHtjwB0Yp2ocqLkeXPAKLUs=&xsec_source=pc_user",
+    "image_ids": [
+      "6aa67333000000002902d7ba-05"
+    ],
+    "analysis_note": "基于已查看的源图分析主体、构图、配色、光照与材质；不是作者原词，未推断模型、seed 或隐藏参数。"
+  },
+  "editorial_notes": [
+    "图片反推提示词仅作为复用参考，不代表原图的实际生成过程。"
+  ],
+  "assembly": {
+    "full_prompt": "依次用换行连接 positive_prompt 中的 text；按需添加反向提示词与 parameters_raw。"
+  },
+  "series": "湖上人间｜水下秘境"
+}

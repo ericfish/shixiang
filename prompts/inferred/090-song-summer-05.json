@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "090-song-summer-05",
+  "title": "暮色下放荷灯",
+  "platform": "Midjourney",
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "古风叙事",
+    "摄影与光影"
+  ],
+  "tags": [
+    "放荷灯",
+    "蓝调暮色",
+    "金色倒影",
+    "莲叶"
+  ],
+  "series": "宋韵夏日",
+  "positive_prompt": [
+    {
+      "section": "主体与画面",
+      "text": "白衣女子坐在深蓝荷池边，俯身把暖色小灯送向水面，灯影映出一小点金光。"
+    },
+    {
+      "section": "构图",
+      "text": "从斜上方拍人物侧身，放在右下，左侧为大片深色水面和远处散落的亮点；视线顺手臂抵达水面的灯。"
+    },
+    {
+      "section": "色彩、光影与质感",
+      "text": "深靛蓝池水对照一簇金橘灯火，发梢与半透明衣袖泛暖边光，绸料、荷叶和碎水纹保留暗部细节，安静的古装电影剧照。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6ae78965000000001b01e4de",
+    "source_url": "https://www.xiaohongshu.com/explore/6ae78965000000001b01e4de?xsec_token=ABe-gOGR6rz_t4f483WeP0CArPRw57LJbbpgE1PTi4cvQ=&xsec_source=pc_user",
+    "image_ids": [
+      "6ae78965000000001b01e4de-05"
+    ],
+    "analysis_note": "已查看第 5 张原图。白衣女子坐在深蓝荷池边，俯身把暖色小灯送向水面，灯影映出一小点金光。据可见的构图、光照、色彩和材质编写。"
+  }
+}

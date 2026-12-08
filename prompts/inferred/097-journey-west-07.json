@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "097-journey-west-07",
+  "title": "白龙马与灰白鞍具",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "巨物与奇境"
+  ],
+  "tags": [
+    "白龙马",
+    "马具",
+    "暖灰单色",
+    "细腿剪影"
+  ],
+  "series": "西游记角色设定",
+  "positive_prompt": [
+    {
+      "section": "主体与画面",
+      "text": "通体米白的细腿白马立于浅灰框内，鬃尾、鞍褥和缰绳以近似色层叠。"
+    },
+    {
+      "section": "构图",
+      "text": "浅灰竖幅小框嵌在白底上，微低角度突出长颈与头顶，短躯干、细腿和柔软尾巴拉开尺度反差。"
+    },
+    {
+      "section": "色彩、光影与质感",
+      "text": "以奶白、暖灰和极淡金属色塑造层次，柔光描出鬃毛、缰绳、小鞍饰与半光滑皮毛，呈精致摆件的立体感。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6aec765d00000000070024a2",
+    "source_url": "https://www.xiaohongshu.com/explore/6aec765d00000000070024a2?xsec_token=ABkR1xZ2FB-spTxJF6mCnxPKsA12QO2zpzdb0AjnXn1jg=&xsec_source=pc_user",
+    "image_ids": [
+      "6aec765d00000000070024a2-07"
+    ],
+    "analysis_note": "已查看第 7 张原图。通体米白的细腿白马立于浅灰框内，鬃尾、鞍褥和缰绳以近似色层叠。据可见的构图、光照、色彩和材质编写。"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "167-delivery-fashion-04",
+  "title": "米灰风衣电车骑手",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "平面与设计",
+    "科幻与机械"
+  ],
+  "tags": [
+    "灰米风衣",
+    "方形配送箱",
+    "橘色鞋带",
+    "电车"
+  ],
+  "series": "机能配送少女",
+  "positive_prompt": [
+    {
+      "section": "主体与内容",
+      "text": "帽檐下的少女披米灰外套和宽裤，背负方形配送箱，脚踏小型电动车，橘色鞋带和竖字醒目。"
+    },
+    {
+      "section": "构图",
+      "text": "竖幅全身侧前三分之四视图，人物头部接近上沿，窄小电车安在下方，箱体向左后突出，路面黄线斜过底部。"
+    },
+    {
+      "section": "色彩、光影与材质",
+      "text": "石灰白服装与深墨背景形成清楚剪影，以橘色鞋饰、车灯和字形作强调，细线描绘轮轴与衣料折面。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6af471590000000025009253",
+    "source_url": "https://www.xiaohongshu.com/explore/6af471590000000025009253?xsec_token=ABeIZyNtHbMTMn2WgQdCMR5jr8ogPoGjSxywK9Z2h5m68=&xsec_source=pc_user",
+    "image_ids": [
+      "6af471590000000025009253-04"
+    ],
+    "analysis_note": "已实际查看原帖第 4 张图片，核对主体和具体物件、景别构图、配色、光照及材料。帽檐下的少女披米灰外套和宽裤，背负方形配送箱，脚踏小型电动车，橘色鞋带和竖字醒目。"
+  },
+  "editorial_notes": [
+    "根据可见画面分析编写的参考提示词。"
+  ]
+}

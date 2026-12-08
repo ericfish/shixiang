@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "id": "083-peach-orchard-author",
+  "title": "桃下铺案的宋韵姊妹",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "古风叙事",
+    "摄影与光影"
+  ],
+  "tags": [
+    "桃园",
+    "木案",
+    "棉麻",
+    "斑驳光"
+  ],
+  "series": "桃下铺案",
+  "positive_prompt": [
+    {
+      "section": "主体与动作",
+      "text": "江南宋韵田园生活摄影，写实电影静帧。盛夏午后的桃园边晒谷空地，放着古朴木案。两位成年女子站在木案旁，一人穿米白交领内衫与浅青棉麻外衣，黑发用素木簪松松挽起，小心摆放刚采摘的蜜桃；同伴穿淡米色衣裙，弯腰整理摊开的粗麻布，用来垫放果子。"
+    },
+    {
+      "section": "构图",
+      "text": "采用中远景，保留完整人物与后方桃树局部，前景上方虚化的深绿枝叶形成自然框景，中景人物清晰，背景连绵桃林。"
+    },
+    {
+      "section": "光影",
+      "text": "侧后方阳光穿过叶隙，在衣袖、木案和麻布上洒下斑驳光影，发丝边缘泛着淡金色微光。"
+    },
+    {
+      "section": "配色",
+      "text": "青绿与橄榄绿浓淡分明，衬托米白衣料、温暖肤色与蜜桃淡淡的粉红。"
+    },
+    {
+      "section": "材质与画幅",
+      "text": "衣料褶皱、桃皮细绒和麻布纹理自然细腻，树荫保留暗部层次，高光柔和，气氛清新、闲适，3:4 横幅。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "post_attachment",
+    "post_id": "6aeeb2e5000000000e0241a8",
+    "source_url": "https://www.xiaohongshu.com/explore/6aeeb2e5000000000e0241a8?xsec_token=AB8IYukC_rTMXwamc2TT38ZNTubbaQvO16Mhw1sEqltiI=&xsec_source=pc_user",
+    "image_ids": [
+      "6aeeb2e5000000000e0241a8-01",
+      "6aeeb2e5000000000e0241a8-02",
+      "6aeeb2e5000000000e0241a8-03",
+      "6aeeb2e5000000000e0241a8-04"
+    ],
+    "analysis_note": "逐字提取作者在帖子中公开附带的提示词文档。帖子未指定每张图的独立原词，标记为通用参考。",
+    "attachment_id": "7705292642012821399",
+    "attachment_url": "https://www.xiaohongshu.com/file/7705292642012821399?noteId=6aeeb2e5000000000e0241a8&fileName=%E6%8F%90%E7%A4%BA%E8%AF%8D.docx&xsec_token=AB8IYukC_rTMXwamc2TT38ZNTubbaQvO16Mhw1sEqltiI=&xsec_source=note_detail_file&preRoute=Explore&source=NoteCard",
+    "attachment_path": "sources/attachments/6aeeb2e5000000000e0241a8.docx"
+  },
+  "original_prompt": "江南宋韵田园生活摄影，写实电影静帧。盛夏午后的桃园边晒谷空地，放着古朴木案。两位成年女子站在木案旁，一人穿米白交领内衫与浅青棉麻外衣，黑发用素木簪松松挽起，小心摆放刚采摘的蜜桃；同伴穿淡米色衣裙，弯腰整理摊开的粗麻布，用来垫放果子。采用中远景，保留完整人物与后方桃树局部，前景上方虚化的深绿枝叶形成自然框景，中景人物清晰，背景连绵桃林。侧后方阳光穿过叶隙，在衣袖、木案和麻布上洒下斑驳光影，发丝边缘泛着淡金色微光。青绿与橄榄绿浓淡分明，衬托米白衣料、温暖肤色与蜜桃淡淡的粉红。衣料褶皱、桃皮细绒和麻布纹理自然细腻，树荫保留暗部层次，高光柔和，气氛清新、闲适，3:4 横幅。"
+}

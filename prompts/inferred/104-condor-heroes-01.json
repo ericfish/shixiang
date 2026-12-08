@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "104-condor-heroes-01",
+  "title": "杨过小龙女与神雕",
+  "platform": "Midjourney",
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "古风叙事",
+    "插画与风格"
+  ],
+  "tags": [
+    "杨过",
+    "小龙女",
+    "神雕",
+    "双人全身"
+  ],
+  "series": "神雕侠侣",
+  "positive_prompt": [
+    {
+      "section": "主体与画面",
+      "text": "玄衣背剑男子和象牙白衣女子并肩，巨雕立于二人身后，黑白衣摆与鸟翼交叠。"
+    },
+    {
+      "section": "构图",
+      "text": "暖米色竖幅留白中从低平视点画三位主体的全身剪影，黑衣男子在左，白衣女子在右，雕首高出两人形成三角。"
+    },
+    {
+      "section": "色彩、光影与质感",
+      "text": "扁平低饱和米灰底配炭黑、青灰和象牙白，硬边色块与干笔轮廓表现长袍、飞发和锐利羽缘，简洁武侠概念插画。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6aed2c10000000002501f1d6",
+    "source_url": "https://www.xiaohongshu.com/explore/6aed2c10000000002501f1d6?xsec_token=AB2cIFTCcL_oP1zIjxtpf5Vc4lfElAxm-FvTG8xjZX4bA=&xsec_source=pc_user",
+    "image_ids": [
+      "6aed2c10000000002501f1d6-01"
+    ],
+    "analysis_note": "已查看第 1 张原图。玄衣背剑男子和象牙白衣女子并肩，巨雕立于二人身后，黑白衣摆与鸟翼交叠。据可见的构图、光照、色彩和材质编写。"
+  }
+}

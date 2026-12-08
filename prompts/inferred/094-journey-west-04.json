@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "094-journey-west-04",
+  "title": "蓝甲猪将正面造型",
+  "platform": null,
+  "language": "zh-CN",
+  "category": "图像生成",
+  "categories": [
+    "插画与风格",
+    "巨物与奇境"
+  ],
+  "tags": [
+    "猪八戒",
+    "圆体型",
+    "猪鼻",
+    "蓝灰盔甲"
+  ],
+  "series": "西游记角色设定",
+  "positive_prompt": [
+    {
+      "section": "主体与画面",
+      "text": "猪首武将挺着圆肚，披蓝灰层甲与厚毛护肩，铠甲下露出褐色裙边。"
+    },
+    {
+      "section": "构图",
+      "text": "正面全身角色设定，短腿和硕大的圆腹形成夸张比例，头身略仰，纯白棚拍式背景配轻落地影。"
+    },
+    {
+      "section": "色彩、光影与质感",
+      "text": "银灰腹甲和蓝色甲片做磨旧凹痕，暖粉猪鼻与蓬松护肩突出触感，加上细短布穗与层叠甲缘。"
+    }
+  ],
+  "negative_prompt": null,
+  "parameters": {},
+  "parameters_raw": "",
+  "provenance": {
+    "type": "image_inferred",
+    "post_id": "6aec765d00000000070024a2",
+    "source_url": "https://www.xiaohongshu.com/explore/6aec765d00000000070024a2?xsec_token=ABkR1xZ2FB-spTxJF6mCnxPKsA12QO2zpzdb0AjnXn1jg=&xsec_source=pc_user",
+    "image_ids": [
+      "6aec765d00000000070024a2-04"
+    ],
+    "analysis_note": "已查看第 4 张原图。猪首武将挺着圆肚，披蓝灰层甲与厚毛护肩，铠甲下露出褐色裙边。据可见的构图、光照、色彩和材质编写。"
+  }
+}
