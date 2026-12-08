@@ -6,14 +6,18 @@ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'shixiang-test-'))
 const executablePath=path.resolve('release/mac-arm64/拾像.app/Contents/MacOS/拾像')
 execFileSync('python3',['-c',`from PIL import Image
 Image.new('RGB',(400,300),'red').save('red.webp')
-Image.new('RGB',(300,400),'blue').save('blue.png')`],{cwd:dir})
+Image.new('RGB',(300,400),'blue').save('blue.png')
+Image.new('RGB',(400,400),'green').save('green.png')`],{cwd:dir})
 const server=http.createServer((req,res)=>{
-  if(['/red.webp','/blue.png'].includes(req.url)){
+  if(['/red.webp','/blue.png','/green.png'].includes(req.url)){
     res.setHeader('Content-Type','image/'+req.url.split('.')[1])
     res.end(fs.readFileSync(dir+req.url))
   }else{
     res.setHeader('Content-Type','text/html')
-    res.end('<title>Test colors</title><img src="/red.webp"><img src="/blue.png">')
+    const pages={'/one':'<title>Red</title><img src="/red.webp">',
+      '/two':'<title>Blue</title><img src="/red.webp"><img src="/blue.png">',
+      '/three':'<title>Green</title><img src="/green.png">'}
+    res.end(pages[req.url]||'<title>No images</title>')
   }
 })
 let app
@@ -30,22 +34,31 @@ async function test(){
   let p=await launch()
   const count=await p.locator('.card').count()
   console.log('Loaded',count)
-  await p.click('#collect')
-  for(const [msg,n] of [[`http://127.0.0.1:${server.address().port}/ 只选红色图片`,1],['改成只选蓝色图片',2]]){
+  const base='http://127.0.0.1:'+server.address().port
+  async function send(msg,expected){
+    await p.click('#collect')
     await p.fill('#request',msg)
     await p.click('#send')
-    await p.waitForSelector('#request:enabled',{timeout:260000})
-    console.log(await p.innerText('#messages'))
-    assert.equal(await p.locator('#choices input').count(),2)
-    assert.deepEqual(await p.locator('#choices input:checked').evaluateAll(xs=>xs.map(x=>+x.value)),[n])
+    await p.waitForFunction(()=>!document.querySelector('#request').disabled,null,{timeout:320000})
+    assert.equal(await p.locator('#chat').isVisible(),false,await p.locator('#messages').textContent())
+    assert.equal(await p.locator('#choices,#selection,#save').count(),0)
+    assert.equal(await p.locator('.card').count(),count+expected)
+    assert.equal(await p.innerText('#favorite-count'),String(expected))
+    console.log('Auto-saved and closed. Favorites:',expected)
   }
-  await p.click('#save')
-  await p.waitForFunction(n=>document.querySelectorAll('.card').length===n+1,count)
+  await send(base+'/one，'+base+'/two\n'+base+'/one '+base+'/missing 只收藏蓝色图片',1)
+  assert.equal(await p.locator('.link-error').count(),1)
+  await send(base+'/three 加入绿色图片',2)
+  await send('补充收藏红色图片',3)
+  await send(base+'/one',3)
+  const records=JSON.parse(fs.readFileSync(path.join(dir,'Collection','library.json')))
+  assert.deepEqual(records.map(r=>[r.post.source_url,r.post.title,r.item.order]),[[base+'/two','Blue',2],[base+'/three','Green',1],[base+'/one','Red',1]])
+  assert.ok(records.every(r=>r.item.post_id===r.post.id && r.prompt.provenance.post_id===r.post.id))
   await app.close()
   p=await launch()
   await p.click('[data-view=favorites]')
-  assert.equal(await p.locator('.card').count(),1)
-  await p.click('.card-visual')
+  assert.equal(await p.locator('.card').count(),3)
+  await p.locator('.card-visual').first().click()
   await p.waitForFunction(()=>document.querySelector('.detail-image-main img')?.naturalWidth===300)
   console.log('Restart and original image passed')
 }

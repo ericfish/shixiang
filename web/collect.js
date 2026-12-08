@@ -4,22 +4,30 @@
   const {t,count}=window.ui
   const data=window.MATERIAL_LIBRARY
   const posts=new Map()
-  for(const {post,prompt,item} of api.library()){
-    if(!posts.has(post.id)){
-      posts.set(post.id,{...post,images:[],prompt_ids:[]})
-      data.posts.unshift(posts.get(post.id))
+  const loaded=new Set()
+  function syncLibrary(){
+    const added=[]
+    for(const {post,prompt,item} of api.library()){
+      if(loaded.has(item.id))continue
+      loaded.add(item.id)
+      if(!posts.has(post.id)){
+        posts.set(post.id,{...post,images:[],prompt_ids:[]})
+        data.posts.unshift(posts.get(post.id))
+      }
+      posts.get(post.id).images.push(item)
+      posts.get(post.id).prompt_ids.push(prompt.id)
+      data.images.push(item)
+      data.items.push(item)
+      data.prompts.push(prompt)
+      if(prompt.origin==='image_inferred')data.stats.inferred_prompt_count++
+      added.push(item)
     }
-    posts.get(post.id).images.push(item)
-    posts.get(post.id).prompt_ids.push(prompt.id)
-    data.images.push(item)
-    data.items.push(item)
-    data.prompts.push(prompt)
-    if(prompt.origin==='image_inferred')data.stats.inferred_prompt_count++
+    Object.assign(data.stats,{image_count:data.images.length,post_count:data.posts.length,prompt_count:data.prompts.length})
+    return added
   }
-  Object.assign(data.stats,{image_count:data.images.length,post_count:data.posts.length,prompt_count:data.prompts.length})
+  syncLibrary()
   const el=id=>document.getElementById(id)
   let busy=false,last=''
-  const selected=()=>Array.from(document.querySelectorAll('#choices input:checked'),x=>Number(x.value))
   const down=()=>{el('thread').scrollTop=el('thread').scrollHeight}
   function say(text,user=false){
     const p=document.createElement('p')
@@ -28,19 +36,11 @@
     el('messages').append(p)
     down()
   }
-  function update(){
-    const n=selected().length
-    el('save').textContent=ui.english?'Save '+count(n,'','image'):'收藏 '+n+' 张'
-    el('save').disabled=busy||!n
-    el('selection').hidden=!el('choices').children.length
-  }
   function lock(value){
     busy=value
     el('fresh').disabled=el('request').disabled=value
     el('send').textContent=t(value?'停止':'发送 ↑')
     el('collect').textContent=t(value?'正在解析…':'＋ 对话收藏')
-    el('choices').inert=value
-    update()
   }
   function error(e){say(t(e.message.split('Error: ').at(-1)))}
   el('collect').hidden=false
@@ -52,20 +52,40 @@
     await api.reset()
     last=el('request').value=''
     el('messages').replaceChildren()
-    el('choices').replaceChildren()
     document.querySelector('.welcome').hidden=false
-    update()
   }
-  el('choices').onchange=update
-  for(const id of ['all','none'])el(id).onclick=()=>{
-    if(!busy)for(const input of el('choices').querySelectorAll('input'))input.checked=id==='all'
-    update()
-  }
-  let progress=''
+  let progress=null
   function renderProgress(){
-    el('stage').textContent=ui.english?t(progress)
+    if(!progress){el('stage').textContent='';return}
+    const {text,index,total}=progress
+    const status=ui.english?t(text)
       .replace(/^正在读取图片 /,'Loading images ')
-      .replace(/^Codex 正在分析 (\d+) 张图片…$/,(_,n)=>Number(n)?'Analyzing '+count(Number(n),'','image')+'…':'Thinking…'):progress
+      .replace(/^Codex 正在分析 (\d+) 张图片…$/,(_,n)=>Number(n)?'Analyzing '+count(Number(n),'','image')+'…':'Thinking…'):text
+    el('stage').textContent=(total>1?index+'/'+total+' · ':'')+status
+  }
+  function sourceButton(url,label){
+    const button=document.createElement('button')
+    button.className='text-button'
+    button.textContent=label+' ↗'
+    button.title=url
+    button.onclick=()=>api.source(url).catch(error)
+    return button
+  }
+  function showFailure({url,error:reason}){
+    const row=document.createElement('div')
+    row.className='link-error'
+    const desc=document.createElement('div')
+    desc.textContent=t('未能读取')+' · '+url+'\n'+t(reason)
+    const retry=document.createElement('button')
+    retry.className='text-button'
+    retry.textContent=t('重新填写链接')
+    retry.onclick=()=>{
+      if(busy)return
+      el('request').value=[el('request').value.trim(),url].filter(Boolean).join('\n')
+      el('request').focus()
+    }
+    row.append(desc,sourceButton(url,t('打开来源页')),retry)
+    el('messages').append(row)
   }
   api.progress(text=>{progress=text;renderProgress()})
   window.addEventListener('languagechange:shixiang',()=>{lock(busy);renderProgress()})
@@ -82,29 +102,22 @@
     lock(true)
     say(msg,true)
     try{
-      const {cards,reply,total}=await api.ask(msg,selected())
-      el('choices').replaceChildren()
-      say(reply+(total>cards.length?ui.english?'\nShowing '+cards.length+' unique images from '+total+' candidate links.':'\n发现 '+total+' 个候选链接，成功读取并去重后展示 '+cards.length+' 张。':''))
-      cards.forEach(({title,src,selected},i)=>{
-        const label=document.createElement('label')
-        const input=document.createElement('input')
-        input.type='checkbox';input.value=i+1;input.checked=selected
-        const img=new Image()
-        img.src=src
-        label.append(input,img,(i+1)+' · '+title)
-        el('choices').append(label)
-      })
-      el('thread').scrollTop=el('choices').offsetTop-110
+      const {ids,reply,failures,unchanged}=await api.ask(msg,[...window.imageArchive.read()])
+      failures.forEach(showFailure)
+      if(reply){say(reply);return}
+      if(failures.length&&unchanged){down();return}
+      const added=ids.length?syncLibrary():[]
+      el('chat').close()
+      const status=failures.length
+        ? (ui.english?'Some links failed. Reopen chat to retry.':'部分链接读取失败，可重新打开对话重试。')
+        : !ids.length?t('没有新增收藏。'):''
+      window.dispatchEvent(new CustomEvent('shixiang:import',{detail:{ids,added,status}}))
     }catch(e){error(e);el('request').value=msg}
-    finally{progress='';renderProgress();lock(false);el('request').focus()}
-  }
-  el('save').onclick=async()=>{
-    el('save').disabled=true
-    try{
-      const ids=await api.save(selected())
-      const key='shixiang:favorites'
-      localStorage.setItem(key,JSON.stringify([...new Set([...JSON.parse(localStorage.getItem(key)||'[]'),...ids])]))
-      location.reload()
-    }catch(e){error(e);update()}
+    finally{
+      progress=null
+      renderProgress()
+      lock(false)
+      if(el('chat').open)el('request').focus()
+    }
   }
 })()

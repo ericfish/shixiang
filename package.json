@@ -6,11 +6,15 @@
   "scripts": {
     "build": "python3 scripts/build_library.py",
     "start": "python3 scripts/serve.py",
-    "test": "python3 -m unittest discover -s tests -v && node tests/browser.cjs",
+    "test": "node --test tests/batch.cjs && python3 -m unittest discover -s tests -v && node tests/browser.cjs",
     "desktop": "electron .",
     "package:mac": "electron-builder --mac dir --arm64 --publish never && codesign --force --deep --sign - release/mac-arm64/拾像.app && codesign --verify --deep --strict release/mac-arm64/拾像.app",
     "prepackage:mac": "node -e \"require('electron')\"",
-    "test:desktop": "node tests/desktop.cjs"
+    "test:desktop": "node tests/desktop.cjs",
+    "test:archive": "node tests/archive.cjs",
+    "test:rotation": "node tests/rotation.cjs",
+    "test:crop": "node tests/crop.cjs",
+    "test:original": "node tests/original.cjs"
   },
   "devDependencies": {
     "electron": "43.1.1",

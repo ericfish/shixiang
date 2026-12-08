@@ -9,7 +9,9 @@
   <link rel="stylesheet" href="web/style.css">
   <script defer src="data/library.js"></script>
   <script defer src="web/i18n.js"></script>
+  <script defer src="web/archive.js"></script>
   <script defer src="web/collect.js"></script>
+  <script defer src="web/crop.js"></script>
   <script defer src="web/app.js"></script>
 </head>
 <body>
@@ -55,25 +57,61 @@
         <div id="gallery" class="gallery"></div>
         <div id="empty" class="empty" hidden><div>⌕</div><h3>还没有找到这样的灵感</h3><p>试试其他关键词，或清除当前筛选。</p><button id="empty-reset" class="primary-button">清除筛选</button></div>
       </section>
-      <footer class="page-footer"><span>拾像 · 为下一次创作留一点灵感</span><span id="footer-info"></span></footer>
+      <footer class="page-footer"><span>拾像 · 为下一次创作留一点灵感</span><button hidden class="text-button" id="manage-archive">管理归档</button><span id="footer-info"></span></footer>
     </main>
   </div>
   <dialog id="detail-dialog" class="detail-dialog" aria-labelledby="detail-title"><div id="detail-content"></div></dialog>
   <dialog id="edit-dialog" class="edit-dialog" aria-labelledby="edit-title"><form id="edit-form"><h2 id="edit-title">整理素材</h2><p class="muted">使用逗号分隔，可添加多个分类和标签。</p><label>分类<input id="edit-categories" required placeholder="古风叙事, 摄影与光影"></label><label>标签<textarea id="edit-tags" rows="4" placeholder="宋代, 柔光, 双人构图"></textarea></label><p id="edit-status" class="muted"></p><div class="edit-actions"><button type="button" class="secondary-button" id="cancel-edit">取消</button><button class="primary-button" type="submit">保存整理</button></div></form></dialog>
+  <dialog id="original-dialog" aria-label="查看原图">
+    <div class="original-bar">
+      <strong>原图</strong><span id="original-size"></span>
+      <button id="original-zoom" type="button" aria-pressed="false">1:1</button>
+      <button id="original-close" type="button" aria-label="关闭原图">×</button>
+    </div>
+    <div id="original-viewport" tabindex="0">
+      <img id="original-image" alt="" draggable="false">
+      <p id="original-error" hidden>无法读取原图</p>
+    </div>
+  </dialog>
+  <dialog id="crop-dialog" aria-labelledby="crop-title">
+    <div class="crop-bar">
+      <strong id="crop-title">裁剪图片</strong>
+      <select id="crop-ratio" aria-label="裁剪比例">
+        <option value="free">自由比例</option><option value="1">1:1</option>
+        <option value="0.75">3:4</option><option value="0.8">4:5</option>
+        <option value="1.3333333333333333">4:3</option><option value="1.7777777777777777">16:9</option><option value="0.5625">9:16</option>
+      </select>
+      <output id="crop-size"></output>
+    </div>
+    <div id="crop-workspace">
+      <div id="crop-stage">
+        <canvas id="crop-canvas"></canvas>
+        <div id="crop-box" tabindex="0" aria-label="裁剪选区">
+          <i data-edge="nw"></i><i data-edge="n"></i><i data-edge="ne"></i><i data-edge="e"></i>
+          <i data-edge="se"></i><i data-edge="s"></i><i data-edge="sw"></i><i data-edge="w"></i>
+        </div>
+      </div>
+    </div>
+    <div id="crop-error" role="alert"></div>
+    <div class="crop-bar"><button id="crop-reset">重置裁剪</button><button id="crop-cancel">取消</button><button class="primary-button" id="crop-apply">应用裁剪</button></div>
+  </dialog>
+  <dialog id="archive-dialog" aria-labelledby="archive-title">
+    <div class="archive-head"><h2 id="archive-title">管理归档</h2><button id="close-archive" aria-label="关闭归档">×</button></div>
+    <p class="muted">归档图片已隐藏，原图仍保存在本机。</p>
+    <div id="archive-list"></div>
+  </dialog>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
   <dialog id="chat">
     <div class="chat-head"><strong>对话收藏</strong><small>Codex CLI</small><button id="fresh">新对话</button><button id="dismiss" aria-label="关闭对话">×</button></div>
     <div id="thread">
-      <div class="welcome"><b>想留下哪些画面？</b><p>粘贴一个帖子、网页或图片链接，告诉我你的筛选条件。每次最多查看前 20 张候选图。</p><button id="sample">只选竖版风景，跳过封面和文字图 ↘</button></div>
+      <div class="welcome"><b>想留下哪些画面？</b><p>粘贴一个或多个链接，用空格或换行分隔。符合条件的图片会自动收藏。</p><button id="sample">只选竖版风景，跳过封面和文字图 ↘</button></div>
       <div id="messages" aria-live="polite"></div>
-      <div id="choices"></div>
     </div>
-    <div id="selection" hidden><button id="all">全选</button><button id="none">清空</button><button id="save" class="primary-button"></button></div>
     <div id="composer">
-      <textarea rows="3" id="request" maxlength="8000" placeholder="粘贴链接，或继续说「只保留第 2 张」…" aria-label="给 Codex 发消息"></textarea>
+      <textarea rows="3" id="request" maxlength="8000" placeholder="粘贴链接，并说明想收藏哪些图片…" aria-label="给 Codex 发消息"></textarea>
       <div><button id="source">打开来源页 / 登录 ↗</button><span id="stage" role="status"></span><button class="primary-button" id="send">发送 ↑</button></div>
     </div>
-    <small class="privacy">发送后，Codex 会收到对话、页面正文与图片预览。确认收藏后才会保存原图。</small>
+    <small class="privacy">发送后，Codex 会收到对话、页面正文与图片预览。收藏完成后窗口自动关闭。</small>
   </dialog>
 </body>
 </html>

@@ -90,10 +90,10 @@ async function collect(url,signal,progress) {
       progress('正在读取图片 '+Math.min(i+4,count)+' / '+count)
       const results=await Promise.allSettled(urls.slice(i,i+4).map(u=>download(ses,u,referer,signal,wc)))
       signal.throwIfAborted()
-      for(const r of results) if(r.status==='fulfilled'&&!images.some(x=>x.sha256===r.value.sha256))images.push(r.value)
+      for(const [j,r] of results.entries()) if(r.status==='fulfilled'&&!images.some(x=>x.sha256===r.value.sha256))images.push({...r.value,order:i+j+1})
     }
     if(!images.length)throw Error('图片下载失败，请打开来源页检查访问权限，或换用图片直链。')
-    return {page,url,images,history:[],total:urls.length}
+    return {page,url,images,total:urls.length}
   } finally {clearTimeout(timer);signal.removeEventListener('abort',close);close()}
 }
 module.exports={collect,sourceWindow,hash,web}
