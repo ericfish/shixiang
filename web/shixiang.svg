@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>拾像</title>
+  <defs>
+    <linearGradient id="jade" x1="0" y1="0" x2=".65" y2="1">
+      <stop stop-color="#627f5e"/>
+      <stop offset=".55" stop-color="#50694f"/>
+      <stop offset="1" stop-color="#374f40"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#jade)" d="M128 16C34 16 16 16 16 110V146C16 240 34 240 128 240S240 240 240 146V110C240 16 222 16 128 16Z"/>
+  <g fill="#fff9e9" transform="rotate(-3 128 128)">
+    <!-- 提手旁 -->
+    <path d="M69 46Q90 47 92 52L86 58V190Q86 206 65 209Q64 198 46 193V188L66 190Q71 190 71 185V64Z"/>
+    <path d="M40 88H87L98 76L111 90L108 95H44Z"/>
+    <path d="M38 139Q71 130 108 110L110 115Q83 137 51 153L49 160Z"/>
+    <!-- 合 -->
+    <path d="M146 44L169 52L163 57Q183 84 220 97V101Q209 103 204 114Q177 96 159 62Q137 100 95 122L92 118Q131 86 146 44Z"/>
+    <path d="M123 113H161L173 101L189 115L186 120H126Z"/>
+    <path fill-rule="evenodd" d="M115 137L133 144H181L189 135L205 147L199 153L197 204L181 207V197H132V206L116 209ZM132 151V190H181L183 151Z"/>
+  </g>
+  <circle transform="rotate(-3 128 128)" cx="157" cy="170.5" r="11" fill="#efb379"/>
+</svg>

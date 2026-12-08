@@ -1,6 +1,7 @@
 (() => {
   const api=window.shixiang
   if(!api)return
+  const {t,count}=window.ui
   const data=window.MATERIAL_LIBRARY
   const posts=new Map()
   for(const {post,prompt,item} of api.library()){
@@ -29,23 +30,23 @@
   }
   function update(){
     const n=selected().length
-    el('save').textContent='收藏 '+n+' 张'
+    el('save').textContent=ui.english?'Save '+count(n,'','image'):'收藏 '+n+' 张'
     el('save').disabled=busy||!n
     el('selection').hidden=!el('choices').children.length
   }
   function lock(value){
     busy=value
     el('fresh').disabled=el('request').disabled=value
-    el('send').textContent=value?'停止':'发送 ↑'
-    el('collect').textContent=value?'正在解析…':'＋ 对话收藏'
+    el('send').textContent=t(value?'停止':'发送 ↑')
+    el('collect').textContent=t(value?'正在解析…':'＋ 对话收藏')
     el('choices').inert=value
     update()
   }
-  function error(e){say(e.message.split('Error: ').at(-1))}
+  function error(e){say(t(e.message.split('Error: ').at(-1)))}
   el('collect').hidden=false
   el('collect').onclick=()=>{el('chat').showModal();el('request').focus()}
   el('dismiss').onclick=()=>el('chat').close()
-  el('sample').onclick=()=>{el('request').value+='只选竖版风景，跳过封面和文字图 ';el('request').focus()}
+  el('sample').onclick=()=>{el('request').value+=t('只选竖版风景，跳过封面和文字图 ↘').slice(0,-1);el('request').focus()}
   el('source').onclick=()=>api.source(/https?:\/\//.test(el('request').value)?el('request').value:last).catch(error)
   el('fresh').onclick=async()=>{
     await api.reset()
@@ -60,7 +61,14 @@
     if(!busy)for(const input of el('choices').querySelectorAll('input'))input.checked=id==='all'
     update()
   }
-  api.progress(text=>el('stage').textContent=text)
+  let progress=''
+  function renderProgress(){
+    el('stage').textContent=ui.english?t(progress)
+      .replace(/^正在读取图片 /,'Loading images ')
+      .replace(/^Codex 正在分析 (\d+) 张图片…$/,(_,n)=>Number(n)?'Analyzing '+count(Number(n),'','image')+'…':'Thinking…'):progress
+  }
+  api.progress(text=>{progress=text;renderProgress()})
+  window.addEventListener('languagechange:shixiang',()=>{lock(busy);renderProgress()})
   el('request').onkeydown=e=>{
     if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();el('send').click()}
   }
@@ -76,7 +84,7 @@
     try{
       const {cards,reply,total}=await api.ask(msg,selected())
       el('choices').replaceChildren()
-      say(reply+(total>cards.length?'\n发现 '+total+' 个候选链接，成功读取并去重后展示 '+cards.length+' 张。':''))
+      say(reply+(total>cards.length?ui.english?'\nShowing '+cards.length+' unique images from '+total+' candidate links.':'\n发现 '+total+' 个候选链接，成功读取并去重后展示 '+cards.length+' 张。':''))
       cards.forEach(({title,src,selected},i)=>{
         const label=document.createElement('label')
         const input=document.createElement('input')
@@ -88,7 +96,7 @@
       })
       el('thread').scrollTop=el('choices').offsetTop-110
     }catch(e){error(e);el('request').value=msg}
-    finally{el('stage').textContent='';lock(false);el('request').focus()}
+    finally{progress='';renderProgress();lock(false);el('request').focus()}
   }
   el('save').onclick=async()=>{
     el('save').disabled=true

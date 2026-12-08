@@ -5,14 +5,16 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#f5f4f0">
   <title>拾像 · 灵感素材库</title>
+  <link rel="icon" type="image/svg+xml" href="web/shixiang.svg">
   <link rel="stylesheet" href="web/style.css">
   <script defer src="data/library.js"></script>
+  <script defer src="web/i18n.js"></script>
   <script defer src="web/collect.js"></script>
   <script defer src="web/app.js"></script>
 </head>
 <body>
   <header class="header">
-    <a class="brand" href="#" aria-label="拾像首页"><span class="brand-mark">拾</span><span>拾像<span class="brand-sub">灵感素材库</span></span></a>
+    <a class="brand" href="#" aria-label="拾像首页"><img class="brand-mark" src="web/shixiang.svg" width="48" height="48" alt=""><span>拾像<span class="brand-sub">灵感素材库</span></span></a>
     <nav id="main-nav" aria-label="主要导航">
       <button class="nav-button active" data-view="materials">全部素材</button>
       <button class="nav-button" data-view="prompts">提示词</button>
@@ -20,6 +22,7 @@
       <button class="nav-button" data-view="sources">来源帖子</button>
     </nav>
     <button hidden id="collect" class="primary-button">＋ 对话收藏</button><div class="local-badge"><i></i> 本地素材库</div>
+    <button id="language" type="button" aria-label="Switch to English">EN</button>
   </header>
   <div class="layout">
     <aside class="sidebar" aria-label="素材筛选">

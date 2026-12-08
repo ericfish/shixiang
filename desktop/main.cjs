@@ -8,6 +8,13 @@ const archive=path.join(home,'library.json')
 const index=path.resolve(__dirname,'../index.html')
 const read=()=>fs.existsSync(archive)?JSON.parse(fs.readFileSync(archive,'utf8')):[]
 const empty=()=>({images:[],history:[]})
+const {setLanguage}=require('./menu.cjs')
+let english=false
+ipcMain.on('language',(event,lang)=>{
+  if(!trusted(event))return
+  english=lang==='en'
+  setLanguage(english)
+})
 let main,batch=empty(),job,login
 function trusted(event){
   return event.sender===main?.webContents && event.senderFrame===main.webContents.mainFrame
@@ -34,6 +41,7 @@ handle('stop',()=>job?.abort())
 handle('reset',()=>{if(!job)batch=empty()})
 handle('ask',async(message,selection)=>{
   if(job||!message.trim()||message.length>8000)throw Error('请稍后重试或缩短消息。')
+  const lang=english?'English':'中文'
   job=new AbortController()
   const {signal}=job
   const progress=t=>{if(!main.isDestroyed())main.webContents.send('progress',t)}
@@ -46,7 +54,7 @@ handle('ask',async(message,selection)=>{
       next.history=batch.history
     } else next.selection=selection
     progress('Codex 正在分析 '+next.images.length+' 张图片…')
-    const {reply,ordered}=await analyze(next,message,signal)
+    const {reply,ordered}=await analyze(next,message,signal,lang)
     signal.throwIfAborted()
     batch=next
     batch.ordered=ordered
