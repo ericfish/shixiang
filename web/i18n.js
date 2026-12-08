@@ -1,6 +1,7 @@
 // Only interface copy is localized. Stored prompts, tags and source text stay verbatim.
 window.ui = (() => {
   const en = new Map([
+    ['在 GitHub 查看拾像开源仓库','View the Shixiang repository on GitHub'],
     ['拾像 · 灵感素材库','Shixiang · Inspiration Library'],
     ['拾像首页','Shixiang home'],['拾像','Shixiang'],['灵感素材库','Inspiration Library'],
     ['主要导航','Main navigation'],['全部素材','Library'],['提示词','Prompts'],

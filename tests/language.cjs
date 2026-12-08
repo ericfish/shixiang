@@ -15,6 +15,13 @@ async function test(){
   let page=await launch()
   const text=s=>page.innerText(s)
   assert.equal(await text('#view-title'),'全部素材')
+  const repo='https://github.com/ericfish/shixiang'
+  assert.equal(await page.getAttribute('#github','href'),repo)
+  assert.match(await page.getAttribute('#github','aria-label'),/拾像/)
+  // Capture the external browser handoff without opening a real browser in tests.
+  await app.evaluate(({shell})=>{shell.openExternal=async url=>{globalThis.openedLink=url}})
+  await page.click('#github')
+  assert.equal(await app.evaluate(()=>globalThis.openedLink),repo)
   await page.fill('#search','铜镜')
   const matches=await page.locator('.card').count()
   await page.click('#language')
@@ -22,6 +29,7 @@ async function test(){
   assert.equal(await page.inputValue('#search'),'铜镜')
   assert.equal(await page.locator('.card').count(),matches)
   assert.match(await page.title(),/Shixiang/)
+  assert.match(await page.getAttribute('#github','aria-label'),/Shixiang/)
   await page.click('#reset-filters')
   await page.click('.card-visual')
   assert.equal(await text('#edit-material'),'Organize')

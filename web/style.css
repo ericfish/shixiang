@@ -59,3 +59,8 @@ dialog{border:0;padding:0;color:var(--ink);box-shadow:0 20px 100px #15201430;bor
 @media(max-width:1100px){.header{gap:16px}.header nav{gap:12px}.brand{min-width:0}#language{margin-left:0}#collect{padding-inline:12px}}
 @media(max-width:950px){#language{margin-left:auto}.header{gap:10px}.header nav{gap:8px}}
 @media(max-width:650px){.header nav{gap:3px}.nav-button{padding-inline:1px}.stats{gap:15px}:lang(en) .card-foot{flex-wrap:wrap}:lang(en) .intro h1{font-size:23px}}
+
+#github{display:inline-flex;align-items:center;min-height:32px;white-space:nowrap;font-size:12px;font-weight:550;color:var(--green);margin-left:min(0px,calc(16px - 3vw))}
+#github:hover,#github:focus-visible{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:1100px){#github{margin-left:0}}
+@media(max-width:720px) and (min-width:651px){.header{padding-inline:12px}.header nav{gap:4px}.nav-button{padding-inline:1px}}
